@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:157</id>
   <title>Urbanismo</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="etiqueta_157.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>How the Other Half Lives: Studies Among the Tenements of New York</title>
     <id>urn:calibre:book:128</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Jacob Riis</name></author>
     <summary type="html">A social reformer documents the living conditions of the poor in the tenements of New York City.</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/How%20the%20Other%20Half%20Lives_%20Studi%20-%20Jacob%20Riis.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Jacob%20Riis/How%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29/How%20the%20Other%20Half%20Lives_%20Studi%20-%20Jacob%20Riis.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Territorios improbables</title>
     <id>urn:calibre:book:70</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Pedro Torrijos</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/Territorios%20improbables%20-%20Pedro%20Torrijos.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pedro%20Torrijos/Territorios%20improbables%20%2870%29/Territorios%20improbables%20-%20Pedro%20Torrijos.epub" type="application/epub+zip"/>
   </entry>
 </feed>

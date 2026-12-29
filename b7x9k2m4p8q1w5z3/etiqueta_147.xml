@@ -2,18 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:147</id>
   <title>Véneto</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="etiqueta_147.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>The Veneto with Venice</title>
     <id>urn:calibre:book:32</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Blue Guides</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;This easy-to-carry guide includes all the main cities of this exceptionally rich region of Italy: Venice, Padua, Verona and Vicenza. Also included are the shores of Lake Garda, the peaks of the Dolomites and the wetlands of the Po Delta. Author Alta Macadam explores the history, art, architecture and landscape of this beautiful area, iincluding carefully researched recommendations of hotels and restaurants.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/The%20Veneto%20with%20Venice%20-%20Blue%20Guides.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Blue%20Guides/The%20Veneto%20with%20Venice%20%2832%29/The%20Veneto%20with%20Venice%20-%20Blue%20Guides.epub" type="application/epub+zip"/>
   </entry>
 </feed>

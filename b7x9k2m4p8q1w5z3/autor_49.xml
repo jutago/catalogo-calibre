@@ -2,18 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:49</id>
   <title>Llàtzer Moix</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="autor_49.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Queríamos un Calatrava: Viajes arquitectónicos por la seducción y el repudio</title>
     <id>urn:calibre:book:57</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Llàtzer Moix</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Santiago Calatrava es el arquitecto de origen español con mayor notoriedad global. Sus llamativos edificios blancos, de inspiración orgánica y lenguaje inconfundible, se levantan en una veintena de países, dando forma a estaciones de tren, puentes, aeropuertos, auditorios, museos, rascacielos o estadios. En los años del cambio de siglo, cargos públicos y promotores privados tanto europeos como estadounidenses se disputaron sus servicios, convencidos de que garantizaban un plus de visibilidad y éxito, de que contribuirían decisivamente al progreso de su comunidad. Calatrava era entonces una figura admirada, deseada y consentida prácticamente sin reservas. Pero, poco a poco, la percepción del arquitecto, ingeniero y creador plástico nacido en Benimàmet y afincado en Zúrich fue transformándose hasta invertir su signo. En el último decenio, su presencia en los medios de comunicación ha estado dominada por informaciones relativas a sus excesos, y muy marcada por la crítica y el reproche. Queríamos un Calatrava se propone averiguar, detallar y exponer las causas de tal transformación. Con ese objetivo, Llàtzer Moix ha visitado algunas de las principales obras de dicho arquitecto, en Atenas, Malmö, Milwaukee, Nueva York, Venecia o Zúrich; también en diversas ciudades españolas, como Barcelona o Valencia. Y ha conversado con los clientes que las encargaron, con los colaboradores del arquitecto que desarrollaron los proyectos, con sus usuarios y con otros expertos. En esta pesquisa han aflorado algunas constantes: demoras, presupuestos multiplicados, renuncias sobre la marcha a rasgos definitorios de la obra, mantenimientos onerosos, incidencias varias y, a la postre, clientes inicialmente seducidos por el arquitecto que acabaron repudiándole e, incluso, dirimiendo sus diferencias con él en los juzgados. Calatrava es un profesional talentoso y singular, como acreditó en algunos de sus primeros trabajos y reconocen numerosos colegas. Pero su arquitectura presentada como un sueño ha revelado en no pocas ocasiones un envés de pesadilla.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/Queriamos%20un%20Calatrava_%20Viajes%20-%20Llatzer%20Moix.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Llatzer%20Moix/Queriamos%20un%20Calatrava_%20Viajes%20arqui%20%2857%29/Queriamos%20un%20Calatrava_%20Viajes%20-%20Llatzer%20Moix.epub" type="application/epub+zip"/>
   </entry>
 </feed>

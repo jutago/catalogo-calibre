@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:31</id>
   <title>Viajes</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="etiqueta_31.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Japón inexplorado</title>
     <id>urn:calibre:book:60</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Isabella Bird</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Por primera vez en castellano el relato de un viaje asombroso realizado en solitario por una mujer que hizo época al retratar los misterios del inexplorado Japón del siglo XIX. Aislado, cerrado a los extranjeros, muy pocos occidentales se adentraban en el interior del país, e islas como la actual Hokkaidō, habitada por los ainus, guardaban secretos sin desvelar. Auténtica pionera, mujer valiente, de sólidas convicciones, y más que probada curiosidad, Bird atraviesa la espina dorsal del norte de Japón desvelando la ignota vida rural del interior y visitando remotas tribus aborígenes como los antiquísimos ainus, de cuya cultura poco o nada se tenía noticia en Europa. No será un viaje fácil, ni cómodo. A pie, a caballo, en barco, sampán o kuruma, allá donde va despierta curiosidad y su presencia convoca muchedumbres asombradas. Valiente y nada convencional, la vemos disfrutar a pesar de la comida, las pulgas, la dificultad de los caminos, o la ausencia de intimidad en las chadoyas, mientras que su afilada mirada nos desvela un Japón rebosante de prodigioso encanto. Traducido y editado con esmero por el profesor Carlos Rubio, su lectura revive hoy el hechizo de una cultura, lejana y distinta, que no deja de sorprendernos.&lt;/p&gt;&lt;/div&gt;&lt;hr class="annotations_divider"/&gt;
@@ -34,49 +34,49 @@
  &lt;body&gt;
  &lt;/body&gt;
 &lt;/html&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/Japon%20inexplorado%20-%20Isabella%20Bird.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/Japon%20inexplorado%20-%20Isabella%20Bird.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Embajada a Tamorlán</title>
     <id>urn:calibre:book:139</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Ruy González de Clavijo</name></author>
     <summary type="html">Te encuentras frente al primer libro de viajes de la literatura castellana. Escrito en 1406 por Ruy González de Clavijo, describe el viaje (1403-1406) que por encargo del Rey Enrique III de Castilla realizó el autor a la mítica Samarcanda de Tamerlán, en la actual Uzbekistán. Es una de las joyas de la literatura medieval castellana, en el que destacan especialmente la minuciosidad de las noticias y sus descripciones. Es en muchos aspectos esta obra comparable al célebre Libro de las Maravillas, que el italiano Marco Polo escribió casi un siglo antes. La presente edición es la traducción al castellano moderno de Ramón Alba.</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/Embajada%20a%20Tamorlan%20-%20Ruy%20Gonzalez%20de%20Clavijo.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/Embajada%20a%20Tamorlan%20-%20Ruy%20Gonzalez%20de%20Clavijo.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Viaje al Japon</title>
     <id>urn:calibre:book:55</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Rudyard Kypling</name></author>
     <summary type="html">El texto de Kipling sobre el Japón, una joya de la escritura turística, de una amenidad extraordinaria, mantiene una actualidad pasmosa gracias a la casualidad que hizo de Kipling uno de los poquísimos grandes escritores occidentales que pudieron contemplar y describir el Japón moderno en los momentos mismos de su gestación, en pleno período revolucionario Meiji. Con un ritmo magistralmente medido para cautivar al lector, mediante una combinación sostenida de efectos cómicos y de brillantes pinceladas descriptivas, Kipling contrasta el Japón tradicional, rebosante de refinada belleza, con las reformas modernizadoras de un país que, sin perder conciencia de su riqueza estética y su originalidad, adopta a marchas forzadas modelos occidentales. Con el ensayo introductorio y las notas, el novelista y ensayista Emili Olcina, autor también de la traducción, ensancha y enriquece el panorama del conjunto del libro situando el viaje de Kipling al Japón en sus varios contextos: histórico, político, biográfico y literario.</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/Viaje%20al%20Japon%20-%20Rudyard%20Kypling.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/Viaje%20al%20Japon%20-%20Rudyard%20Kypling.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Viaje a Rusia</title>
     <id>urn:calibre:book:25</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Josep Pla</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/Viaje%20a%20Rusia%20-%20Josep%20Pla.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Josep%20Pla/Viaje%20a%20Rusia%20%2825%29/Viaje%20a%20Rusia%20-%20Josep%20Pla.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Paseos por Roma</title>
     <id>urn:calibre:book:34</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Aunque Henri Beyle, Stendhal (1783-1842), debe sobre todo su celebridad como escritor a novelas de la talla de "La Cartuja de Parma" o "Rojo y negro", dedicó también buena parte de su tiempo a la reflexión escrita sobre el amor, el arte, la belleza y la vida social y política. En estos "Paseos por Roma", escritos entre 1828 y 1829 y redactados como diario ficticio con toda la libertad que la idea de paseo implica, el lector de hoy encontrará plasmada con fuerza y amor la belleza y la vida de la Roma de entonces, lugar que hoy como ayer impacta aún al visitante con la misma intensidad. La presente selección ha prestado atención ante todo a la relación estética y sentimental de Stendhal con "la ciudad eterna", para cuya visita -tanto física, como en la anticipación o en el recuerdo- resulta un compañero excepcional.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/Paseos%20por%20Roma%20-%20Stendhal.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Stendhal/Paseos%20por%20Roma%20%2834%29/Paseos%20por%20Roma%20-%20Stendhal.epub" type="application/epub+zip"/>
   </entry>
 </feed>

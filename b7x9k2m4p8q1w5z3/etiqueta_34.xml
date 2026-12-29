@@ -2,17 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:34</id>
   <title>Literatura inglesa</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="etiqueta_34.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Viaje al Japon</title>
     <id>urn:calibre:book:55</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Rudyard Kypling</name></author>
     <summary type="html">El texto de Kipling sobre el Japón, una joya de la escritura turística, de una amenidad extraordinaria, mantiene una actualidad pasmosa gracias a la casualidad que hizo de Kipling uno de los poquísimos grandes escritores occidentales que pudieron contemplar y describir el Japón moderno en los momentos mismos de su gestación, en pleno período revolucionario Meiji. Con un ritmo magistralmente medido para cautivar al lector, mediante una combinación sostenida de efectos cómicos y de brillantes pinceladas descriptivas, Kipling contrasta el Japón tradicional, rebosante de refinada belleza, con las reformas modernizadoras de un país que, sin perder conciencia de su riqueza estética y su originalidad, adopta a marchas forzadas modelos occidentales. Con el ensayo introductorio y las notas, el novelista y ensayista Emili Olcina, autor también de la traducción, ensancha y enriquece el panorama del conjunto del libro situando el viaje de Kipling al Japón en sus varios contextos: histórico, político, biográfico y literario.</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/Viaje%20al%20Japon%20-%20Rudyard%20Kypling.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Rudyard%20Kypling/Viaje%20al%20Japon%20%2855%29/Viaje%20al%20Japon%20-%20Rudyard%20Kypling.epub" type="application/epub+zip"/>
   </entry>
 </feed>

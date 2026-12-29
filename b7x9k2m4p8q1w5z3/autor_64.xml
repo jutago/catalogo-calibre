@@ -2,43 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:64</id>
   <title>Gerald Durrell</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="autor_64.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Mi familia y otros animales</title>
     <id>urn:calibre:book:87</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">1</meta>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/Mi%20familia%20y%20otros%20animales%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Mi%20familia%20y%20otros%20animales%20%2887%29/Mi%20familia%20y%20otros%20animales%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Bichos y demás parientes</title>
     <id>urn:calibre:book:88</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">2</meta>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/Bichos%20y%20demas%20parientes%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/Bichos%20y%20demas%20parientes%20%2888%29/Bichos%20y%20demas%20parientes%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>El jardín de los dioses</title>
     <id>urn:calibre:book:81</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">3</meta>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/El%20jardin%20de%20los%20dioses%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Gerald%20Durrell/El%20jardin%20de%20los%20dioses%20%2881%29/El%20jardin%20de%20los%20dioses%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
   </entry>
 </feed>

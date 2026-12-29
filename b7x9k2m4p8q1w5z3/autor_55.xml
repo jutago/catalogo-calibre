@@ -2,17 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:55</id>
   <title>Miguel Ángel Cajigal Vera (El Barroquista)</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="autor_55.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Otra historia de la arquitectura</title>
     <id>urn:calibre:book:63</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Miguel Ángel Cajigal Vera (El Barroquista)</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/Otra%20historia%20de%20la%20arquitectur%20-%20Miguel%20Angel%20Cajigal%20Vera%20%28El%20B.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Miguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq/Otra%20historia%20de%20la%20arquitectura%20%2863%29/Otra%20historia%20de%20la%20arquitectur%20-%20Miguel%20Angel%20Cajigal%20Vera%20%28El%20B.epub" type="application/epub+zip"/>
   </entry>
 </feed>

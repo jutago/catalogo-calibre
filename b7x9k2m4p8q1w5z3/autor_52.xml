@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:52</id>
   <title>Isabella Bird</title>
-  <updated>2026-12-29T19:49:15Z</updated>
+  <updated>2026-12-29T19:58:55Z</updated>
   <link rel="self" href="autor_52.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Japón inexplorado</title>
     <id>urn:calibre:book:60</id>
-    <updated>2026-12-29T19:49:15Z</updated>
+    <updated>2026-12-29T19:58:55Z</updated>
     <author><name>Isabella Bird</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Por primera vez en castellano el relato de un viaje asombroso realizado en solitario por una mujer que hizo época al retratar los misterios del inexplorado Japón del siglo XIX. Aislado, cerrado a los extranjeros, muy pocos occidentales se adentraban en el interior del país, e islas como la actual Hokkaidō, habitada por los ainus, guardaban secretos sin desvelar. Auténtica pionera, mujer valiente, de sólidas convicciones, y más que probada curiosidad, Bird atraviesa la espina dorsal del norte de Japón desvelando la ignota vida rural del interior y visitando remotas tribus aborígenes como los antiquísimos ainus, de cuya cultura poco o nada se tenía noticia en Europa. No será un viaje fácil, ni cómodo. A pie, a caballo, en barco, sampán o kuruma, allá donde va despierta curiosidad y su presencia convoca muchedumbres asombradas. Valiente y nada convencional, la vemos disfrutar a pesar de la comida, las pulgas, la dificultad de los caminos, o la ausencia de intimidad en las chadoyas, mientras que su afilada mirada nos desvela un Japón rebosante de prodigioso encanto. Traducido y editado con esmero por el profesor Carlos Rubio, su lectura revive hoy el hechizo de una cultura, lejana y distinta, que no deja de sorprendernos.&lt;/p&gt;&lt;/div&gt;&lt;hr class="annotations_divider"/&gt;
@@ -34,8 +34,8 @@
  &lt;body&gt;
  &lt;/body&gt;
 &lt;/html&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/Japon%20inexplorado%20-%20Isabella%20Bird.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Isabella%20Bird/Japon%20inexplorado%20%2860%29/Japon%20inexplorado%20-%20Isabella%20Bird.epub" type="application/epub+zip"/>
   </entry>
 </feed>
