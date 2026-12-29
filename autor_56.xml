@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:56</id>
   <title>Eduardo Mendoza</title>
-  <updated>2026-12-29T03:41:00Z</updated>
+  <updated>2026-12-29T03:51:04Z</updated>
   <link rel="self" href="autor_56.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>El año del diluvio</title>
     <id>urn:calibre:book:169</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ano%20del%20diluvio%20%28169%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>El asombroso viaje de Pomponio Flato</title>
     <id>urn:calibre:book:164</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">En el siglo I de nuestra era, Pomponio Flato viaja por los confines del Imperio romano en busca de unas aguas de efectos portentosos. El azar y la precariedad de su fortuna lo llevan a Nazaret, donde va a ser ejecutado el carpintero del pueblo, convicto del brutal asesinato de un rico ciudadano. Muy a su pesar, Pomponio se ve inmerso en la solución del crimen, contratado por el más extraordinario de los clientes: el hijo del carpintero, un niño candoroso y singular, convencido de la inocencia de su padre, hombre en apariencia pacífico y taciturno, que oculta, sin embargo, un gran secreto. 
 Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas ellas, aquí se ajustan las cuentas a muchas novelas de consumo, y se construye una nueva modalidad del género más característico de Eduardo Mendoza: la trama detectivesca original e irónica, que desemboca en una sátira literaria y en una desternillante creación novelesca.</summary>
@@ -29,7 +29,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Las barbas del profeta</title>
     <id>urn:calibre:book:157</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLas%20barbas%20del%20profeta%20%28157%29%2Fcover.jpg" type="image/jpeg"/>
@@ -39,7 +39,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La ciudad de los prodigios</title>
     <id>urn:calibre:book:155</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20ciudad%20de%20los%20prodigios%20%28155%29%2Fcover.jpg" type="image/jpeg"/>
@@ -49,11 +49,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El misterio de la cripta embrujada</title>
     <id>urn:calibre:book:159</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="El detective loco" position="1"/>
-    <meta name="calibre:series" content="El detective loco"/>
-    <meta name="calibre:series_index" content="1"/>
+    <calibre:series>El detective loco</calibre:series>
+    <calibre:series_index>1</calibre:series_index>
     <summary type="html">«El misterio de la cripta embrujada» es una novela escrita por el autor español Eduardo Mendoza en 1978. La novela es del género de misterio y policíaca. La acción transcurre en Barcelona, en los últimos años de la década de 1970, tras la muerte de Francisco Franco y en plena Transición española. El comisario Flores es un inspector de la Brigada de Investigación Criminal. Ante el caso de la desaparición de una niña de un colegio internado de madres lazaristas, el inspector decide buscar ayuda en un antiguo criminal que está interno en un manicomio. Así llegan a un trato entre el interno y el comisario: si ayuda a resolver el caso, se ganará la libertad. Tras liberar al interno del manicomio, éste volverá a Barcelona tras cinco años de internamiento. Aunque ha recuperado el control de sí mismo, sigue teniendo su viejo instinto que le permite inventarse identidades, suplantar a otros o abrir puertas sin llaves. Volverá a ver a su hermana y se involucrará en una historia en la que un adinerado industrial catalán quiere esconder el cuerpo de un muerto. Intentando tapar esta muerte se producirán delitos varios (muertes, drogas…), que el exinterno conseguirá resolver con la ayuda de una exalumna del colegio, Mercedes.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20misterio%20de%20la%20cripta%20embrujada%20%28159%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20misterio%20de%20la%20cripta%20embrujada%20%28159%29%2Fcover.jpg" type="image/jpeg"/>
@@ -62,11 +61,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El laberinto de las aceitunas</title>
     <id>urn:calibre:book:156</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="El detective loco" position="2"/>
-    <meta name="calibre:series" content="El detective loco"/>
-    <meta name="calibre:series_index" content="2"/>
+    <calibre:series>El detective loco</calibre:series>
+    <calibre:series_index>2</calibre:series_index>
     <summary type="html">El protagonista abandona el sanatorio mental en el que ha estado seis años recluido para cumplir una sencilla misión: llevar hasta Madrid un maletín que contiene una estimable cantidad de dinero. La empresa topa, sin embargo, con serias dificultades. Desde Barcelona, con la ayuda de Emilia Corrales, alias «Suzanna Trash», y del estrambótico don Plutarquete Pajarell, nuestro singular detective se enfrenta a una enrevesada trama en la que intervienen actores frustrados, magnates de las aceitunas, algún que otro monje y seis ingenieros espaciales.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20laberinto%20de%20las%20aceitunas%20%28156%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20laberinto%20de%20las%20aceitunas%20%28156%29%2Fcover.jpg" type="image/jpeg"/>
@@ -75,11 +73,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La aventura del tocador de señoras</title>
     <id>urn:calibre:book:154</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="El detective loco" position="3"/>
-    <meta name="calibre:series" content="El detective loco"/>
-    <meta name="calibre:series_index" content="3"/>
+    <calibre:series>El detective loco</calibre:series>
+    <calibre:series_index>3</calibre:series_index>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20aventura%20del%20tocador%20de%20senoras%20%28154%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20aventura%20del%20tocador%20de%20senoras%20%28154%29%2Fcover.jpg" type="image/jpeg"/>
@@ -88,11 +85,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El enredo de la bolsa y la vida</title>
     <id>urn:calibre:book:160</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="El detective loco" position="4"/>
-    <meta name="calibre:series" content="El detective loco"/>
-    <meta name="calibre:series_index" content="4"/>
+    <calibre:series>El detective loco</calibre:series>
+    <calibre:series_index>4</calibre:series_index>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20enredo%20de%20la%20bolsa%20y%20la%20vida%20%28160%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20enredo%20de%20la%20bolsa%20y%20la%20vida%20%28160%29%2Fcover.jpg" type="image/jpeg"/>
@@ -101,11 +97,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El secreto de la modelo extraviada</title>
     <id>urn:calibre:book:167</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="El detective loco" position="5"/>
-    <meta name="calibre:series" content="El detective loco"/>
-    <meta name="calibre:series_index" content="5"/>
+    <calibre:series>El detective loco</calibre:series>
+    <calibre:series_index>5</calibre:series_index>
     <summary type="html">En la nueva novela de Eduardo Mendoza, &lt;i&gt;El secreto de la modelo extraviada&lt;/i&gt;, el detective loco que protagonizó &lt;i&gt;El misterio de la cripta embrujada, El laberinto de las aceitunas&lt;/i&gt; y recientemente &lt;i&gt;El enredo de la bolsa y la vida&lt;/i&gt; recuerda un caso aparentemente cerrado de los ochenta y no ceja en su empeño de resolverlo más de veinte años después. El detective más divertido de la narrativa española nos cuenta aquí su doble aventura:«Para el que ha pasado buena parte de su vida encerrado en un manicomio, aunque sea injustamente, como es mi caso, una reacción absurda no tiene nada de particular, aunque eso suponga meterse en líos. La cuestión es que un incidente trivial me trajo recuerdos y viajé al pasado (con la memoria, ya he dicho que no estoy loco). Años atrás me vi envuelto en un asunto feo. Habían asesinado a una modelo y me culpaban a mí. Por supuesto, sin razón: una modelo no haría caso a un tipo como yo ni asesinándola. Simplemente, había un oscuro enredo, estaba metida gente importante y pensaron que yo podía servir de cabeza de turco o de conejillo de indias, o como sea que se llame el desgraciado que paga los platos rotos. Para salvar el pellejo tuve que recurrir a mi ingenio y a métodos poco convencionales y pedir ayuda a personas de mi círculo, no siempre recomendables. No sé si salí bien parado del intento, pero salí. Ahora todo aquello ya es agua pasada. Sin embargo, un impulso me ha hecho volver sobre mis pasos, recorrer los antiguos escenarios, buscar a las personas que fueron protagonistas de aquel oscuro caso, y resolverlo por fin. Pero las cosas han cambiado. No sólo las personas y la forma de vivir, sino sobre todo la ciudad. En aquella época, Barcelona era una cochambre. Hoy es la ciudad más visitada y admirada. ¡Quién nos lo iba a decir! La Barcelona del presente no tiene nada que ver con la Barcelona del pasado. ¿O sí?».</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20secreto%20de%20la%20modelo%20extraviada%20%28167%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20secreto%20de%20la%20modelo%20extraviada%20%28167%29%2Fcover.jpg" type="image/jpeg"/>
@@ -114,7 +109,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La intriga del funeral inconveniente</title>
     <id>urn:calibre:book:187</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">LIBR13969352</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20intriga%20del%20funeral%20inconvenient%20%28187%29%2Fcover.jpg" type="image/jpeg"/>
@@ -124,7 +119,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Riña de gatos. Madrid 1936</title>
     <id>urn:calibre:book:158</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FRina%20de%20gatos.%20Madrid%201936%20%28158%29%2Fcover.jpg" type="image/jpeg"/>
@@ -134,7 +129,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Sin noticias de Gurb</title>
     <id>urn:calibre:book:65</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Sin noticias de Gurb es sin duda el libro más excéntrico de cuantos he escrito. No hay en él una sola sombra de melancolía. Es una mirada sobre el mundo asombrada, un punto desamparada, pero sin asomo de tragedia ni de censura.» Eduardo Mendoza Perdido en la Barcelona preolímpica, el extraterrestre Gurb pone al servicio de su supervivencia la extraña cualidad de adoptar el aspecto que le plazca. Se pierde con la apariencia de Marta Sánchez, mientras su compañero alienígena inicia la búsqueda en la jungla urbana. Por su diario personal vamos conociendo las increíbles peripecias de un extraterrestre en Barcelona. En este relato de carácter paródico y satírico la invención de Eduardo Mendoza convierte la Barcelona cotidiana y absurda en el escenario de una carnavalada. Tras las máscaras pintarrajedas y grotescas se revela el verdadero rostro del hombre urbano actual y, tras el estilo literario, la acerada conciencia artística del escritor.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -145,7 +140,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Tres enigmas para la Organización</title>
     <id>urn:calibre:book:168</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTres%20enigmas%20para%20la%20Organizacion%20%28168%29%2Fcover.jpg" type="image/jpeg"/>
@@ -155,11 +150,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El rey recibe</title>
     <id>urn:calibre:book:161</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="Las tres leyes del movimiento" position="1"/>
-    <meta name="calibre:series" content="Las tres leyes del movimiento"/>
-    <meta name="calibre:series_index" content="1"/>
+    <calibre:series>Las tres leyes del movimiento</calibre:series>
+    <calibre:series_index>1</calibre:series_index>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20rey%20recibe%20%28161%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20rey%20recibe%20%28161%29%2Fcover.jpg" type="image/jpeg"/>
@@ -168,11 +162,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El negociado del yin y el yang</title>
     <id>urn:calibre:book:146</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="Las tres leyes del movimiento" position="2"/>
-    <meta name="calibre:series" content="Las tres leyes del movimiento"/>
-    <meta name="calibre:series_index" content="2"/>
+    <calibre:series>Las tres leyes del movimiento</calibre:series>
+    <calibre:series_index>2</calibre:series_index>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20negociado%20del%20yin%20y%20el%20yang%20%28146%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20negociado%20del%20yin%20y%20el%20yang%20%28146%29%2Fcover.jpg" type="image/jpeg"/>
@@ -181,11 +174,10 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Transbordo en Moscú</title>
     <id>urn:calibre:book:166</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
-    <opds:series name="Las tres leyes del movimiento" position="3"/>
-    <meta name="calibre:series" content="Las tres leyes del movimiento"/>
-    <meta name="calibre:series_index" content="3"/>
+    <calibre:series>Las tres leyes del movimiento</calibre:series>
+    <calibre:series_index>3</calibre:series_index>
     <summary type="html">&lt;p&gt;Marido ejemplar de día. Agente secreto de noche. Vuelve Rufo Batalla.&lt;/p&gt;&lt;p&gt;Las aventuras de Rufo Batalla parecen encaminarse al remansamiento cuando contrae matrimonio con una rica heredera, pero no consigue olvidar al príncipe Tukuulo y a su exquisita esposa. La agitada transición política española ha dado paso a una prosperidad económica que parece destinada a no tener fin. Mientras, la caída del muro de Berlín culmina un proceso de transformación que presagia el descalabro de la URSS, y de repente lo que parecía una locura, la conquista del reino de Livonia, se vuelve posible.&lt;/p&gt;&lt;p&gt;Siempre por razones ajenas a su voluntad, Rufo Batalla viaja a Londres, Nueva York, Viena o Moscú y se enfrenta a situaciones insólitas, obligado a desempeñar papeles que nunca habría elegido. Pero cuando descubre que el servicio de inteligencia soviético anda tras el príncipe, Rufo se dará cuenta de que la vida familiar y la de agente secreto no son fáciles de compaginar.&lt;/p&gt;&lt;p&gt;Asiste el lector a los fenómenos sociales de la etapa final del siglo &lt;small&gt;XX&lt;/small&gt; a través de la impagable mirada de un Rufo Batalla dividido entre una plácida existencia y su compromiso con el pretendiente a un trono de opereta. Nada de cuanto le sucede, sin embargo, le hace perder la compostura. El fin de siglo presagia cambios irreversibles, pero siempre quedarán algunas certezas: la fe en la razón, el arte y la prosa chispeante y aguda del gran narrador Eduardo Mendoza.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTransbordo%20en%20Moscu%20%28166%29%2Fcover.jpg" type="image/jpeg"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTransbordo%20en%20Moscu%20%28166%29%2Fcover.jpg" type="image/jpeg"/>
@@ -194,7 +186,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El último trayecto de Horacio Dos</title>
     <id>urn:calibre:book:165</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">Al comandante Horacio Dos le ha sido asignada una incierta misión en atención a su incompetencia y desfachatez. Como jefe de una estrafalaria expedición, surcará el espacio en condiciones extremadamente precarias junto a los peculiares pasajeros de su nave: los Delincuentes, las Mujeres Descarriadas y los Ancianos Improvidentes. Durante este viaje, que les deparará incontables aventuras, habrá paternidades y filiaciones secretas, espectáculos cortesanos que ocultan una realidad cutre y desportillada, luchas por sobrevivir de pillos y buscavidas, y mucho susto y sorpresa. En definitiva, una fabulación que participa de la ironía, de la parodia, el folletín y la picaresca y que, en un recorrido sideral, nos lleva a descubrir nuestra propia condición tras una galería de máscaras.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ultimo%20trayecto%20de%20Horacio%20Dos%20%28165%29%2Fcover.jpg" type="image/jpeg"/>
@@ -204,7 +196,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La verdad sobre el caso Savolta</title>
     <id>urn:calibre:book:153</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20verdad%20sobre%20el%20caso%20Savolta%20%28153%29%2Fcover.jpg" type="image/jpeg"/>

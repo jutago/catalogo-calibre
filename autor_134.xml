@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:134</id>
   <title>Anaya Touring</title>
-  <updated>2026-12-29T03:41:00Z</updated>
+  <updated>2026-12-29T03:51:04Z</updated>
   <link rel="self" href="autor_134.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Guía Viva Menorca</title>
     <id>urn:calibre:book:223</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">Esta guía ofrece toda la información útil y actualizada necesaria para conocer los encantos de la isla de Menorca.
 Al principio de la guía hay un mapa de carreteras escala 1:300.000 con todas las localidades y lugares que aparecen en ella.
@@ -25,7 +25,7 @@ El carácter práctico de esta guía se ve reforzado por su información cartogr
   <entry>
     <title>Guía Viva País Vasco</title>
     <id>urn:calibre:book:224</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">La mejor información sobre el País Vasco completamente actualizada.
 Al principio de la guía hay un mapa de carreteras escala 1:800.000 con todas las localidades y lugares que aparecen en ella. En el apartado titulado El País Vasco de la A a la Z se encuentran ordenados alfabéticamente los lugares turísticos y espacios naturales más significativos de Euskadi. La descripción de cada uno de ellos consta de secciones fijas como Info, Transportes, Visita, Alojamientos, Tapeo, Restaurantes, Cafés, La Noche, Compras, Fiestas...

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:82</id>
   <title>Enric Juliana</title>
-  <updated>2026-12-29T03:41:00Z</updated>
+  <updated>2026-12-29T03:51:04Z</updated>
   <link rel="self" href="autor_82.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Aquí no hemos venido a estudiar</title>
     <id>urn:calibre:book:184</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Enric Juliana</name></author>
     <summary type="html">&lt;p&gt;Una controversia histórica y una discusión política: la vía de la acción y la confrontación contra la lucha como carrera de fondo. Prisión de Burgos, diciembre de 1962. Seis presidiarios —uniforme de color marrón, cara helada— discuten sentados entre dos literas de una de las celdas del penal más frío de España. Es una reunión del comité del Partido Comunista de España en la prisión. El régimen aparentemente se tambalea y uno de los presos, el vasco Ramón Ormazábal, predica a sus compañeros: «¡Aquí no hemos venido a estudiar!». Manuel Moreno Mauricio, antiguo guerrillero, recluido desde 1947, y secretario de organización, no está de acuerdo. Aquí hemos venido a estudiar. Ambos intuyen que algo está cambiando, pero llegan a conclusiones distintas. Ormazábal cree que hay que acelerar la lucha, liderar una oleada de protestas desde el interior del penal, convocar huelgas de hambre y desafiar cada día a la autoridad. Moreno cree que los presos tienen que prepararse intelectualmente para la libertad y defiende una resistencia a largo plazo. ¿Se tambaleaba de verdad el franquismo o era solo una quimera? ¿Estudiar o pasar a la acción? ¿Ir paso a paso o acelerar? Dilemas de ayer, de hoy y de siempre. A partir de la historia de los protagonistas de aquella discusión, este libro pone el foco en aspectos claves del franquismo y de sus principales opositores, no muy analizados en la actualidad: el papel trascendental de un economista republicano y catalán en la estabilización de la economía española, la apuesta de Churchill por la continuidad de la dictadura de Franco, la supervivencia del franquismo gracias a la protección norteamericana, las durísimas contiendas en el núcleo del Partido Comunista, la apuesta del Kremlin por la restauración de la monarquía o las palabras de Mao Zedong a favor del ingreso de España en el Mercado Común.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FAqui%20no%20hemos%20venido%20a%20estudiar%20%28184%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Viaje a un Nuevo Mundo</title>
     <id>urn:calibre:book:103</id>
-    <updated>2026-12-29T03:41:00Z</updated>
+    <updated>2026-12-29T03:51:04Z</updated>
     <author><name>Esteban Hernández &amp; Enric Juliana</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FViaje%20a%20un%20Nuevo%20Mundo%20%28103%29%2Fcover.jpg" type="image/jpeg"/>
