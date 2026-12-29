@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:all</id>
   <title>Todos los libros</title>
-  <updated>2026-12-29T03:16:40Z</updated>
+  <updated>2026-12-29T03:24:01Z</updated>
   <link rel="self" href="todos.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Tokyo Vice</title>
     <id>urn:calibre:book:40</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Jake Adelstein</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJake%20Adelstein%2FTokyo%20Vice%20%2840%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Guía Viva Menorca</title>
     <id>urn:calibre:book:223</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">Esta guía ofrece toda la información útil y actualizada necesaria para conocer los encantos de la isla de Menorca.
 Al principio de la guía hay un mapa de carreteras escala 1:300.000 con todas las localidades y lugares que aparecen en ella.
@@ -35,7 +35,7 @@ El carácter práctico de esta guía se ve reforzado por su información cartogr
   <entry>
     <title>Guía Viva País Vasco</title>
     <id>urn:calibre:book:224</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">La mejor información sobre el País Vasco completamente actualizada.
 Al principio de la guía hay un mapa de carreteras escala 1:800.000 con todas las localidades y lugares que aparecen en ella. En el apartado titulado El País Vasco de la A a la Z se encuentran ordenados alfabéticamente los lugares turísticos y espacios naturales más significativos de Euskadi. La descripción de cada uno de ellos consta de secciones fijas como Info, Transportes, Visita, Alojamientos, Tapeo, Restaurantes, Cafés, La Noche, Compras, Fiestas...
@@ -50,7 +50,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Eichmann en Jerusalén</title>
     <id>urn:calibre:book:80</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FHannah%20Arendt%2FEichmann%20en%20Jerusalen%20%2880%29%2Fcover.jpg" type="image/jpeg"/>
@@ -60,7 +60,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Los orígenes del totalitarismo</title>
     <id>urn:calibre:book:28</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En Los orígenes del totalitarismo Hannah Arendt desentraña las corrientes subterráneas en la historia europea que prepararon el advenimiento del fenómeno totalitario y caracteriza las instituciones, la ideología y la práctica de los regímenes estalinista y hitleriano. La primera parte -Antisemitismo- está dedicada al ascenso y expansión a lo largo del siglo XIX de una ideología que terminaría por convertirse en catalizador del movimiento nazi, mientras que la segunda -Imperialismo- analiza la génesis y los rasgos del imperialismo europeo desde finales del siglo XIX hasta la Gran Guerra de 1914, y la tercera -Totalitarismo- está dedicada al análisis de los totalitarismos nazi y soviético no como "una exacerbación de los regímenes dictatoriales anteriores", sino en términos de su "radical novedad histórica", tal y como explica Salvador Giner en su prólogo a la presente edición en un volumen de este clásico de la filosofía moral política. De Hannah Arendt (1906-1975) Alianza Editorial ha publicado también Sobre la revolución y Sobre la violencia.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -71,7 +71,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Short Science Fiction</title>
     <id>urn:calibre:book:151</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Isaac Asimov</name></author>
     <summary type="html">&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/isaac-asimov"&gt;Isaac Asimov’s&lt;/a&gt; reputation precedes him; his prolific output of science fiction novels and short stories between the 1940s and the 1990s, along with his many Hugo and Nebula awards, cemented his reputation as the premier science fiction author of his time. His writing, at least in the first half of his career, focused on “hard” science fiction: stories that were broadly founded in realistic science. Indeed, as well as writing fiction, he was a professor of biochemistry, and wrote a wide variety of popular science essays and books.&lt;/p&gt;
 			&lt;p&gt;This collection brings together the few Asimov science fiction short stories that are currently known to have passed into the U.S. public domain, arranged in order of publication. It includes one focused on robots and the positronic brain, a subject that he would return to many times over his career.&lt;/p&gt;</summary>
@@ -82,7 +82,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Baumgartner</title>
     <id>urn:calibre:book:30</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Paul Auster</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPaul%20Auster%2FBaumgartner%20%2830%29%2Fcover.jpg" type="image/jpeg"/>
@@ -92,7 +92,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>And A Voice to Sing With</title>
     <id>urn:calibre:book:47</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Joan Baez</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;&lt;strong&gt;• The perfect time for a reissue: In October 2009, PBS will air a ninety-minute primetime special on Joan Baez as part of the Emmy Award-winning American Masters series.&lt;/strong&gt; Told often from Baez’s perspective, but supported by a rich performance and historical archive, the documentary centers on her career as a musician, power as an artist, those who influenced her, and those she championed. She will also be on a 27-city U.S. tour starting July 2009..&lt;/p&gt;
@@ -104,7 +104,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>SPQR: una historia de la antigua Roma</title>
     <id>urn:calibre:book:185</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Mary Beard</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMary%20Beard%2FSPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29%2Fcover.jpg" type="image/jpeg"/>
@@ -114,7 +114,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Japón inexplorado</title>
     <id>urn:calibre:book:60</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Isabella Bird</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Por primera vez en castellano el relato de un viaje asombroso realizado en solitario por una mujer que hizo época al retratar los misterios del inexplorado Japón del siglo XIX. Aislado, cerrado a los extranjeros, muy pocos occidentales se adentraban en el interior del país, e islas como la actual Hokkaidō, habitada por los ainus, guardaban secretos sin desvelar. Auténtica pionera, mujer valiente, de sólidas convicciones, y más que probada curiosidad, Bird atraviesa la espina dorsal del norte de Japón desvelando la ignota vida rural del interior y visitando remotas tribus aborígenes como los antiquísimos ainus, de cuya cultura poco o nada se tenía noticia en Europa. No será un viaje fácil, ni cómodo. A pie, a caballo, en barco, sampán o kuruma, allá donde va despierta curiosidad y su presencia convoca muchedumbres asombradas. Valiente y nada convencional, la vemos disfrutar a pesar de la comida, las pulgas, la dificultad de los caminos, o la ausencia de intimidad en las chadoyas, mientras que su afilada mirada nos desvela un Japón rebosante de prodigioso encanto. Traducido y editado con esmero por el profesor Carlos Rubio, su lectura revive hoy el hechizo de una cultura, lejana y distinta, que no deja de sorprendernos.&lt;/p&gt;&lt;/div&gt;&lt;hr class="annotations_divider"/&gt;
@@ -147,7 +147,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>The Veneto with Venice</title>
     <id>urn:calibre:book:32</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Blue Guides</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;This easy-to-carry guide includes all the main cities of this exceptionally rich region of Italy: Venice, Padua, Verona and Vicenza. Also included are the shores of Lake Garda, the peaks of the Dolomites and the wetlands of the Po Delta. Author Alta Macadam explores the history, art, architecture and landscape of this beautiful area, iincluding carefully researched recommendations of hotels and restaurants.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -158,7 +158,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>2666</title>
     <id>urn:calibre:book:183</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Roberto Bolaño</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRoberto%20Bolano%2F2666%20%28183%29%2Fcover.jpg" type="image/jpeg"/>
@@ -168,7 +168,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El laberinto español</title>
     <id>urn:calibre:book:19</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Brenan</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En este ensayo, Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española. El autor era un inglés enamorado de España, y en 1936 hacía cerca de veinte años que residía en nuestro país, en contacto cotidiano con sus gentes y dedicado al estudio de sus problemas. Durante cierto tiempo, antes de exiliarse, compartió con el pueblo su tragedia. En los años siguientes completó sus conocimientos en la biblioteca del Museo Británico, y el resultado de esta doble experiencia fue esta obra. El laberinto español desmenuza los problemas de la España anterior a 1936, prestando una especial atención a los años de la Segunda República. Análisis histórico, económico, político y social, esta obra es considerada en el mundo de habla inglesa como la mejor introducción para el profano que desee iniciar una especialización en temas hispánicos o simplemente informarse acerca de ellos. Para los más entendidos ofrece una síntesis admirable de la España del siglo xx.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -179,7 +179,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Otra historia de la arquitectura</title>
     <id>urn:calibre:book:63</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Miguel Ángel Cajigal Vera (El Barroquista)</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMiguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq%2FOtra%20historia%20de%20la%20arquitectura%20%2863%29%2Fcover.jpg" type="image/jpeg"/>
@@ -189,7 +189,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Fariña</title>
     <id>urn:calibre:book:148</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Nacho Carretero</name></author>
     <summary type="html">&lt;div&gt;&lt;meta name="Title" content=""&gt;&lt;meta name="Keywords" content=""&gt;&lt;meta name="ProgId" content="Word.Document"&gt;&lt;meta name="Generator" content="Microsoft Word 14"&gt;&lt;meta name="Originator" content="Microsoft Word 14"&gt;&lt;link rel="File-List" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_filelist.xml"&gt;&lt;link rel="themeData" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_themedata.xml"&gt;&lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;&lt;meta name="Title" content=""&gt;&lt;meta name="Keywords" content=""&gt;&lt;meta name="ProgId" content="Word.Document"&gt;&lt;meta name="Generator" content="Microsoft Word 14"&gt;&lt;meta name="Originator" content="Microsoft Word 14"&gt;&lt;link rel="File-List" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_filelist.xml"&gt;&lt;link rel="themeData" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_themedata.xml"&gt;&lt;style&gt; &lt;/style&gt;&lt;/p&gt;&lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Coca, farlopa, perico, merca, &lt;em&gt;Fariña.&lt;/em&gt;&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Nunca Galicia comercializó un producto con tanto éxito. Aunque ahora parezca una pesadilla lejana, en los años 90 el 80 por ciento de la cocaína desembarcaba en Europa por las costas gallegas.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Aparte de su privilegiada posición geográfica, Galicia disponía de todos los ingredientes necesarios para convertirse en una «nueva Sicilia»: atraso económico, una centenaria tradición de contrabando por tierra, mar y ría, y un clima de admiración y tolerancia hacia una cultura delictiva heredada de la época de los «inofensivos» y «benefactores» capos del tabaco. Los clanes, poderosos y herméticos, crecieron en un clima de impunidad afianzada gracias a la desidia (cuando no complicidad) de la clase política y de las fuerzas de seguridad.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;A través de testimonios directos de capos, pilotos de planeadoras, arrepentidos, jueces, policías, periodistas y madres de toxicómanos, Nacho Carretero retrata con minuciosidad un paisaje criminal con frecuencia infravalorado. En el imaginario popular, ese costumbrismo &lt;em&gt;kitsch&lt;/em&gt; de capos con zuecos y relojes de oro ha oscurecido el potencial destructivo de un fenómeno que arrasó el tejido social, económico y político de Galicia.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;&lt;em&gt;Fariña&lt;/em&gt; incluye, además, un repaso inédito por los clanes que siguen operando hoy en día. Porque en contra de la creencia mediática y popular —tal y como demuestra este libro—, el narcotráfico sigue vivo en Galicia.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;No se debe olvidar lo que todavía no ha terminado.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;/div&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FNacho%20Carretero%2FFarina%20%28148%29%2Fcover.jpg" type="image/jpeg"/>
@@ -199,7 +199,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El Día del Watusi</title>
     <id>urn:calibre:book:35</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Publicada por primera vez en tres volúmenes entre 2002 y 2003, &lt;em&gt;El día del Watus&lt;/em&gt; supuso la consagración de Francisco Casavella como uno de los talentos mayores de nuestras letras. Novela inagotable sobre «los cómos, los porqués, los para qués y los y qués» de la transición española, en palabras del autor, su relectura da por buena la imagen casavelliana del novelista como el guía mestizo de los westerns, aquel que se avanza a la tropa, se expresa en un lenguaje extraño y nos avisa de que las cosas no son lo que parecen. Recapitulemos. Barcelona, enero de 1995: a Fernando Atienza, un arribista más bien cómico y en las últimas, le encargan un Informe Confidencial acerca de uno de esos personajes oscuros que frecuentan indistintamente las páginas de tribunales y los ecos de sociedad de los periódicos. En un contexto de disolución de la democracia a golpe de escándalos políticos y financieros y de pequeñas y grandes claudicaciones, Atienza se dispone a repasar la historia de su ciudad y de su país. Pero también la de su vida. Todo empezó el 15 de agosto de 1971, el día en que con su amigo Pepito el Yeyé corrió detrás del Watusi por toda Barcelona para avisarle de que lo buscaban por la violación y el asesinato de la hija del cabecilla del barrio. rancisco Casavella murió repentinamente a los cuarenta y cinco años, en diciembre de 2008, mientras escribía una nueva novela que recuperaba el personaje de Fernando Atienza. Tampoco él había podido abandonar el mundo del Watusi. Y, como el propio Watusi, la gran novela de Francisco Casavella se ha convertido en un auténtico mito. La recuperamos en un volumen, con las últimas correcciones que incorporó el autor y con prólogos de Kiko Amat, Carlos Zanón y Miqui Otero.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -210,7 +210,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Un enano español se suicida en Las Vegas</title>
     <id>urn:calibre:book:45</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Redonda y excitante, cinematográfica y sorpresiva: la novela que confirmó el talento de Francisco Casavella. Para Ignacio Losada, los sucesivos y descacharrantes reencuentros con Carlos, su hermano mayor, un jugador yeyé en las últimas, supondrán bastante más que el ejercicio de la piedad con alguien acosado, simultáneamente, por la sed metafísica y un ejército de matones; una transferencia de gestos y culpas le enfrentará a la fragilidad de sus entusiasmos y al presagio constante de la tragedia, para depositarle bruscamente en los demasiado ciertos páramos de la edad adulta. Entre trepidantes aventuras en el bajo mundo barcelonés, reservados dudosos y tugurios, ardides, fugas y envites, bajo la invocación de Chester Winchester, el enano español que se suicidó en Las Vegas tras el logro de un imposible en la mítica del jugador, los dos hermanos rendirán tributo al azar y al cálculo, que han hecho de ellos lo que son y lo que serán en una ciudad en la que, en palabras de Alfonso Costafreda, «todo temor mío encuentra aquí su nombre».Una espléndida e inquietante novela con la que Francisco Casavella confirmaba plenamente las esperanzas suscitadas por El triunfo, su celebrada ópera prima; una pieza tan excitante como equilibrada, llena de giros sorprendentes y mecanismos cinematográficos, erigida sobre un subtexto de mentiras, imposturas, ficciones, falacias. Con encendida viveza y estimulante variedad de registros, he aquí una de las obras más redondas de un autor que dejaba con ella de ser promesa para convertirse en realidad palpable, que el paso de los años no ha hecho más que ratificar.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -221,7 +221,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El secreto de las fiestas</title>
     <id>urn:calibre:book:144</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFrancisco%20Casavella%2FEl%20secreto%20de%20las%20fiestas%20%28144%29%2Fcover.jpg" type="image/jpeg"/>
@@ -231,7 +231,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Don Quijote de la Mancha</title>
     <id>urn:calibre:book:61</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Miguel de Cervantes</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMiguel%20de%20Cervantes%2FDon%20Quijote%20de%20la%20Mancha%20%2861%29%2Fcover.jpg" type="image/jpeg"/>
@@ -241,7 +241,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El lápiz</title>
     <id>urn:calibre:book:91</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Raymond Chandler</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRaymond%20Chandler%2FEl%20lapiz%20%2891%29%2Fcover.jpg" type="image/jpeg"/>
@@ -251,7 +251,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>A sangre y fuego</title>
     <id>urn:calibre:book:51</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113292</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FA%20sangre%20y%20fuego%20%2851%29%2Fcover.jpg" type="image/jpeg"/>
@@ -261,7 +261,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Juan Belmonte, matador de toros</title>
     <id>urn:calibre:book:92</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113029</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FJuan%20Belmonte%2C%20matador%20de%20toros%20%2892%29%2Fcover.jpg" type="image/jpeg"/>
@@ -271,7 +271,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El maestro Juan Martínez que estaba allí</title>
     <id>urn:calibre:book:85</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113156</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FEl%20maestro%20Juan%20Martinez%20que%20estaba%20%2885%29%2Fcover.jpg" type="image/jpeg"/>
@@ -281,7 +281,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Tres periodistas en la revolución de Asturias</title>
     <id>urn:calibre:book:82</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FTres%20periodistas%20en%20la%20revolucion%20de%20%2882%29%2Fcover.jpg" type="image/jpeg"/>
@@ -291,7 +291,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El Tercer Reich</title>
     <id>urn:calibre:book:41</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Thomas Childers</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FThomas%20Childers%2FEl%20Tercer%20Reich%20%2841%29%2Fcover.jpg" type="image/jpeg"/>
@@ -301,7 +301,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Las amistades peligrosas</title>
     <id>urn:calibre:book:180</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Pierre Choderlos de Laclos</name></author>
     <summary type="html">LIBR9983108</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPierre%20Choderlos%20de%20Laclos%2FLas%20amistades%20peligrosas%20%28180%29%2Fcover.jpg" type="image/jpeg"/>
@@ -311,7 +311,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El corazón de las tinieblas</title>
     <id>urn:calibre:book:49</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Joseph Conrad</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoseph%20Conrad%2FEl%20corazon%20de%20las%20tinieblas%20%2849%29%2Fcover.jpg" type="image/jpeg"/>
@@ -321,7 +321,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Alguien que anda por ahí</title>
     <id>urn:calibre:book:233</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FAlguien%20que%20anda%20por%20ahi%20%28233%29%2Fcover.jpg" type="image/jpeg"/>
@@ -331,7 +331,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Cuentos completos I</title>
     <id>urn:calibre:book:230</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FCuentos%20completos%20I%20%28230%29%2Fcover.jpg" type="image/jpeg"/>
@@ -341,7 +341,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Cuentos completos II</title>
     <id>urn:calibre:book:234</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FCuentos%20completos%20II%20%28234%29%2Fcover.jpg" type="image/jpeg"/>
@@ -351,7 +351,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Historias de cronopios y de famas</title>
     <id>urn:calibre:book:231</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FHistorias%20de%20cronopios%20y%20de%20famas%20%28231%29%2Fcover.jpg" type="image/jpeg"/>
@@ -361,7 +361,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Queremos tanto a Glenda</title>
     <id>urn:calibre:book:94</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FQueremos%20tanto%20a%20Glenda%20%2894%29%2Fcover.jpg" type="image/jpeg"/>
@@ -371,7 +371,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Rayuela</title>
     <id>urn:calibre:book:191</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FRayuela%20%28191%29%2Fcover.jpg" type="image/jpeg"/>
@@ -381,7 +381,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Los reyes</title>
     <id>urn:calibre:book:232</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FLos%20reyes%20%28232%29%2Fcover.jpg" type="image/jpeg"/>
@@ -391,7 +391,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Salvo el crepúsculo</title>
     <id>urn:calibre:book:235</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FSalvo%20el%20crepusculo%20%28235%29%2Fcover.jpg" type="image/jpeg"/>
@@ -401,7 +401,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Manuel Chaves Nogales</title>
     <id>urn:calibre:book:93</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Francisco Cánovas Sánchez</name></author>
     <summary type="html">LIBR9977698</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFrancisco%20Canovas%20Sanchez%2FManuel%20Chaves%20Nogales%20%2893%29%2Fcover.jpg" type="image/jpeg"/>
@@ -411,7 +411,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Vernon Subutex 1</title>
     <id>urn:calibre:book:27</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Virginie Despentes</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FVirginie%20Despentes%2FVernon%20Subutex%201%20%2827%29%2Fcover.jpg" type="image/jpeg"/>
@@ -421,7 +421,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>La España de las piscinas</title>
     <id>urn:calibre:book:122</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Jorge Dioni López</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJorge%20Dioni%20Lopez%2FLa%20Espana%20de%20las%20piscinas%20%28122%29%2Fcover.jpg" type="image/jpeg"/>
@@ -431,7 +431,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Mierdificación</title>
     <id>urn:calibre:book:125</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cory Doctorow</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCory%20Doctorow%2FMierdificacion%20%28125%29%2Fcover.jpg" type="image/jpeg"/>
@@ -441,7 +441,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Bichos y demás parientes</title>
     <id>urn:calibre:book:88</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2Fcover.jpg" type="image/jpeg"/>
@@ -451,7 +451,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El jardín de los dioses</title>
     <id>urn:calibre:book:81</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2Fcover.jpg" type="image/jpeg"/>
@@ -461,7 +461,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Mi familia y otros animales</title>
     <id>urn:calibre:book:87</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2Fcover.jpg" type="image/jpeg"/>
@@ -471,7 +471,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El tiempo amarillo</title>
     <id>urn:calibre:book:43</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Fernando Fernán Gómez</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
@@ -481,7 +481,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Juan March</title>
     <id>urn:calibre:book:86</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Pere Ferrer</name></author>
     <summary type="html">LIBR9190481</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPere%20Ferrer%2FJuan%20March%20%2886%29%2Fcover.jpg" type="image/jpeg"/>
@@ -491,7 +491,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Historia crítica de la arquitectura moderna</title>
     <id>urn:calibre:book:62</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Kenneth Frampton</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FKenneth%20Frampton%2FHistoria%20critica%20de%20la%20arquitectura%20%2862%29%2Fcover.jpg" type="image/jpeg"/>
@@ -501,7 +501,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Geronimo’s Story of His Life</title>
     <id>urn:calibre:book:192</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Geronimo</name></author>
     <summary type="html">&lt;p&gt;In the mid 1800s, few names could strike as much fear into the hearts of the settlers of the Western U.S. than &lt;a href="https://standardebooks.org/ebooks/geronimo"&gt;Geronimo&lt;/a&gt;, the famous Apache leader. Born in what was then Mexico, but is now modern New Mexico, he was raised in the Apache tradition. When he was a young man, a group of Mexican soldiers raided his camp, killing his wife and children and instilling in him a lifelong hatred of Mexicans.&lt;/p&gt;
 			&lt;p&gt;Geronimo spent the next years of his life leading raids against his foes the Mexicans, and, once the U.S. annexed Mexican territory at the end of the Mexican-American War, against the new American settlers as well. Only after the U.S. government began forcing Native Americans onto reservations and deployed over 5,000 troops to combat Apache resistance did Geronimo finally surrender. He remained a U.S. prisoner of war for the rest of his life.&lt;/p&gt;
@@ -514,7 +514,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>The History of the Decline and Fall of the Roman Empire</title>
     <id>urn:calibre:book:195</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Edward Gibbon</name></author>
     <summary type="html">&lt;p&gt;&lt;i&gt;The History of the Decline and Fall of the Roman Empire&lt;/i&gt; tells the story of the Roman Empire from the time of Trajan in the third century to the fall of Constantinople in the sixteenth. Along the way &lt;a href="https://standardebooks.org/ebooks/edward-gibbon"&gt;Gibbon&lt;/a&gt; describes not only the internal issues that arise within the empire, but also the various outside forces that contribute to its fall: the Goths, Huns, Persians, Muslims, and many others. He also has two highly controversial (at the time, and still today for some) chapters on his view of the role of Christianity in the empire’s unraveling, which caused a firestorm when the first volume of the history was published.&lt;/p&gt;
 			&lt;p&gt;As a history, it is perhaps without peer. Gibbon committed to studying, and quoting, first-hand sources whenever possible, and had an unerring eye for the difference between facts, opinions, and nonsense. He quoted from 1,850 unique sources written in eleven languages, and was scrupulous about referencing those sources: his text of over a million words contains almost 8,000 endnotes of another 400,000 words. Although history might be static, the study of it is not, resulting in his later nineteenth century editors adding another twenty percent to those notes with updates, corrections, and additional information that had come to light since the original publication.&lt;/p&gt;
@@ -527,7 +527,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Embajada a Tamorlán</title>
     <id>urn:calibre:book:139</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Ruy González de Clavijo</name></author>
     <summary type="html">Te encuentras frente al primer libro de viajes de la literatura castellana. Escrito en 1406 por Ruy González de Clavijo, describe el viaje (1403-1406) que por encargo del Rey Enrique III de Castilla realizó el autor a la mítica Samarcanda de Tamerlán, en la actual Uzbekistán. Es una de las joyas de la literatura medieval castellana, en el que destacan especialmente la minuciosidad de las noticias y sus descripciones. Es en muchos aspectos esta obra comparable al célebre Libro de las Maravillas, que el italiano Marco Polo escribió casi un siglo antes. La presente edición es la traducción al castellano moderno de Ramón Alba.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRuy%20Gonzalez%20de%20Clavijo%2FEmbajada%20a%20Tamorlan%20%28139%29%2Fcover.jpg" type="image/jpeg"/>
@@ -537,7 +537,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Física de la tristeza</title>
     <id>urn:calibre:book:89</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gueorgui Gospodínov</name></author>
     <summary type="html">Novela</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGueorgui%20Gospodinov%2FFisica%20de%20la%20tristeza%20%2889%29%2Fcover.jpg" type="image/jpeg"/>
@@ -547,7 +547,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Fiordos de Noruega</title>
     <id>urn:calibre:book:76</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Guías Ecos</name></author>
     <summary type="html">CANT26192849</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGuias%20Ecos%2FFiordos%20de%20Noruega%20%2876%29%2Fcover.jpg" type="image/jpeg"/>
@@ -557,7 +557,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Los griegos antiguos</title>
     <id>urn:calibre:book:46</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Edith Hall</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEdith%20Hall%2FLos%20griegos%20antiguos%20%2846%29%2Fcover.jpg" type="image/jpeg"/>
@@ -567,7 +567,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>No nos taparán</title>
     <id>urn:calibre:book:42</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Mimunt Hamido Yahia</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMimunt%20Hamido%20Yahia%2FNo%20nos%20taparan%20%2842%29%2Fcover.jpg" type="image/jpeg"/>
@@ -577,7 +577,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Caníbales y reyes</title>
     <id>urn:calibre:book:177</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">¿Por qué tantas culturas han permitido el asesinato… de las niñas recién nacidas? ¿Por qué los hombres se creen superiores a las mujeres? Marvin Harris responde a estas y muchas otras preguntas demostrando que caníbales y reyes, esclavos y ciudadanos, madres e hijas, padres e hijos —las culturas a que todos ellos pertenecen— han de asumir en cada caso sus pautas culturales dentro de un proceso global de adaptación de las sociedades a su entorno. Caníbales y reyes, brillante y profundo estudio antropológico, explica cómo pueden interpretarse las infinitas variaciones de conducta cultural adaptadas a condiciones ecológicas específicas.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FCanibales%20y%20reyes%20%28177%29%2Fcover.jpg" type="image/jpeg"/>
@@ -587,7 +587,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Vacas, cerdos, guerras y brujas</title>
     <id>urn:calibre:book:178</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">En la línea habitual del antropólogo Marvin Harris, «Vacas, cerdos, guerras y brujas» es —siguiendo al escritor Sergio Parra— «un amenísimo estudio antropológico y científico que aspira a una mejor comprensión de las causas de los estilos de vida. Sobre todo de los estilos de vida aparentemente irracionales e inexplicables. Y Marvin Harris aborda esta misión con cautela y erudición, habitualmente derribando verdades que creíamos incontrovertibles, incluso desmitificando muchos estudios antropológicos de campo por su falta de objetividad científica». El autor analiza costumbres enigmáticas de pueblos sin escritura considerados primitivos, de sociedades en vías de desarrollo, de la lucha contra las brujas, o, incluso, de varias de las acciones y palabras de Jesús. Como defiende Harris en todo su pensamiento, detrás de todo está la dependencia total de cada ser humano respecto a su entorno concreto espacial y temporal, así como respecto a su herencia cultural y natural. Un ensayo antropológico que se lee sin poder dejar sus páginas, igual que el resto de las obras del autor.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FVacas%2C%20cerdos%2C%20guerras%20y%20brujas%20%28178%29%2Fcover.jpg" type="image/jpeg"/>
@@ -597,7 +597,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Historia social de la literatura y del arte</title>
     <id>urn:calibre:book:143</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Arnold Hauser</name></author>
     <summary type="html">Arnold Hauser se constituyó en un clásico desde que apareció en 1951 su «Historia Social de la literatura y el arte». Pocos libros han tenido, en efecto, tal éxito de crítica y público en los últimos años. La perspectiva sociológica que Hauser aplicó a la historia de la cultura es ya parte del sistema conceptual de todo hombre que merezca llamarse “culto”. “El arte y la literatura, a partir del paleolítico, hasta el cine moderno y el arte de Picasso y Dalí, es considerado como florecimiento siempre imprevisible, pero condicionado por el ambiente y por una complicada combinación de premisas económicas y sociales.” El arte y la literatura son un producto social y no pueden estudiarse sino en relación con los demás aspectos de la sociedad en que vive el artista: religión, economía, política…</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FArnold%20Hauser%2FHistoria%20social%20de%20la%20literatura%20y%20%28143%29%2Fcover.jpg" type="image/jpeg"/>
@@ -607,7 +607,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Rávena: Capital del imperio, crisol de Europa</title>
     <id>urn:calibre:book:23</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Judith Herrin</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Magnífico. Recupera la emoción de descubrir la historia de una ciudad donde la Roma oriental y la Europa latina se unieron durante muchos siglos de maneras que desafían nuestras nítidas divisiones entre lo antiguo y lo medieval; entre romanos, griegos y bárbaros; entre Oriente y Occidente». PETER BROWN, autor de El mundo de la Antigüedad tardía, en The New York Review of Books Un viaje a la ciudad que fue el motor cultural del Imperio bizantino, la joya oculta del Adriático. En el año 402 d. C., después de que las tribus invasoras traspasaran las fronteras alpinas y amenazaran el Imperio romano de Occidente, el joven emperador Honorio trasladó la capital, hasta entonces en Milán, a una ciudad pequeña pero de fácil defensa en el estuario del Po. Desde entonces, y hasta el año 751 d. C., Rávena fue el centro cultural y político del norte italiano y la región adriática. Entre sus muros se instalaron eruditos, abogados, doctores, artesanos, cosmólogos y religiosos que hicieron del lugar el eje principal entre Oriente y Occidente. Judith Herrin, una de las mayores expertas mundiales en estudios bizantinos, nos lleva en un viaje por la historia entre los siglos V y VIII, marcados por las invasiones godas y lombardas, el asentamiento del cristianismo y la aparición del islam, para explicarnos el declive del Imperio romano en pro del esplendor de Bizancio. A medida que rastrea las vidas de los gobernantes de Rávena, sus cronistas y sus habitantes, Herrin sacude un sinfín de ideas preconcebidas: la Antigüedad tardía no fue un periodo oscuro de tinieblas y pugnas, sino una de las épocas de mayor esplendor y creatividad de la Historia. Hoy los palacios de Rávena son solo ruinas, pero sus iglesias han permanecido en pie y en ellas resisten espectaculares mosaicos, legado vivo de una época pretérita que marcó a Europa para siempre. Ilustrado con espléndidas fotografías y basado en los últimos descubrimientos arqueológicos, Rávena devuelve a la vida los primeros años de la Edad Media a través de la deslumbrante historia de esta ciudad. Críticas: «Magistral. Un impresionante libro que arroja luz sobre una de las ciudades más importantes, interesantes y poco estudiadas de la historia de Europa. Una obra maestra». Peter Frankopan «Una obra maestra de una de las mayores expertas en el Imperio bizantino y el cristianismo temprano. Un relato apasionante y riguroso, lleno de maravillosos detalles. Imposible dejar de leerlo». David Freedberg «Un libro absolutamente hermoso, que reproduce de manera magnífica las iglesias y los mosaicos de Rávena. Reliquias de una era que parece remota, son la base sobre la que se erige la Europa moderna». Dominic Sandbrook, The Sunday Times «Todavía queda alguien que hace Historia como debe». Brian T. Allen, National Review «Una historia arrolladora y fascinante. Una narración accesible que devuelve a la vida a aquellos hombres y mujeres que configuraron la ciudad durante este periodo y que confeccionaron un cristianismo híbrido con elementos de las culturas latina, griega y goda». Anthony Kaldellis, The Wall Street Journal «Esta es una lectura fascinante, un libro fabuloso». Charlie Connolly, New European Books of the Year&lt;/p&gt;&lt;/div&gt;</summary>
@@ -618,7 +618,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Aniquilación</title>
     <id>urn:calibre:book:38</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FAniquilacion%20%2838%29%2Fcover.jpg" type="image/jpeg"/>
@@ -628,7 +628,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Serotonina</title>
     <id>urn:calibre:book:56</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Houellebecq: los antidepresivos, el sexo, la inutilidad de la cultura y la decadencia de la Europa del siglo XXI. Florent-Claude Labrouste tiene cuarenta y seis años, detesta su nombre y se medica con Captorix, un antidepresivo que libera serotonina y que tiene tres efectos adversos: náuseas, desaparición de la libido e impotencia. &lt;/p&gt;
@@ -641,7 +641,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>A contrapelo</title>
     <id>urn:calibre:book:90</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Joris-Karl Huysmans</name></author>
     <summary type="html">Huysmans (1848-1907) fue primero seguidor de Zola, para luego entrar en la corriente espiritual, decandente y refinada, en la que brillo tambien Villiers de L'isle-Adam, su gran amigo. A contrapelo es la gran novela de la ruptura con un Naturalismo ya exhausto. Es la novela de la nueva sensibilidad estetica, inconformista, encarnada en su protagonista, el exquisito y rebelde duque Jean Floressas des Esseintes.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoris-Karl%20Huysmans%2FA%20contrapelo%20%2890%29%2Fcover.jpg" type="image/jpeg"/>
@@ -651,7 +651,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Aquí no hemos venido a estudiar</title>
     <id>urn:calibre:book:184</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Enric Juliana</name></author>
     <summary type="html">&lt;p&gt;Una controversia histórica y una discusión política: la vía de la acción y la confrontación contra la lucha como carrera de fondo. Prisión de Burgos, diciembre de 1962. Seis presidiarios —uniforme de color marrón, cara helada— discuten sentados entre dos literas de una de las celdas del penal más frío de España. Es una reunión del comité del Partido Comunista de España en la prisión. El régimen aparentemente se tambalea y uno de los presos, el vasco Ramón Ormazábal, predica a sus compañeros: «¡Aquí no hemos venido a estudiar!». Manuel Moreno Mauricio, antiguo guerrillero, recluido desde 1947, y secretario de organización, no está de acuerdo. Aquí hemos venido a estudiar. Ambos intuyen que algo está cambiando, pero llegan a conclusiones distintas. Ormazábal cree que hay que acelerar la lucha, liderar una oleada de protestas desde el interior del penal, convocar huelgas de hambre y desafiar cada día a la autoridad. Moreno cree que los presos tienen que prepararse intelectualmente para la libertad y defiende una resistencia a largo plazo. ¿Se tambaleaba de verdad el franquismo o era solo una quimera? ¿Estudiar o pasar a la acción? ¿Ir paso a paso o acelerar? Dilemas de ayer, de hoy y de siempre. A partir de la historia de los protagonistas de aquella discusión, este libro pone el foco en aspectos claves del franquismo y de sus principales opositores, no muy analizados en la actualidad: el papel trascendental de un economista republicano y catalán en la estabilización de la economía española, la apuesta de Churchill por la continuidad de la dictadura de Franco, la supervivencia del franquismo gracias a la protección norteamericana, las durísimas contiendas en el núcleo del Partido Comunista, la apuesta del Kremlin por la restauración de la monarquía o las palabras de Mao Zedong a favor del ingreso de España en el Mercado Común.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FAqui%20no%20hemos%20venido%20a%20estudiar%20%28184%29%2Fcover.jpg" type="image/jpeg"/>
@@ -661,7 +661,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Viaje a un Nuevo Mundo</title>
     <id>urn:calibre:book:103</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Esteban Hernández &amp; Enric Juliana</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FViaje%20a%20un%20Nuevo%20Mundo%20%28103%29%2Fcover.jpg" type="image/jpeg"/>
@@ -671,7 +671,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El viento idiota</title>
     <id>urn:calibre:book:33</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Peter Kaldheim</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPeter%20Kaldheim%2FEl%20viento%20idiota%20%2833%29%2Fcover.jpg" type="image/jpeg"/>
@@ -681,7 +681,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Viaje al Japon</title>
     <id>urn:calibre:book:55</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rudyard Kypling</name></author>
     <summary type="html">El texto de Kipling sobre el Japón, una joya de la escritura turística, de una amenidad extraordinaria, mantiene una actualidad pasmosa gracias a la casualidad que hizo de Kipling uno de los poquísimos grandes escritores occidentales que pudieron contemplar y describir el Japón moderno en los momentos mismos de su gestación, en pleno período revolucionario Meiji. Con un ritmo magistralmente medido para cautivar al lector, mediante una combinación sostenida de efectos cómicos y de brillantes pinceladas descriptivas, Kipling contrasta el Japón tradicional, rebosante de refinada belleza, con las reformas modernizadoras de un país que, sin perder conciencia de su riqueza estética y su originalidad, adopta a marchas forzadas modelos occidentales. Con el ensayo introductorio y las notas, el novelista y ensayista Emili Olcina, autor también de la traducción, ensancha y enriquece el panorama del conjunto del libro situando el viaje de Kipling al Japón en sus varios contextos: histórico, político, biográfico y literario.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRudyard%20Kypling%2FViaje%20al%20Japon%20%2855%29%2Fcover.jpg" type="image/jpeg"/>
@@ -691,7 +691,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El bosque oscuro</title>
     <id>urn:calibre:book:48</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCixin%20Liu%2FEl%20bosque%20oscuro%20%2848%29%2Fcover.jpg" type="image/jpeg"/>
@@ -701,7 +701,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El fin de la muerte</title>
     <id>urn:calibre:book:64</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCixin%20Liu%2FEl%20fin%20de%20la%20muerte%20%2864%29%2Fcover.jpg" type="image/jpeg"/>
@@ -711,7 +711,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El problema de los tres cuerpos</title>
     <id>urn:calibre:book:20</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;El primer libro de la Trilogía de los Tres Cuerpos, el fenómeno editorial chino que ha conquistado al mundo. Premio Hugo 2015 a la mejor novela. MÁS DE 32 MILLONES DE EJEMPLARES VENDIDOS EN TODO EL MUNDO. «Las novelas de Cixin Liu son maravillosas. Las recomiendo muchísimo». José Manuel Nieves, Cuarto Milenio «Un descubrimiento científico y filosófico único». George R. R. Martin «Increíblemente imaginativa». span style="font-weight: bold;"Barack Obama El problema de los tres cuerpos es la primera novela no escrita originariamente en inglés galardonada con el premio Hugo, el Nobel del género de la ciencia ficción. Su autor, Cixin Liu, ha sido considerado el gran descubrimiento del género y es capaz de vender cuatro millones de ejemplares solamente en China y de hacerse con prescriptores de la talla de Barack Obama, quien seleccionó El problema de los tres cuerpos como una de sus lecturas navideñas de 2015, y Mark Zuckerberg, que lo convirtió en la primera novela de su club de lectura. El público y la crítica de los cinco continentes se rinden ante esta obra maestra, enormemente visionaria, sobre el papel de la ciencia en nuestras sociedades, que nos ayuda a comprender el pasado y el futuro de China, pero también, leída en clave geopolítica, del mundo en que vivimos. La crítica ha dicho... «Una novela reveladora... No te la pierdas.» Kirkus Reviews «Una ambiciosa obra de ciencia ficción con una imaginación salvaje.» Nature Physics «China lanza una invasión sci-fi con la publicación de este libro.» The Wall Street Journal «Una obra en el más puro estilo del gran maestro Arthur C. Clarke.» The New York Times «Un gran merecedor del premio Hugo, que abre la ciencia ficción china almundo.» Science&lt;/p&gt;&lt;/div&gt;</summary>
@@ -722,7 +722,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Finlandia</title>
     <id>urn:calibre:book:135</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FLonely%20Planet%2FFinlandia%20%28135%29%2Fcover.jpg" type="image/jpeg"/>
@@ -732,7 +732,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Ireland</title>
     <id>urn:calibre:book:97</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FLonely%20Planet%2FIreland%20%2897%29%2Fcover.jpg" type="image/jpeg"/>
@@ -742,7 +742,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Roma de cerca</title>
     <id>urn:calibre:book:99</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FLonely%20Planet%2FRoma%20de%20cerca%20%2899%29%2Fcover.jpg" type="image/jpeg"/>
@@ -752,7 +752,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Venecia de cerca</title>
     <id>urn:calibre:book:98</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FLonely%20Planet%2FVenecia%20de%20cerca%20%2898%29%2Fcover.jpg" type="image/jpeg"/>
@@ -762,7 +762,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Franquismo S.A.</title>
     <id>urn:calibre:book:142</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Antonio Maestre</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAntonio%20Maestre%2FFranquismo%20S.A_%20%28142%29%2Fcover.jpg" type="image/jpeg"/>
@@ -772,7 +772,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Meridiano de sangre</title>
     <id>urn:calibre:book:37</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FMeridiano%20de%20sangre%20%2837%29%2Fcover.jpg" type="image/jpeg"/>
@@ -782,7 +782,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>Todos los hermosos caballos</title>
     <id>urn:calibre:book:83</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FTodos%20los%20hermosos%20caballos%20%2883%29%2Fcover.jpg" type="image/jpeg"/>
@@ -792,7 +792,7 @@ El carácter práctico de esta guía se ve reforzado por su abundante informaci�
   <entry>
     <title>El asombroso viaje de Pomponio Flato</title>
     <id>urn:calibre:book:164</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">En el siglo I de nuestra era, Pomponio Flato viaja por los confines del Imperio romano en busca de unas aguas de efectos portentosos. El azar y la precariedad de su fortuna lo llevan a Nazaret, donde va a ser ejecutado el carpintero del pueblo, convicto del brutal asesinato de un rico ciudadano. Muy a su pesar, Pomponio se ve inmerso en la solución del crimen, contratado por el más extraordinario de los clientes: el hijo del carpintero, un niño candoroso y singular, convencido de la inocencia de su padre, hombre en apariencia pacífico y taciturno, que oculta, sin embargo, un gran secreto. 
 Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas ellas, aquí se ajustan las cuentas a muchas novelas de consumo, y se construye una nueva modalidad del género más característico de Eduardo Mendoza: la trama detectivesca original e irónica, que desemboca en una sátira literaria y en una desternillante creación novelesca.</summary>
@@ -803,7 +803,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La aventura del tocador de señoras</title>
     <id>urn:calibre:book:154</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20aventura%20del%20tocador%20de%20senoras%20%28154%29%2Fcover.jpg" type="image/jpeg"/>
@@ -813,7 +813,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El año del diluvio</title>
     <id>urn:calibre:book:169</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ano%20del%20diluvio%20%28169%29%2Fcover.jpg" type="image/jpeg"/>
@@ -823,7 +823,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Las barbas del profeta</title>
     <id>urn:calibre:book:157</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLas%20barbas%20del%20profeta%20%28157%29%2Fcover.jpg" type="image/jpeg"/>
@@ -833,7 +833,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La ciudad de los prodigios</title>
     <id>urn:calibre:book:155</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20ciudad%20de%20los%20prodigios%20%28155%29%2Fcover.jpg" type="image/jpeg"/>
@@ -843,7 +843,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El enredo de la bolsa y la vida</title>
     <id>urn:calibre:book:160</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20enredo%20de%20la%20bolsa%20y%20la%20vida%20%28160%29%2Fcover.jpg" type="image/jpeg"/>
@@ -853,7 +853,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La intriga del funeral inconveniente</title>
     <id>urn:calibre:book:187</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">LIBR13969352</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20intriga%20del%20funeral%20inconvenient%20%28187%29%2Fcover.jpg" type="image/jpeg"/>
@@ -863,7 +863,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El laberinto de las aceitunas</title>
     <id>urn:calibre:book:156</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">El protagonista abandona el sanatorio mental en el que ha estado seis años recluido para cumplir una sencilla misión: llevar hasta Madrid un maletín que contiene una estimable cantidad de dinero. La empresa topa, sin embargo, con serias dificultades. Desde Barcelona, con la ayuda de Emilia Corrales, alias «Suzanna Trash», y del estrambótico don Plutarquete Pajarell, nuestro singular detective se enfrenta a una enrevesada trama en la que intervienen actores frustrados, magnates de las aceitunas, algún que otro monje y seis ingenieros espaciales.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20laberinto%20de%20las%20aceitunas%20%28156%29%2Fcover.jpg" type="image/jpeg"/>
@@ -873,7 +873,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El misterio de la cripta embrujada</title>
     <id>urn:calibre:book:159</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">«El misterio de la cripta embrujada» es una novela escrita por el autor español Eduardo Mendoza en 1978. La novela es del género de misterio y policíaca. La acción transcurre en Barcelona, en los últimos años de la década de 1970, tras la muerte de Francisco Franco y en plena Transición española. El comisario Flores es un inspector de la Brigada de Investigación Criminal. Ante el caso de la desaparición de una niña de un colegio internado de madres lazaristas, el inspector decide buscar ayuda en un antiguo criminal que está interno en un manicomio. Así llegan a un trato entre el interno y el comisario: si ayuda a resolver el caso, se ganará la libertad. Tras liberar al interno del manicomio, éste volverá a Barcelona tras cinco años de internamiento. Aunque ha recuperado el control de sí mismo, sigue teniendo su viejo instinto que le permite inventarse identidades, suplantar a otros o abrir puertas sin llaves. Volverá a ver a su hermana y se involucrará en una historia en la que un adinerado industrial catalán quiere esconder el cuerpo de un muerto. Intentando tapar esta muerte se producirán delitos varios (muertes, drogas…), que el exinterno conseguirá resolver con la ayuda de una exalumna del colegio, Mercedes.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20misterio%20de%20la%20cripta%20embrujada%20%28159%29%2Fcover.jpg" type="image/jpeg"/>
@@ -883,7 +883,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El negociado del yin y el yang</title>
     <id>urn:calibre:book:146</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20negociado%20del%20yin%20y%20el%20yang%20%28146%29%2Fcover.jpg" type="image/jpeg"/>
@@ -893,7 +893,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El rey recibe</title>
     <id>urn:calibre:book:161</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20rey%20recibe%20%28161%29%2Fcover.jpg" type="image/jpeg"/>
@@ -903,7 +903,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Riña de gatos. Madrid 1936</title>
     <id>urn:calibre:book:158</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FRina%20de%20gatos.%20Madrid%201936%20%28158%29%2Fcover.jpg" type="image/jpeg"/>
@@ -913,7 +913,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El secreto de la modelo extraviada</title>
     <id>urn:calibre:book:167</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">En la nueva novela de Eduardo Mendoza, &lt;i&gt;El secreto de la modelo extraviada&lt;/i&gt;, el detective loco que protagonizó &lt;i&gt;El misterio de la cripta embrujada, El laberinto de las aceitunas&lt;/i&gt; y recientemente &lt;i&gt;El enredo de la bolsa y la vida&lt;/i&gt; recuerda un caso aparentemente cerrado de los ochenta y no ceja en su empeño de resolverlo más de veinte años después. El detective más divertido de la narrativa española nos cuenta aquí su doble aventura:«Para el que ha pasado buena parte de su vida encerrado en un manicomio, aunque sea injustamente, como es mi caso, una reacción absurda no tiene nada de particular, aunque eso suponga meterse en líos. La cuestión es que un incidente trivial me trajo recuerdos y viajé al pasado (con la memoria, ya he dicho que no estoy loco). Años atrás me vi envuelto en un asunto feo. Habían asesinado a una modelo y me culpaban a mí. Por supuesto, sin razón: una modelo no haría caso a un tipo como yo ni asesinándola. Simplemente, había un oscuro enredo, estaba metida gente importante y pensaron que yo podía servir de cabeza de turco o de conejillo de indias, o como sea que se llame el desgraciado que paga los platos rotos. Para salvar el pellejo tuve que recurrir a mi ingenio y a métodos poco convencionales y pedir ayuda a personas de mi círculo, no siempre recomendables. No sé si salí bien parado del intento, pero salí. Ahora todo aquello ya es agua pasada. Sin embargo, un impulso me ha hecho volver sobre mis pasos, recorrer los antiguos escenarios, buscar a las personas que fueron protagonistas de aquel oscuro caso, y resolverlo por fin. Pero las cosas han cambiado. No sólo las personas y la forma de vivir, sino sobre todo la ciudad. En aquella época, Barcelona era una cochambre. Hoy es la ciudad más visitada y admirada. ¡Quién nos lo iba a decir! La Barcelona del presente no tiene nada que ver con la Barcelona del pasado. ¿O sí?».</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20secreto%20de%20la%20modelo%20extraviada%20%28167%29%2Fcover.jpg" type="image/jpeg"/>
@@ -923,7 +923,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Sin noticias de Gurb</title>
     <id>urn:calibre:book:65</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Sin noticias de Gurb es sin duda el libro más excéntrico de cuantos he escrito. No hay en él una sola sombra de melancolía. Es una mirada sobre el mundo asombrada, un punto desamparada, pero sin asomo de tragedia ni de censura.» Eduardo Mendoza Perdido en la Barcelona preolímpica, el extraterrestre Gurb pone al servicio de su supervivencia la extraña cualidad de adoptar el aspecto que le plazca. Se pierde con la apariencia de Marta Sánchez, mientras su compañero alienígena inicia la búsqueda en la jungla urbana. Por su diario personal vamos conociendo las increíbles peripecias de un extraterrestre en Barcelona. En este relato de carácter paródico y satírico la invención de Eduardo Mendoza convierte la Barcelona cotidiana y absurda en el escenario de una carnavalada. Tras las máscaras pintarrajedas y grotescas se revela el verdadero rostro del hombre urbano actual y, tras el estilo literario, la acerada conciencia artística del escritor.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -934,7 +934,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Transbordo en Moscú</title>
     <id>urn:calibre:book:166</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">&lt;p&gt;Marido ejemplar de día. Agente secreto de noche. Vuelve Rufo Batalla.&lt;/p&gt;&lt;p&gt;Las aventuras de Rufo Batalla parecen encaminarse al remansamiento cuando contrae matrimonio con una rica heredera, pero no consigue olvidar al príncipe Tukuulo y a su exquisita esposa. La agitada transición política española ha dado paso a una prosperidad económica que parece destinada a no tener fin. Mientras, la caída del muro de Berlín culmina un proceso de transformación que presagia el descalabro de la URSS, y de repente lo que parecía una locura, la conquista del reino de Livonia, se vuelve posible.&lt;/p&gt;&lt;p&gt;Siempre por razones ajenas a su voluntad, Rufo Batalla viaja a Londres, Nueva York, Viena o Moscú y se enfrenta a situaciones insólitas, obligado a desempeñar papeles que nunca habría elegido. Pero cuando descubre que el servicio de inteligencia soviético anda tras el príncipe, Rufo se dará cuenta de que la vida familiar y la de agente secreto no son fáciles de compaginar.&lt;/p&gt;&lt;p&gt;Asiste el lector a los fenómenos sociales de la etapa final del siglo &lt;small&gt;XX&lt;/small&gt; a través de la impagable mirada de un Rufo Batalla dividido entre una plácida existencia y su compromiso con el pretendiente a un trono de opereta. Nada de cuanto le sucede, sin embargo, le hace perder la compostura. El fin de siglo presagia cambios irreversibles, pero siempre quedarán algunas certezas: la fe en la razón, el arte y la prosa chispeante y aguda del gran narrador Eduardo Mendoza.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTransbordo%20en%20Moscu%20%28166%29%2Fcover.jpg" type="image/jpeg"/>
@@ -944,7 +944,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Tres enigmas para la Organización</title>
     <id>urn:calibre:book:168</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTres%20enigmas%20para%20la%20Organizacion%20%28168%29%2Fcover.jpg" type="image/jpeg"/>
@@ -954,7 +954,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La verdad sobre el caso Savolta</title>
     <id>urn:calibre:book:153</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20verdad%20sobre%20el%20caso%20Savolta%20%28153%29%2Fcover.jpg" type="image/jpeg"/>
@@ -964,7 +964,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El último trayecto de Horacio Dos</title>
     <id>urn:calibre:book:165</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">Al comandante Horacio Dos le ha sido asignada una incierta misión en atención a su incompetencia y desfachatez. Como jefe de una estrafalaria expedición, surcará el espacio en condiciones extremadamente precarias junto a los peculiares pasajeros de su nave: los Delincuentes, las Mujeres Descarriadas y los Ancianos Improvidentes. Durante este viaje, que les deparará incontables aventuras, habrá paternidades y filiaciones secretas, espectáculos cortesanos que ocultan una realidad cutre y desportillada, luchas por sobrevivir de pillos y buscavidas, y mucho susto y sorpresa. En definitiva, una fabulación que participa de la ironía, de la parodia, el folletín y la picaresca y que, en un recorrido sideral, nos lleva a descubrir nuestra propia condición tras una galería de máscaras.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ultimo%20trayecto%20de%20Horacio%20Dos%20%28165%29%2Fcover.jpg" type="image/jpeg"/>
@@ -974,7 +974,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Queríamos un Calatrava: Viajes arquitectónicos por la seducción y el repudio</title>
     <id>urn:calibre:book:57</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Llàtzer Moix</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Santiago Calatrava es el arquitecto de origen español con mayor notoriedad global. Sus llamativos edificios blancos, de inspiración orgánica y lenguaje inconfundible, se levantan en una veintena de países, dando forma a estaciones de tren, puentes, aeropuertos, auditorios, museos, rascacielos o estadios. En los años del cambio de siglo, cargos públicos y promotores privados tanto europeos como estadounidenses se disputaron sus servicios, convencidos de que garantizaban un plus de visibilidad y éxito, de que contribuirían decisivamente al progreso de su comunidad. Calatrava era entonces una figura admirada, deseada y consentida prácticamente sin reservas. Pero, poco a poco, la percepción del arquitecto, ingeniero y creador plástico nacido en Benimàmet y afincado en Zúrich fue transformándose hasta invertir su signo. En el último decenio, su presencia en los medios de comunicación ha estado dominada por informaciones relativas a sus excesos, y muy marcada por la crítica y el reproche. Queríamos un Calatrava se propone averiguar, detallar y exponer las causas de tal transformación. Con ese objetivo, Llàtzer Moix ha visitado algunas de las principales obras de dicho arquitecto, en Atenas, Malmö, Milwaukee, Nueva York, Venecia o Zúrich; también en diversas ciudades españolas, como Barcelona o Valencia. Y ha conversado con los clientes que las encargaron, con los colaboradores del arquitecto que desarrollaron los proyectos, con sus usuarios y con otros expertos. En esta pesquisa han aflorado algunas constantes: demoras, presupuestos multiplicados, renuncias sobre la marcha a rasgos definitorios de la obra, mantenimientos onerosos, incidencias varias y, a la postre, clientes inicialmente seducidos por el arquitecto que acabaron repudiándole e, incluso, dirimiendo sus diferencias con él en los juzgados. Calatrava es un profesional talentoso y singular, como acreditó en algunos de sus primeros trabajos y reconocen numerosos colegas. Pero su arquitectura presentada como un sueño ha revelado en no pocas ocasiones un envés de pesadilla.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -985,7 +985,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Recuerdos de la guerra de España</title>
     <id>urn:calibre:book:44</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>George Orwell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeorge%20Orwell%2FRecuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29%2Fcover.jpg" type="image/jpeg"/>
@@ -995,7 +995,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Viaje a Rusia</title>
     <id>urn:calibre:book:25</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Josep Pla</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJosep%20Pla%2FViaje%20a%20Rusia%20%2825%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1005,7 +1005,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Fortunata y Jacinta</title>
     <id>urn:calibre:book:26</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Benito Pérez Galdós</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FBenito%20Perez%20Galdos%2FFortunata%20y%20Jacinta%20%2826%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1015,7 +1015,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Alvar Aalto: A Critical Study</title>
     <id>urn:calibre:book:109</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Malcolm Quantrill</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMalcolm%20Quantrill%2FAlvar%20Aalto_%20A%20Critical%20Study%20%28109%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1025,7 +1025,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>How the Other Half Lives: Studies Among the Tenements of New York</title>
     <id>urn:calibre:book:128</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Jacob Riis</name></author>
     <summary type="html">A social reformer documents the living conditions of the poor in the tenements of New York City.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJacob%20Riis%2FHow%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1035,7 +1035,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El Ministerio del Futuro</title>
     <id>urn:calibre:book:100</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Kim Stanley Robinson</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;El Ministerio del Futuro es una obra maestra de la imaginación. Narra a través de testimonios ficticios cómo nos afectará a todos el cambio climático. Su visión no es la de un mundo desolado y apocalíptico, sino la de un futuro que ya se nos echa encima... y cuyos desafíos tal vez consigamos superar por los pelos. &lt;/p&gt;
@@ -1049,7 +1049,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>London</title>
     <id>urn:calibre:book:229</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html">Rough Guides London is a comprehensive travel guide designed for independent travellers exploring London's museums, royal sights, neighbourhoods, markets and green spaces - from Westminster and the South Bank to Camden, Greenwich and East London.  It brings together everything you need in one place - from must-see sights and hidden gems to ready-made itineraries, in-depth sightseeing coverage, full-colour maps, transport advice, and a handy phrasebook.  Plan your perfect trip with a guide that combines in-depth regional coverage with an online trip planner that generates a trip draft before you travel.  This travel guide to London covers:  Westminster and the West End - Royal sights, theatres, galleries, shopping streets and classic landmarks The City, South Bank and Bankside - Historic streets, river walks, St Paul's, markets and modern art Kensington, Chelsea and West London - Museums, parks, boutiques, canals and village-like streets North and East London - Camden, Islington, Shoreditch, Hackney, markets and nightlife Greenwich and South London - Maritime history, viewpoints, parks, food streets and local neighbourhoods Lesser-known London - Hidden gardens, small museums, quiet walking routes and overlooked suburban villages The complete Rough Guides package - print edition, free eBook and online trip planner - helps you plan a trip that fits your style. Expertly curated and locally informed, it gives you the tools and insights to explore London with confidence.  Start planning your next adventure with Rough Guides London.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FLondon%20%28229%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1059,7 +1059,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Norway</title>
     <id>urn:calibre:book:203</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html">Ideal for independent travellers, this guidebook to Norway, written by Norway experts, goes beyond the basics. It blends must-see sights with hidden gems and offers unmatched practical guidance for seamless planning and on-the-go exploration. Packed with in-depth advice often missing from other guides, it helps you navigate with ease. From using public transport to discovering the best dining, accommodations, and local experiences, this guide covers it all. Every detail you need for a smooth and enriching journey.  Inside this Norway travel book, you'll find:  - Regional deep dive - in-depth coverage of key areas with curated experiences and honest reviews - Itinerary samples - tailored plans for different trip lengths and travel styles - Practical information - essential tips on getting there, using public transport, avoiding crowds, saving time and money, and traveling responsibly - Expert recommendations - insider advice on the best places to eat, drink, stay, and enjoy nightlife or outdoor activities - Seasonal tips - when to go to Norway, climate details, and festival highlights to plan your perfect trip - Must-see pick - unmissable sights handpicked by our authors - Geirangerfjord, cross-country skiing, Vigelandsparken, wildlife safaris in Svalbard, The Norsk Fiskevaersmuseum in Å, Tte Oslofjord, Værøy's seabird colonies, Hjørundfjord, Bergen, Ålesund, the Flåmsbana, Whale-watching in Andenes, Nidaros Domkirke in Trondheim, the Jostedalsbreen glacier, Urnes Stave Church - Easy-to-use maps - colour-coded maps highlighting essential spots for dining, accommodation, shopping and entertainment - Cultural insights - engaging stories on local history, arts, and traditions for a deeper understanding of Norway - Language essentials - Norwegian phrases and vocabulary to help you connect with locals - Inspiring travel photography - stunning full-color images capturing the essence of Norway, and fueling your wanderlust - Coverage includes: Oslo and the Oslofjord, Southern Norway, Central Norway, Bergen and the western fjords, Trondheim, Lofoten, Tromsø, Stavanger  Travel smart and experience Norway with confidence. Let this guide to Norway be your trusted companion to must-see sights, hidden gems, and local secrets for an unforgettable adventure.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FNorway%20%28203%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1069,7 +1069,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>The Rough Guide to Ireland</title>
     <id>urn:calibre:book:72</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FThe%20Rough%20Guide%20to%20Ireland%20%2872%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1079,7 +1079,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>The Rough Guide to Italy</title>
     <id>urn:calibre:book:18</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html">Practical travel guide to Italy featuring points-of-interest structured lists of all sights and off-the-beaten-track treasures, with detailed colour-coded maps, practical details about what to see and to do in Italy, how to get there and around, pre-departure information, as well as top time-saving tips, like a visual list of things not to miss in Italy, expert author picks and itineraries to help you plan your trip.  The Rough Guide to Italy covers: Rome and Lazio, Piemonte and Valle D'Aosta, Liguria, Lombardy and the Lakes, Trentino Alto Adige, Venice and the Veneto, Friuli Venezia Giulia, Emilia Romagna, Tuscany, Umbria, Le Marche, Abruzzo and Molise, Campania, Puglia, Basilicata and Calabria, Sicily, and Sardinia  Inside this travel guide you'll find:  RECOMMENDATIONS FOR EVERY TYPE OF TRAVELLER Experiences selected for every kind of trip to Italy, from off-the-beaten-track adventures in Sicily to family activities in child-friendly places, like Tuscany or chilled-out breaks in popular tourist areas, like Rome.  PRACTICAL TRAVEL TIPS Essential pre-departure information including Italy entry requirements, getting around, health information, travelling with children, sports and outdoor activities, food and drink, festivals, culture and etiquette, shopping, tips for travellers with disabilities and more.  TIME-SAVING ITINERARIES Carefully planned routes covering the best of Italy give a taste of the richness and diversity of the destination, and have been created for different time frames or types of trip.  DETAILED REGIONAL COVERAGE Clear structure within each sightseeing chapter includes regional highlights, brief history, detailed sights and places ordered geographically, recommended restaurants, hotels, bars, clubs and major shops or entertainment options.  INSIGHTS INTO GETTING AROUND LIKE A LOCAL Tips on how to beat the crowds, save time and money and find the best local spots for sightseeing, wine tasting and eating out.  HIGHLIGHTS OF THINGS NOT TO MISS Rough Guides' rundown of Rome, Liguria, Trentino and Venice's best sights and top experiences helps to make the most of each trip to Italy, even in a short time.  HONEST AND INDEPENDENT REVIEWS Written by Rough Guides' expert authors with a trademark blend of humour, honesty and expertise, to help to find the best places in Italy, matching different needs.  BACKGROUND INFORMATION Comprehensive 'Contexts' chapter features fascinating insights into Italy, with coverage of history, religion, ethnic groups, environment, wildlife and books, plus a handy language section and glossary.  FABULOUS FULL COLOUR PHOTOGRAPHY Features inspirational colour photography, including the stunning Cinque Terre and the spectacular Colosseum.  COLOUR-CODED MAPPING Practical full-colour maps, with clearly numbered, colour-coded keys for quick orientation in Emilia Romagna, Umbria, and many more locations in Italy, reduce need to go online.  USER-FRIENDLY LAYOUT With helpful icons, and organised by neighbourhood to help you pick the best spots to spend your time.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FThe%20Rough%20Guide%20to%20Italy%20%2818%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1089,7 +1089,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>The Rough Guide to Rome</title>
     <id>urn:calibre:book:17</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html">This practical travel guide to Rome features detailed factual travel tips and points-of-interest structured lists of all iconic must-see sights as well as some off-the-beaten-track treasures. Our itinerary suggestions and expert author picks of things to see and do will make it a perfect companion both, ahead of your trip and on the ground. This Rome guide book is packed full of details on how to get there and around, pre-departure information and top time-saving tips, including a visual list of things not to miss. Our colour-coded maps make Rome easier to navigate while you're there. This guide book to Rome has been fully updated post-COVID-19.  The Rough Guide to ROME covers: The Centro Storico, Campo de' Fiori and the Ghetto, Piazza Venezia and the Capitoline Hill, Ancient Rome, The Tridente and Trevi, The Quirinale and Via Veneto, Monti, Termini and the Esquiline, The Caelian Hill and San Giovanni, The Aventine Hill and south, Trastevere and the Janiculum Hill, Villa Borghese and north, The Vatican, Day-trips from Rome.  Inside this Rome travel guide you'll find:  RECOMMENDATIONS FOR EVERY TYPE OF TRAVELLER Experiences selected for every kind of trip to Rome, from off-the-beaten-track adventures in Ara Pacis to family activities in child-friendly places, like Piazza Navona or chilled-out breaks in popular tourist areas, like the Vatican Museums.  PRACTICAL TRAVEL TIPS Essential pre-departure information including Rome entry requirements, getting around, health information, travelling with children, sports and outdoor activities, food and drink, festivals, culture and etiquette, shopping, tips for travellers with disabilities and more.  TIME-SAVING ITINERARIES Includes carefully planned routes covering the best of Rome, which give a taste of the richness and diversity of the destination, and have been created for different time frames or types of trip.  DETAILED REGIONAL COVERAGE Clear structure within each sightseeing chapter of this Rome travel guide includes regional highlights, brief history, detailed sights and places ordered geographically, recommended restaurants, hotels, bars, clubs and major shops or entertainment options.  INSIGHTS INTO GETTING AROUND LIKE A LOCAL Tips on how to beat the crowds, save time and money and find the best local spots for food, hiking, beaches or festivals.  HIGHLIGHTS OF THINGS NOT TO MISS Rough Guides' rundown of The Caelian Hill, San Giovanni, The Aventine Hill, Trastevere's best sights and top experiences helps to make the most of each trip to Rome, even in a short time.  HONEST AND INDEPENDENT REVIEWS Written by Rough Guides' expert authors with a trademark blend of humour, honesty and expertise, this Rome guide book will help you find the best places, matching different needs.  BACKGROUND INFORMATION Comprehensive 'Contexts' chapter of this travel guide to Rome features fascinating insights into Rome, with coverage of history, religion, ethnic groups, environment, wildlife and books, plus a handy language section and glossary.  FABULOUS FULL COLOUR PHOTOGRAPHY Features inspirational colour photography, including the stunning Pantheon and the spectacular Trevi Fountain.  COLOUR-CODED MAPPING Practical full-colour maps, with clearly numbered, colour-coded keys for quick orientation in Campo de' Fiori, Ancient Rome and many more locations in Rome, reduce the need to go online.  USER-FRIENDLY LAYOUT With helpful icons, and organised by neighbourhood to help you pick the best spots to spend your time.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FThe%20Rough%20Guide%20to%20Rome%20%2817%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1099,7 +1099,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Por qué se rompió Estados Unidos</title>
     <id>urn:calibre:book:29</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Roger Senserrich</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRoger%20Senserrich%2FPor%20que%20se%20rompio%20Estados%20Unidos%20%2829%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1109,7 +1109,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El camino hacia la no libertad</title>
     <id>urn:calibre:book:39</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html">Con el final de la Guerra Fría, pareció definitiva la victoria de la democracia liberal. Los observadores proclamaron el fin de la historia y mostraron su confianza en un futuro pacífico y globalizado. Pero esa fe no estaba justificada. El autoritarismo volvió a Rusia, a medida que Putin halló una serie de ideas fascistas que podía utilizar para justificar el gobierno de los ricos. Desde 2010, la corriente se ha extendido de este a oeste, con la ayuda de las guerras emprendidas por Rusia: la guerra física en Ucrania y la guerra cibernética en Europa y Estados Unidos. Rusia encontró aliados entre los nacionalistas, oligarcas y radicales de todo el mundo, y su empeño en disolver las instituciones, los estados y los valores occidentales tuvo eco en el propio Occidente. El ascenso del populismo, el voto británico contra la UE y la elección de Donald Trump eran objetivos rusos, pero el hecho de que los lograra pone al descubierto la vulnerabilidad de las sociedades occidentales. En este contundente e implacable trabajo de historia contemporánea, basado en vastas investigaciones y en testimonios personales, Snyder va más allá de los titulares para revelar la verdadera naturaleza de las amenazas que se ciernen sobre la democracia y la legalidad. Comprender ese peligro es ver, y tal vez renovar, las virtudes políticas fundamentales heredadas de la tradición y necesarias para el futuro. Al mostrarnos las duras alternativas a las que nos enfrentamos –entre igualdad y oligarquía, individualidad y totalidad, verdad y mentira–, Snyder nos permite volver a comprender las bases en las que se apoya nuestra forma de vida y nos enseña el camino en unos momentos de terrible incertidumbre.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FEl%20camino%20hacia%20la%20no%20libertad%20%2839%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1119,7 +1119,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Sobre la tiranía</title>
     <id>urn:calibre:book:84</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FSobre%20la%20tirania%20%2884%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1129,7 +1129,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La cartuja de Parma</title>
     <id>urn:calibre:book:171</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FLa%20cartuja%20de%20Parma%20%28171%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1139,7 +1139,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Paseos por Roma</title>
     <id>urn:calibre:book:34</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Aunque Henri Beyle, Stendhal (1783-1842), debe sobre todo su celebridad como escritor a novelas de la talla de "La Cartuja de Parma" o "Rojo y negro", dedicó también buena parte de su tiempo a la reflexión escrita sobre el amor, el arte, la belleza y la vida social y política. En estos "Paseos por Roma", escritos entre 1828 y 1829 y redactados como diario ficticio con toda la libertad que la idea de paseo implica, el lector de hoy encontrará plasmada con fuerza y amor la belleza y la vida de la Roma de entonces, lugar que hoy como ayer impacta aún al visitante con la misma intensidad. La presente selección ha prestado atención ante todo a la relación estética y sentimental de Stendhal con "la ciudad eterna", para cuya visita -tanto física, como en la anticipación o en el recuerdo- resulta un compañero excepcional.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -1150,7 +1150,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Rojo y Negro</title>
     <id>urn:calibre:book:172</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FRojo%20y%20Negro%20%28172%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1160,7 +1160,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La revolución romana</title>
     <id>urn:calibre:book:78</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Ronald Syme</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRonald%20Syme%2FLa%20revolucion%20romana%20%2878%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1170,7 +1170,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La Biblia de neón</title>
     <id>urn:calibre:book:162</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>John Kennedy Toole</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJohn%20Kennedy%20Toole%2FLa%20Biblia%20de%20neon%20%28162%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1180,7 +1180,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La conjura de los necios</title>
     <id>urn:calibre:book:50</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>John Kennedy Toole</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En este libro todo es extraordinario, empezando por su historia. Escrito a principios de los años 60, el autor no pudo conseguir que se editara; creyéndose un escritor frustrado se suicidó en 1969, a los 32 años. Su madre siguió intentando infatigablemente su publicación, lo que no consiguió hasta 1980 (cuando ella tenía 79 años), gracias al apoyo del gran novelista Walker Percy, y tan sólo en una editorial universitaria de Louisiana, cosa en principio muy poco prometedora para una consagración literaria. Y, sin embargo, el libro alcanzó en pocos meses un éxito inmenso, coronado en 1981 con el premio Pulitzer y con la crítica más entusiasta y unánime aparecida en muchos años. Su autor ha sido comparado a Cervantes, Fielding, Swift, Rabelais, Dickens... Resulta imposible resumir la trama picaresca y siempre sorprendente de esta obra, ambientada en Nueva Orleans y sus bajos fondos. Su figura central es uno de los personajes más memorables de la literatura norteamericana: Ignatius Reilly ?una mezcla de Oliver Hardy delirante, Don Quijote adiposo y Tomás de Aquino perverso, reunidos en una persona?, que vive a los 30 años con su estrafalaria madre, ocupado en escribir una extensa y demoledora denuncia contra nuestro siglo, tan carente de «teología y geometría» como de «decencia y buen gusto»; un alegato desquiciado contra una sociedad desquiciada. Por una inesperada necesidad de dinero, se ve «catapultado en la fiebre de la existencia contemporánea», embarcándose en empleos y empresas de lo más disparatado. Los personajes secundarios son tan exóticos (y neuróticos) como los de una película de los Marx Brothers: Darlene la stripteaseuse de la cacatúa; Burma Jones, el quisquilloso portero negro del cabaret Noche de Alegría, regentado por la rapaz Lana Lee, quien completa sus ingresos como modelo de fotos porno; el patrullero Mancuso, el policía más incompetente de la ciudad; Myrna Minkoff, la estudiante contestataria, amiga de Ignatius; Dorian Greene, un líder de la comunidad gay; la desternillante octogenaria Miss Trixie, siempre enfurecida porque no le dan la jubilación... y tantos otros personajes inolvidables.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -1191,7 +1191,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Territorios improbables</title>
     <id>urn:calibre:book:70</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Pedro Torrijos</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPedro%20Torrijos%2FTerritorios%20improbables%20%2870%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1201,7 +1201,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>The Autobiography of Mark Twain</title>
     <id>urn:calibre:book:194</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Mark Twain</name></author>
     <summary type="html">A collection of reminiscences and reflections from the author’s experiences.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1211,7 +1211,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Tecnofeudalismo</title>
     <id>urn:calibre:book:31</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Yanis Varoufakis</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FYanis%20Varoufakis%2FTecnofeudalismo%20%2831%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1221,7 +1221,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Terra Nova. Antología de ciencia ficción contemporánea</title>
     <id>urn:calibre:book:193</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Mariano Villarreal &amp; Luis Pestarini</name></author>
     <summary type="html">Ocho autores internacionales demuestran que la ciencia ficción no ha perdido su garra ni su capacidad especulativa</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMariano%20Villarreal%2FTerra%20Nova.%20Antologia%20de%20ciencia%20fi%20%28193%29%2Fcover.jpg" type="image/jpeg"/>
@@ -1231,7 +1231,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Los irresponsables</title>
     <id>urn:calibre:book:137</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Sarah Wynn-Williams</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FSarah%20Wynn-Williams%2FLos%20irresponsables%20%28137%29%2Fcover.jpg" type="image/jpeg"/>

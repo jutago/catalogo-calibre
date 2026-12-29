@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:64</id>
   <title>Durrell, Gerald</title>
-  <updated>2026-12-29T03:16:40Z</updated>
+  <updated>2026-12-29T03:24:01Z</updated>
   <link rel="self" href="autor_64.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Bichos y demás parientes</title>
     <id>urn:calibre:book:88</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>El jardín de los dioses</title>
     <id>urn:calibre:book:81</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2Fcover.jpg" type="image/jpeg"/>
@@ -28,7 +28,7 @@
   <entry>
     <title>Mi familia y otros animales</title>
     <id>urn:calibre:book:87</id>
-    <updated>2026-12-29T03:16:40Z</updated>
+    <updated>2026-12-29T03:24:01Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2Fcover.jpg" type="image/jpeg"/>
