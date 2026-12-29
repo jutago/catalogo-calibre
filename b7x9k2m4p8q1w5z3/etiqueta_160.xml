@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:160</id>
   <title>España. Baleares</title>
-  <updated>2026-12-29T14:25:37Z</updated>
+  <updated>2026-12-29T19:49:15Z</updated>
   <link rel="self" href="etiqueta_160.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Guía Viva Menorca</title>
     <id>urn:calibre:book:223</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">Esta guía ofrece toda la información útil y actualizada necesaria para conocer los encantos de la isla de Menorca.
 Al principio de la guía hay un mapa de carreteras escala 1:300.000 con todas las localidades y lugares que aparecen en ella.
@@ -18,8 +18,8 @@ La sección Dormir y Comer está formada por una selección de hoteles y restaur
 En el siguiente apartado, Rutas por Menorca, se hace un exhaustivo recorrido por la isla siguiendo tres rutas principales, que cubren el centro, el este y el oeste.
 Y finalmente, en el apartado El Contexto se ofrecen algunos apuntes sobre la historia, la naturaleza y el paisaje de la isla, así como otros aspectos interesantes relacionados con su cultura.
 El carácter práctico de esta guía se ve reforzado por su información cartográfica: 1 mapa y 4 planos.</summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAnaya%20Touring%2FGuia%20Viva%20Menorca%20%28223%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAnaya%20Touring%2FGuia%20Viva%20Menorca%20%28223%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Guia%20Viva%20Menorca%20-%20Anaya%20Touring.pdf?path=%2FAnaya%20Touring%2FGuia%20Viva%20Menorca%20%28223%29%2FGuia%20Viva%20Menorca%20-%20Anaya%20Touring.pdf" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Menorca%20%28223%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Menorca%20%28223%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Menorca%20%28223%29/Guia%20Viva%20Menorca%20-%20Anaya%20Touring.pdf" type="application/epub+zip"/>
   </entry>
 </feed>

@@ -2,17 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:123</id>
   <title>Mary Beard</title>
-  <updated>2026-12-29T14:25:37Z</updated>
+  <updated>2026-12-29T19:49:15Z</updated>
   <link rel="self" href="autor_123.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>SPQR: una historia de la antigua Roma</title>
     <id>urn:calibre:book:185</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Mary Beard</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMary%20Beard%2FSPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMary%20Beard%2FSPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/SPQR_%20una%20historia%20de%20la%20antigu%20-%20Mary%20Beard.epub?path=%2FMary%20Beard%2FSPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29%2FSPQR_%20una%20historia%20de%20la%20antigu%20-%20Mary%20Beard.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Mary%20Beard/SPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Mary%20Beard/SPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Mary%20Beard/SPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29/SPQR_%20una%20historia%20de%20la%20antigu%20-%20Mary%20Beard.epub" type="application/epub+zip"/>
   </entry>
 </feed>

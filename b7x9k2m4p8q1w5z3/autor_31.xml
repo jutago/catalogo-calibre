@@ -2,29 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:31</id>
   <title>Cormac McCarthy</title>
-  <updated>2026-12-29T14:25:37Z</updated>
+  <updated>2026-12-29T19:49:15Z</updated>
   <link rel="self" href="autor_31.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Meridiano de sangre</title>
     <id>urn:calibre:book:37</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FMeridiano%20de%20sangre%20%2837%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FMeridiano%20de%20sangre%20%2837%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Meridiano%20de%20sangre%20-%20Cormac%20McCarthy.epub?path=%2FCormac%20McCarthy%2FMeridiano%20de%20sangre%20%2837%29%2FMeridiano%20de%20sangre%20-%20Cormac%20McCarthy.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Meridiano%20de%20sangre%20%2837%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Meridiano%20de%20sangre%20%2837%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Meridiano%20de%20sangre%20%2837%29/Meridiano%20de%20sangre%20-%20Cormac%20McCarthy.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Todos los hermosos caballos</title>
     <id>urn:calibre:book:83</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de la frontera</meta>
     <meta property="group-position" refines="#series">1</meta>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FTodos%20los%20hermosos%20caballos%20%2883%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FTodos%20los%20hermosos%20caballos%20%2883%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Todos%20los%20hermosos%20caballos%20-%20Cormac%20McCarthy.epub?path=%2FCormac%20McCarthy%2FTodos%20los%20hermosos%20caballos%20%2883%29%2FTodos%20los%20hermosos%20caballos%20-%20Cormac%20McCarthy.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Todos%20los%20hermosos%20caballos%20%2883%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Todos%20los%20hermosos%20caballos%20%2883%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Cormac%20McCarthy/Todos%20los%20hermosos%20caballos%20%2883%29/Todos%20los%20hermosos%20caballos%20-%20Cormac%20McCarthy.epub" type="application/epub+zip"/>
   </entry>
 </feed>

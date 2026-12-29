@@ -2,30 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:32</id>
   <title>Michel Houellebecq</title>
-  <updated>2026-12-29T14:25:37Z</updated>
+  <updated>2026-12-29T19:49:15Z</updated>
   <link rel="self" href="autor_32.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Aniquilación</title>
     <id>urn:calibre:book:38</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html"></summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FAniquilacion%20%2838%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FAniquilacion%20%2838%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Aniquilacion%20-%20Michel%20Houellebecq.epub?path=%2FMichel%20Houellebecq%2FAniquilacion%20%2838%29%2FAniquilacion%20-%20Michel%20Houellebecq.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Aniquilacion%20%2838%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Aniquilacion%20%2838%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Aniquilacion%20%2838%29/Aniquilacion%20-%20Michel%20Houellebecq.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>Serotonina</title>
     <id>urn:calibre:book:56</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Houellebecq: los antidepresivos, el sexo, la inutilidad de la cultura y la decadencia de la Europa del siglo XXI. Florent-Claude Labrouste tiene cuarenta y seis años, detesta su nombre y se medica con Captorix, un antidepresivo que libera serotonina y que tiene tres efectos adversos: náuseas, desaparición de la libido e impotencia. &lt;/p&gt;
 &lt;p&gt;Su periplo arranca en Almería –con un encuentro en una gasolinera con dos chicas que hubiera acabado de otra manera si protagonizasen una película romántica, o una pornográfica–, sigue por las calles de París y después por Normandía, donde los agricultores están en pie de guerra. Francia se hunde, la Unión Europea se hunde, la vida sin rumbo de Florent-Claude se hunde. El amor es una entelequia. El sexo es una catástrofe. La cultura –ni siquiera Proust o Thomas Mann– no es una tabla de salvación. &lt;/p&gt;
 &lt;p&gt;Florent-Claude descubre unos escabrosos vídeos pornográficos en los que aparece su novia japonesa, deja el trabajo y se va a vivir a un hotel. Deambula por la ciudad, visita bares, restaurantes y supermercados. Filosofa y despotrica. También repasa sus relaciones amorosas, marcadas siempre por el desastre, en ocasiones cómico y en otras patético (con una danesa que trabajaba en Londres en un bufete de abogados, con una aspirante a actriz que no llegó a triunfar y acabó leyendo textos de Blanchot por la radio...). Se reencuentra con un viejo amigo aristócrata, cuya vida parecía perfecta pero ya no lo es porque su mujer le ha abandonado por un pianista inglés y se ha llevado a sus dos hijas. Y ese amigo le enseña a manejar un fusil...Nihilista lúcido, Michel Houellebecq construye un personaje y narrador desarraigado, obsesivo y autodestructivo, que escruta su propia vida y el mundo que le rodea con un humor áspero y una virulencia desgarradora. Serotonina demuestra que sigue siendo un cronista despiadado de la decadencia de la sociedad occidental del siglo XXI, un escritor indómito, incómodo y totalmente imprescindible.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FSerotonina%20%2856%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FSerotonina%20%2856%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Serotonina%20-%20Michel%20Houellebecq.epub?path=%2FMichel%20Houellebecq%2FSerotonina%20%2856%29%2FSerotonina%20-%20Michel%20Houellebecq.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Serotonina%20%2856%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Serotonina%20%2856%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Serotonina%20%2856%29/Serotonina%20-%20Michel%20Houellebecq.epub" type="application/epub+zip"/>
   </entry>
 </feed>

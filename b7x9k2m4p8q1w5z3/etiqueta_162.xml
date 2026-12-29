@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:162</id>
   <title>País Vasco</title>
-  <updated>2026-12-29T14:25:37Z</updated>
+  <updated>2026-12-29T19:49:15Z</updated>
   <link rel="self" href="etiqueta_162.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Guía Viva País Vasco</title>
     <id>urn:calibre:book:224</id>
-    <updated>2026-12-29T14:25:37Z</updated>
+    <updated>2026-12-29T19:49:15Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">La mejor información sobre el País Vasco completamente actualizada.
 Al principio de la guía hay un mapa de carreteras escala 1:800.000 con todas las localidades y lugares que aparecen en ella. En el apartado titulado El País Vasco de la A a la Z se encuentran ordenados alfabéticamente los lugares turísticos y espacios naturales más significativos de Euskadi. La descripción de cada uno de ellos consta de secciones fijas como Info, Transportes, Visita, Alojamientos, Tapeo, Restaurantes, Cafés, La Noche, Compras, Fiestas...
@@ -16,8 +16,8 @@ En el caso de las capitales y de otras poblaciones de interés se incluyen uno o
 La sección Dormir y Comer está formada por una selección de hoteles y restaurantes elegidos siguiendo un riguroso criterio de calidad-precio. Resultará fácil localizar los alojamientos y restaurantes en los planos de las localidades que lo incluyen.
 En el siguiente apartado, Rutas por El País Vasco, se hace un exhaustivo recorrido siguiendo los mejores itinerarios por la región: el Camino de Santiago alavés, la costa vasca occidental, la costa vasca oriental, la ría del Nervion y la Rioja alavesa.
 El carácter práctico de esta guía se ve reforzado por su abundante información cartográfica: 7 mapas y 9 planos, en el interior, y un desplegable, adherido al interior de la cubierta posterior, con los planos de día y de noche de las tres capitales vascas.</summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAnaya%20Touring%2FGuia%20Viva%20Pais%20Vasco%20%28224%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAnaya%20Touring%2FGuia%20Viva%20Pais%20Vasco%20%28224%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Guia%20Viva%20Pais%20Vasco%20-%20Anaya%20Touring.pdf?path=%2FAnaya%20Touring%2FGuia%20Viva%20Pais%20Vasco%20%28224%29%2FGuia%20Viva%20Pais%20Vasco%20-%20Anaya%20Touring.pdf" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Pais%20Vasco%20%28224%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Pais%20Vasco%20%28224%29/cover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://filedn.eu/llDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Anaya%20Touring/Guia%20Viva%20Pais%20Vasco%20%28224%29/Guia%20Viva%20Pais%20Vasco%20-%20Anaya%20Touring.pdf" type="application/epub+zip"/>
   </entry>
 </feed>
