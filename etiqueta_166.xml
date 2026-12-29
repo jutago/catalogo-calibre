@@ -1,18 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
-  <id>urn:calibre:tag:166</id>
-  <title>Gran Bretaña</title>
-  <updated>2026-12-29T14:04:03Z</updated>
-  <link rel="self" href="etiqueta_166.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
-  <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
-  <entry>
-    <title>London</title>
-    <id>urn:calibre:book:229</id>
-    <updated>2026-12-29T14:04:03Z</updated>
-    <author><name>Rough Guides</name></author>
-    <summary type="html">Rough Guides London is a comprehensive travel guide designed for independent travellers exploring London's museums, royal sights, neighbourhoods, markets and green spaces - from Westminster and the South Bank to Camden, Greenwich and East London.  It brings together everything you need in one place - from must-see sights and hidden gems to ready-made itineraries, in-depth sightseeing coverage, full-colour maps, transport advice, and a handy phrasebook.  Plan your perfect trip with a guide that combines in-depth regional coverage with an online trip planner that generates a trip draft before you travel.  This travel guide to London covers:  Westminster and the West End - Royal sights, theatres, galleries, shopping streets and classic landmarks The City, South Bank and Bankside - Historic streets, river walks, St Paul's, markets and modern art Kensington, Chelsea and West London - Museums, parks, boutiques, canals and village-like streets North and East London - Camden, Islington, Shoreditch, Hackney, markets and nightlife Greenwich and South London - Maritime history, viewpoints, parks, food streets and local neighbourhoods Lesser-known London - Hidden gardens, small museums, quiet walking routes and overlooked suburban villages The complete Rough Guides package - print edition, free eBook and online trip planner - helps you plan a trip that fits your style. Expertly curated and locally informed, it gives you the tools and insights to explore London with confidence.  Start planning your next adventure with Rough Guides London.</summary>
-    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FLondon%20%28229%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FLondon%20%28229%29%2Fcover.jpg" type="image/jpeg"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/London%20-%20Rough%20Guides.epub?path=%2FRough%20Guides%2FLondon%20%28229%29%2FLondon%20-%20Rough%20Guides.epub" type="application/epub+zip"/>
-  </entry>
-</feed>
