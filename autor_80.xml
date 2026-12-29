@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:80</id>
   <title>Esteban Hernández</title>
-  <updated>2026-12-29T03:31:20Z</updated>
+  <updated>2026-12-29T03:38:32Z</updated>
   <link rel="self" href="autor_80.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Viaje a un Nuevo Mundo</title>
     <id>urn:calibre:book:103</id>
-    <updated>2026-12-29T03:31:20Z</updated>
+    <updated>2026-12-29T03:38:32Z</updated>
     <author><name>Esteban Hernández &amp; Enric Juliana</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FViaje%20a%20un%20Nuevo%20Mundo%20%28103%29%2Fcover.jpg" type="image/jpeg"/>
