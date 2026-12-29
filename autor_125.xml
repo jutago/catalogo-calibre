@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:125</id>
   <title>Blue Guides</title>
-  <updated>2026-12-29T03:24:01Z</updated>
+  <updated>2026-12-29T03:28:26Z</updated>
   <link rel="self" href="autor_125.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>The Veneto with Venice</title>
     <id>urn:calibre:book:32</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <author><name>Blue Guides</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;This easy-to-carry guide includes all the main cities of this exceptionally rich region of Italy: Venice, Padua, Verona and Vicenza. Also included are the shores of Lake Garda, the peaks of the Dolomites and the wetlands of the Po Delta. Author Alta Macadam explores the history, art, architecture and landscape of this beautiful area, iincluding carefully researched recommendations of hotels and restaurants.&lt;/p&gt;&lt;/div&gt;</summary>

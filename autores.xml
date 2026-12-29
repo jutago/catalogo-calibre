@@ -2,421 +2,421 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:authors</id>
   <title>Por autores</title>
-  <updated>2026-12-29T03:24:01Z</updated>
+  <updated>2026-12-29T03:28:26Z</updated>
   <link rel="self" href="autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Adelstein, Jake (1)</title>
     <id>urn:calibre:nav:author:34</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_34.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Anaya Touring (2)</title>
     <id>urn:calibre:nav:author:134</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_134.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Arendt, Hannah (2)</title>
     <id>urn:calibre:nav:author:22</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_22.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Asimov, Isaac (1)</title>
     <id>urn:calibre:nav:author:101</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_101.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Auster, Paul (1)</title>
     <id>urn:calibre:nav:author:24</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_24.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Baez, Joan (1)</title>
     <id>urn:calibre:nav:author:42</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_42.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Beard, Mary (1)</title>
     <id>urn:calibre:nav:author:123</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_123.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Bird, Isabella (1)</title>
     <id>urn:calibre:nav:author:52</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_52.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Blue Guides (1)</title>
     <id>urn:calibre:nav:author:125</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_125.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Bolaño, Roberto (1)</title>
     <id>urn:calibre:nav:author:122</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_122.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Brenan, Gerald (1)</title>
     <id>urn:calibre:nav:author:12</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_12.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Cajigal Vera, Miguel Ángel (1)</title>
     <id>urn:calibre:nav:author:55</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_55.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Carretero, Nacho (1)</title>
     <id>urn:calibre:nav:author:98</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_98.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Casavella, Francisco (3)</title>
     <id>urn:calibre:nav:author:29</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_29.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Cervantes, Miguel de (1)</title>
     <id>urn:calibre:nav:author:53</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_53.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Chandler, Raymond (1)</title>
     <id>urn:calibre:nav:author:68</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_68.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Chaves Nogales, Manuel (4)</title>
     <id>urn:calibre:nav:author:106</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_106.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Childers, Thomas (1)</title>
     <id>urn:calibre:nav:author:35</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_35.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Choderlos de Laclos, Pierre (1)</title>
     <id>urn:calibre:nav:author:121</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_121.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Conrad, Joseph (1)</title>
     <id>urn:calibre:nav:author:43</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_43.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Cortázar, Julio (8)</title>
     <id>urn:calibre:nav:author:70</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_70.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Cánovas Sánchez, Francisco (1)</title>
     <id>urn:calibre:nav:author:108</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_108.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Despentes, Virginie (1)</title>
     <id>urn:calibre:nav:author:21</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_21.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Dioni López, Jorge (1)</title>
     <id>urn:calibre:nav:author:84</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_84.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Doctorow, Cory (1)</title>
     <id>urn:calibre:nav:author:87</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_87.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Durrell, Gerald (3)</title>
     <id>urn:calibre:nav:author:64</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_64.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Fernán Gómez, Fernando (1)</title>
     <id>urn:calibre:nav:author:37</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_37.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Ferrer, Pere (1)</title>
     <id>urn:calibre:nav:author:65</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_65.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Frampton, Kenneth (1)</title>
     <id>urn:calibre:nav:author:54</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_54.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Geronimo (1)</title>
     <id>urn:calibre:nav:author:99</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_99.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Gibbon, Edward (1)</title>
     <id>urn:calibre:nav:author:100</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_100.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>González de Clavijo, Ruy (1)</title>
     <id>urn:calibre:nav:author:95</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_95.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Gospodínov, Gueorgui (1)</title>
     <id>urn:calibre:nav:author:66</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_66.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Guías Ecos (1)</title>
     <id>urn:calibre:nav:author:127</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_127.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Hall, Edith (1)</title>
     <id>urn:calibre:nav:author:41</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_41.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Hamido Yahia, Mimunt (1)</title>
     <id>urn:calibre:nav:author:36</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_36.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Harris, Marvin (2)</title>
     <id>urn:calibre:nav:author:117</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_117.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Hauser, Arnold (1)</title>
     <id>urn:calibre:nav:author:97</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_97.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Hernández, Esteban (1)</title>
     <id>urn:calibre:nav:author:80</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_80.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Herrin, Judith (1)</title>
     <id>urn:calibre:nav:author:17</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_17.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Houellebecq, Michel (2)</title>
     <id>urn:calibre:nav:author:32</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_32.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Huysmans, Joris-Karl (1)</title>
     <id>urn:calibre:nav:author:67</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_67.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Juliana, Enric (2)</title>
     <id>urn:calibre:nav:author:82</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_82.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Kaldheim, Peter (1)</title>
     <id>urn:calibre:nav:author:27</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_27.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Kypling, Rudyard (1)</title>
     <id>urn:calibre:nav:author:48</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_48.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Liu, Cixin (3)</title>
     <id>urn:calibre:nav:author:13</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_13.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Lonely Planet (4)</title>
     <id>urn:calibre:nav:author:74</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_74.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Maestre, Antonio (1)</title>
     <id>urn:calibre:nav:author:83</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_83.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>McCarthy, Cormac (2)</title>
     <id>urn:calibre:nav:author:31</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_31.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Mendoza, Eduardo (18)</title>
     <id>urn:calibre:nav:author:56</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_56.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Moix, Llàtzer (1)</title>
     <id>urn:calibre:nav:author:49</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_49.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Orwell, George (1)</title>
     <id>urn:calibre:nav:author:38</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_38.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Pestarini, Luis (1)</title>
     <id>urn:calibre:nav:author:89</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_89.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Pla, Josep (1)</title>
     <id>urn:calibre:nav:author:19</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_19.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Pérez Galdós, Benito (1)</title>
     <id>urn:calibre:nav:author:20</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_20.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Quantrill, Malcolm (1)</title>
     <id>urn:calibre:nav:author:81</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_81.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Riis, Jacob (1)</title>
     <id>urn:calibre:nav:author:91</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_91.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Robinson, Kim Stanley (1)</title>
     <id>urn:calibre:nav:author:77</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_77.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Rough Guides (5)</title>
     <id>urn:calibre:nav:author:11</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_11.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Senserrich, Roger (1)</title>
     <id>urn:calibre:nav:author:23</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_23.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Snyder, Timothy (2)</title>
     <id>urn:calibre:nav:author:33</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_33.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Stendhal (3)</title>
     <id>urn:calibre:nav:author:28</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_28.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Syme, Ronald (1)</title>
     <id>urn:calibre:nav:author:62</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_62.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Toole, John Kennedy (2)</title>
     <id>urn:calibre:nav:author:44</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_44.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Torrijos, Pedro (1)</title>
     <id>urn:calibre:nav:author:47</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_47.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Twain, Mark (1)</title>
     <id>urn:calibre:nav:author:124</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_124.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Varoufakis, Yanis (1)</title>
     <id>urn:calibre:nav:author:25</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_25.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Villarreal, Mariano (1)</title>
     <id>urn:calibre:nav:author:88</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_88.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Wynn-Williams, Sarah (1)</title>
     <id>urn:calibre:nav:author:94</id>
-    <updated>2026-12-29T03:24:01Z</updated>
+    <updated>2026-12-29T03:28:26Z</updated>
     <link rel="subsection" href="autor_94.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
 </feed>
