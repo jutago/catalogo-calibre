@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
+  <id>urn:calibre:tag:128</id>
+  <title>Biografías y memorias</title>
+  <updated>2026-12-29T14:25:37Z</updated>
+  <link rel="self" href="etiqueta_128.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>And A Voice to Sing With</title>
+    <id>urn:calibre:book:47</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Joan Baez</name></author>
+    <summary type="html">&lt;div&gt;
+&lt;p&gt;&lt;strong&gt;• The perfect time for a reissue: In October 2009, PBS will air a ninety-minute primetime special on Joan Baez as part of the Emmy Award-winning American Masters series.&lt;/strong&gt; Told often from Baez’s perspective, but supported by a rich performance and historical archive, the documentary centers on her career as a musician, power as an artist, those who influenced her, and those she championed. She will also be on a 27-city U.S. tour starting July 2009..&lt;/p&gt;
+&lt;p&gt;• A musical force and a catalyst for social change: At the age of eighteen Baez was an international star with a &lt;em&gt;Time&lt;/em&gt; magazine cover story; fifty years later she has thirty-three albums to her credit. She also marched alongside Martin Luther King, Jr., was jailed for supporting the draft resistance, and sang in the first Amnesty International tour. An extraordinary woman who has led an eventful life, Baez’s memoir is as honest, unpretentious, and courageous as she is. .&lt;/p&gt;&lt;/div&gt;</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoan%20Baez%2FAnd%20A%20Voice%20to%20Sing%20With%20%2847%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoan%20Baez%2FAnd%20A%20Voice%20to%20Sing%20With%20%2847%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/And%20A%20Voice%20to%20Sing%20With%20-%20Joan%20Baez.epub?path=%2FJoan%20Baez%2FAnd%20A%20Voice%20to%20Sing%20With%20%2847%29%2FAnd%20A%20Voice%20to%20Sing%20With%20-%20Joan%20Baez.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Mi familia y otros animales</title>
+    <id>urn:calibre:book:87</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Gerald Durrell</name></author>
+    <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
+    <meta property="group-position" refines="#series">1</meta>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Mi%20familia%20y%20otros%20animales%20-%20Gerald%20Durrell.epub?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2FMi%20familia%20y%20otros%20animales%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Bichos y demás parientes</title>
+    <id>urn:calibre:book:88</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Gerald Durrell</name></author>
+    <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
+    <meta property="group-position" refines="#series">2</meta>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Bichos%20y%20demas%20parientes%20-%20Gerald%20Durrell.epub?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2FBichos%20y%20demas%20parientes%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>El jardín de los dioses</title>
+    <id>urn:calibre:book:81</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Gerald Durrell</name></author>
+    <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
+    <meta property="group-position" refines="#series">3</meta>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/El%20jardin%20de%20los%20dioses%20-%20Gerald%20Durrell.epub?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2FEl%20jardin%20de%20los%20dioses%20-%20Gerald%20Durrell.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>El tiempo amarillo</title>
+    <id>urn:calibre:book:43</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Fernando Fernán Gómez</name></author>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/El%20tiempo%20amarillo%20-%20Fernando%20Fernan%20Gomez.epub?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2FEl%20tiempo%20amarillo%20-%20Fernando%20Fernan%20Gomez.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Juan March</title>
+    <id>urn:calibre:book:86</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Pere Ferrer</name></author>
+    <summary type="html">LIBR9190481</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPere%20Ferrer%2FJuan%20March%20%2886%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPere%20Ferrer%2FJuan%20March%20%2886%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Juan%20March%20-%20Pere%20Ferrer.epub?path=%2FPere%20Ferrer%2FJuan%20March%20%2886%29%2FJuan%20March%20-%20Pere%20Ferrer.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Geronimo’s Story of His Life</title>
+    <id>urn:calibre:book:192</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Geronimo</name></author>
+    <summary type="html">&lt;p&gt;In the mid 1800s, few names could strike as much fear into the hearts of the settlers of the Western U.S. than &lt;a href="https://standardebooks.org/ebooks/geronimo"&gt;Geronimo&lt;/a&gt;, the famous Apache leader. Born in what was then Mexico, but is now modern New Mexico, he was raised in the Apache tradition. When he was a young man, a group of Mexican soldiers raided his camp, killing his wife and children and instilling in him a lifelong hatred of Mexicans.&lt;/p&gt;
+			&lt;p&gt;Geronimo spent the next years of his life leading raids against his foes the Mexicans, and, once the U.S. annexed Mexican territory at the end of the Mexican-American War, against the new American settlers as well. Only after the U.S. government began forcing Native Americans onto reservations and deployed over 5,000 troops to combat Apache resistance did Geronimo finally surrender. He remained a U.S. prisoner of war for the rest of his life.&lt;/p&gt;
+			&lt;p&gt;This autobiography, narrated in the first person, was told by Geronimo to S. M. Barrett, the Superintendent of Education of Lawton, Oklahoma, after Barrett petitioned &lt;a href="https://standardebooks.org/ebooks/theodore-roosevelt"&gt;President Roosevelt&lt;/a&gt; to allow the story to be told. Geronimo, speaking through a translator, dictated his story precisely, refusing questions or to change what he had said. Since Geronimo was direct in expressing his low opinions of many of the U.S. officials he had dealt with (and who were still living at the time the book was published), Barrett often includes endnotes clarifying that these words are Geronimo’s and not his own opinions.&lt;/p&gt;
+			&lt;p&gt;The story is a fascinating window into the lifestyle, beliefs, and motivations of one of the most recognizable figures in the history of the western U.S.&lt;/p&gt;</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeronimo%2FGeronimo%27s%20Story%20of%20His%20Life%20%28192%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeronimo%2FGeronimo%27s%20Story%20of%20His%20Life%20%28192%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Geronimo%27s%20Story%20of%20His%20Life%20-%20Geronimo.epub?path=%2FGeronimo%2FGeronimo%27s%20Story%20of%20His%20Life%20%28192%29%2FGeronimo%27s%20Story%20of%20His%20Life%20-%20Geronimo.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>El viento idiota</title>
+    <id>urn:calibre:book:33</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Peter Kaldheim</name></author>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPeter%20Kaldheim%2FEl%20viento%20idiota%20%2833%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPeter%20Kaldheim%2FEl%20viento%20idiota%20%2833%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/El%20viento%20idiota%20-%20Peter%20Kaldheim.epub?path=%2FPeter%20Kaldheim%2FEl%20viento%20idiota%20%2833%29%2FEl%20viento%20idiota%20-%20Peter%20Kaldheim.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Recuerdos de la guerra de España</title>
+    <id>urn:calibre:book:44</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>George Orwell</name></author>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeorge%20Orwell%2FRecuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeorge%20Orwell%2FRecuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Recuerdos%20de%20la%20guerra%20de%20Espan%20-%20George%20Orwell.epub?path=%2FGeorge%20Orwell%2FRecuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29%2FRecuerdos%20de%20la%20guerra%20de%20Espan%20-%20George%20Orwell.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Paseos por Roma</title>
+    <id>urn:calibre:book:34</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Stendhal</name></author>
+    <summary type="html">&lt;div&gt;
+&lt;p&gt;Aunque Henri Beyle, Stendhal (1783-1842), debe sobre todo su celebridad como escritor a novelas de la talla de "La Cartuja de Parma" o "Rojo y negro", dedicó también buena parte de su tiempo a la reflexión escrita sobre el amor, el arte, la belleza y la vida social y política. En estos "Paseos por Roma", escritos entre 1828 y 1829 y redactados como diario ficticio con toda la libertad que la idea de paseo implica, el lector de hoy encontrará plasmada con fuerza y amor la belleza y la vida de la Roma de entonces, lugar que hoy como ayer impacta aún al visitante con la misma intensidad. La presente selección ha prestado atención ante todo a la relación estética y sentimental de Stendhal con "la ciudad eterna", para cuya visita -tanto física, como en la anticipación o en el recuerdo- resulta un compañero excepcional.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FPaseos%20por%20Roma%20%2834%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FPaseos%20por%20Roma%20%2834%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Paseos%20por%20Roma%20-%20Stendhal.epub?path=%2FStendhal%2FPaseos%20por%20Roma%20%2834%29%2FPaseos%20por%20Roma%20-%20Stendhal.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>The Autobiography of Mark Twain</title>
+    <id>urn:calibre:book:194</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Mark Twain</name></author>
+    <summary type="html">A collection of reminiscences and reflections from the author’s experiences.</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/The%20Autobiography%20of%20Mark%20Twain%20-%20Mark%20Twain.epub?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2FThe%20Autobiography%20of%20Mark%20Twain%20-%20Mark%20Twain.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>Los irresponsables</title>
+    <id>urn:calibre:book:137</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Sarah Wynn-Williams</name></author>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FSarah%20Wynn-Williams%2FLos%20irresponsables%20%28137%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FSarah%20Wynn-Williams%2FLos%20irresponsables%20%28137%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/Los%20irresponsables%20-%20Sarah%20Wynn-Williams.epub?path=%2FSarah%20Wynn-Williams%2FLos%20irresponsables%20%28137%29%2FLos%20irresponsables%20-%20Sarah%20Wynn-Williams.epub" type="application/epub+zip"/>
+  </entry>
+</feed>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
+  <id>urn:calibre:author:37</id>
+  <title>Fernando Fernán Gómez</title>
+  <updated>2026-12-29T14:25:37Z</updated>
+  <link rel="self" href="autor_37.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>El tiempo amarillo</title>
+    <id>urn:calibre:book:43</id>
+    <updated>2026-12-29T14:25:37Z</updated>
+    <author><name>Fernando Fernán Gómez</name></author>
+    <summary type="html"></summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/El%20tiempo%20amarillo%20-%20Fernando%20Fernan%20Gomez.epub?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2FEl%20tiempo%20amarillo%20-%20Fernando%20Fernan%20Gomez.epub" type="application/epub+zip"/>
+  </entry>
+</feed>
