@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:101</id>
   <title>Isaac Asimov</title>
-  <updated>2026-12-29T02:11:55Z</updated>
+  <updated>2026-12-29T02:12:24Z</updated>
   <link rel="self" href="autor_101.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Short Science Fiction</title>
     <id>urn:calibre:book:151</id>
-    <updated>2026-12-29T02:11:55Z</updated>
+    <updated>2026-12-29T02:12:24Z</updated>
     <author><name>Isaac Asimov</name></author>
     <summary type="html">&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/isaac-asimov"&gt;Isaac Asimov’s&lt;/a&gt; reputation precedes him; his prolific output of science fiction novels and short stories between the 1940s and the 1990s, along with his many Hugo and Nebula awards, cemented his reputation as the premier science fiction author of his time. His writing, at least in the first half of his career, focused on “hard” science fiction: stories that were broadly founded in realistic science. Indeed, as well as writing fiction, he was a professor of biochemistry, and wrote a wide variety of popular science essays and books.&lt;/p&gt;
 			&lt;p&gt;This collection brings together the few Asimov science fiction short stories that are currently known to have passed into the U.S. public domain, arranged in order of publication. It includes one focused on robots and the positronic brain, a subject that he would return to many times over his career.&lt;/p&gt;</summary>
