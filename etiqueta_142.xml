@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:tag:142</id>
   <title>Países Nórdicos</title>
-  <updated>2026-12-29T02:09:01Z</updated>
+  <updated>2026-12-29T02:11:55Z</updated>
   <link rel="self" href="etiqueta_142.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Finlandia</title>
     <id>urn:calibre:book:135</id>
-    <updated>2026-12-29T02:09:01Z</updated>
+    <updated>2026-12-29T02:11:55Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FLonely%20Planet%2FFinlandia%20%28135%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Fiordos de Noruega</title>
     <id>urn:calibre:book:76</id>
-    <updated>2026-12-29T02:09:01Z</updated>
+    <updated>2026-12-29T02:11:55Z</updated>
     <author><name>Guías Ecos</name></author>
     <summary type="html">CANT26192849</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGuias%20Ecos%2FFiordos%20de%20Noruega%20%2876%29%2Fcover.jpg" type="image/jpeg"/>
@@ -28,7 +28,7 @@
   <entry>
     <title>Norway</title>
     <id>urn:calibre:book:203</id>
-    <updated>2026-12-29T02:09:01Z</updated>
+    <updated>2026-12-29T02:11:55Z</updated>
     <author><name>Rough Guides</name></author>
     <summary type="html">Ideal for independent travellers, this guidebook to Norway, written by Norway experts, goes beyond the basics. It blends must-see sights with hidden gems and offers unmatched practical guidance for seamless planning and on-the-go exploration. Packed with in-depth advice often missing from other guides, it helps you navigate with ease. From using public transport to discovering the best dining, accommodations, and local experiences, this guide covers it all. Every detail you need for a smooth and enriching journey.  Inside this Norway travel book, you'll find:  - Regional deep dive - in-depth coverage of key areas with curated experiences and honest reviews - Itinerary samples - tailored plans for different trip lengths and travel styles - Practical information - essential tips on getting there, using public transport, avoiding crowds, saving time and money, and traveling responsibly - Expert recommendations - insider advice on the best places to eat, drink, stay, and enjoy nightlife or outdoor activities - Seasonal tips - when to go to Norway, climate details, and festival highlights to plan your perfect trip - Must-see pick - unmissable sights handpicked by our authors - Geirangerfjord, cross-country skiing, Vigelandsparken, wildlife safaris in Svalbard, The Norsk Fiskevaersmuseum in Å, Tte Oslofjord, Værøy's seabird colonies, Hjørundfjord, Bergen, Ålesund, the Flåmsbana, Whale-watching in Andenes, Nidaros Domkirke in Trondheim, the Jostedalsbreen glacier, Urnes Stave Church - Easy-to-use maps - colour-coded maps highlighting essential spots for dining, accommodation, shopping and entertainment - Cultural insights - engaging stories on local history, arts, and traditions for a deeper understanding of Norway - Language essentials - Norwegian phrases and vocabulary to help you connect with locals - Inspiring travel photography - stunning full-color images capturing the essence of Norway, and fueling your wanderlust - Coverage includes: Oslo and the Oslofjord, Southern Norway, Central Norway, Bergen and the western fjords, Trondheim, Lofoten, Tromsø, Stavanger  Travel smart and experience Norway with confidence. Let this guide to Norway be your trusted companion to must-see sights, hidden gems, and local secrets for an unforgettable adventure.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRough%20Guides%2FNorway%20%28203%29%2Fcover.jpg" type="image/jpeg"/>
