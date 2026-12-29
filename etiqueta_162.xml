@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:162</id>
   <title>País Vasco</title>
-  <updated>2026-12-29T04:16:57Z</updated>
+  <updated>2026-12-29T04:28:03Z</updated>
   <link rel="self" href="etiqueta_162.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Guía Viva País Vasco</title>
     <id>urn:calibre:book:224</id>
-    <updated>2026-12-29T04:16:57Z</updated>
+    <updated>2026-12-29T04:28:03Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">La mejor información sobre el País Vasco completamente actualizada.
 Al principio de la guía hay un mapa de carreteras escala 1:800.000 con todas las localidades y lugares que aparecen en ella. En el apartado titulado El País Vasco de la A a la Z se encuentran ordenados alfabéticamente los lugares turísticos y espacios naturales más significativos de Euskadi. La descripción de cada uno de ellos consta de secciones fijas como Info, Transportes, Visita, Alojamientos, Tapeo, Restaurantes, Cafés, La Noche, Compras, Fiestas...

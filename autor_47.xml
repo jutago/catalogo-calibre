@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:47</id>
   <title>Pedro Torrijos</title>
-  <updated>2026-12-29T04:16:57Z</updated>
+  <updated>2026-12-29T04:28:03Z</updated>
   <link rel="self" href="autor_47.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Territorios improbables</title>
     <id>urn:calibre:book:70</id>
-    <updated>2026-12-29T04:16:57Z</updated>
+    <updated>2026-12-29T04:28:03Z</updated>
     <author><name>Pedro Torrijos</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPedro%20Torrijos%2FTerritorios%20improbables%20%2870%29%2Fcover.jpg" type="image/jpeg"/>
