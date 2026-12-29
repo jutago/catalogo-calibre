@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:138</id>
   <title>Ciencias sociales</title>
-  <updated>2026-12-29T04:45:26Z</updated>
+  <updated>2026-12-29T14:04:03Z</updated>
   <link rel="self" href="etiqueta_138.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Caníbales y reyes</title>
     <id>urn:calibre:book:177</id>
-    <updated>2026-12-29T04:45:26Z</updated>
+    <updated>2026-12-29T14:04:03Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">¿Por qué tantas culturas han permitido el asesinato… de las niñas recién nacidas? ¿Por qué los hombres se creen superiores a las mujeres? Marvin Harris responde a estas y muchas otras preguntas demostrando que caníbales y reyes, esclavos y ciudadanos, madres e hijas, padres e hijos —las culturas a que todos ellos pertenecen— han de asumir en cada caso sus pautas culturales dentro de un proceso global de adaptación de las sociedades a su entorno. Caníbales y reyes, brillante y profundo estudio antropológico, explica cómo pueden interpretarse las infinitas variaciones de conducta cultural adaptadas a condiciones ecológicas específicas.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FCanibales%20y%20reyes%20%28177%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Vacas, cerdos, guerras y brujas</title>
     <id>urn:calibre:book:178</id>
-    <updated>2026-12-29T04:45:26Z</updated>
+    <updated>2026-12-29T14:04:03Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">En la línea habitual del antropólogo Marvin Harris, «Vacas, cerdos, guerras y brujas» es —siguiendo al escritor Sergio Parra— «un amenísimo estudio antropológico y científico que aspira a una mejor comprensión de las causas de los estilos de vida. Sobre todo de los estilos de vida aparentemente irracionales e inexplicables. Y Marvin Harris aborda esta misión con cautela y erudición, habitualmente derribando verdades que creíamos incontrovertibles, incluso desmitificando muchos estudios antropológicos de campo por su falta de objetividad científica». El autor analiza costumbres enigmáticas de pueblos sin escritura considerados primitivos, de sociedades en vías de desarrollo, de la lucha contra las brujas, o, incluso, de varias de las acciones y palabras de Jesús. Como defiende Harris en todo su pensamiento, detrás de todo está la dependencia total de cada ser humano respecto a su entorno concreto espacial y temporal, así como respecto a su herencia cultural y natural. Un ensayo antropológico que se lee sin poder dejar sus páginas, igual que el resto de las obras del autor.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FVacas%2C%20cerdos%2C%20guerras%20y%20brujas%20%28178%29%2Fcover.jpg" type="image/jpeg"/>

@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:33</id>
   <title>Timothy Snyder</title>
-  <updated>2026-12-29T04:45:26Z</updated>
+  <updated>2026-12-29T14:04:03Z</updated>
   <link rel="self" href="autor_33.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>El camino hacia la no libertad</title>
     <id>urn:calibre:book:39</id>
-    <updated>2026-12-29T04:45:26Z</updated>
+    <updated>2026-12-29T14:04:03Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html">Con el final de la Guerra Fría, pareció definitiva la victoria de la democracia liberal. Los observadores proclamaron el fin de la historia y mostraron su confianza en un futuro pacífico y globalizado. Pero esa fe no estaba justificada. El autoritarismo volvió a Rusia, a medida que Putin halló una serie de ideas fascistas que podía utilizar para justificar el gobierno de los ricos. Desde 2010, la corriente se ha extendido de este a oeste, con la ayuda de las guerras emprendidas por Rusia: la guerra física en Ucrania y la guerra cibernética en Europa y Estados Unidos. Rusia encontró aliados entre los nacionalistas, oligarcas y radicales de todo el mundo, y su empeño en disolver las instituciones, los estados y los valores occidentales tuvo eco en el propio Occidente. El ascenso del populismo, el voto británico contra la UE y la elección de Donald Trump eran objetivos rusos, pero el hecho de que los lograra pone al descubierto la vulnerabilidad de las sociedades occidentales. En este contundente e implacable trabajo de historia contemporánea, basado en vastas investigaciones y en testimonios personales, Snyder va más allá de los titulares para revelar la verdadera naturaleza de las amenazas que se ciernen sobre la democracia y la legalidad. Comprender ese peligro es ver, y tal vez renovar, las virtudes políticas fundamentales heredadas de la tradición y necesarias para el futuro. Al mostrarnos las duras alternativas a las que nos enfrentamos –entre igualdad y oligarquía, individualidad y totalidad, verdad y mentira–, Snyder nos permite volver a comprender las bases en las que se apoya nuestra forma de vida y nos enseña el camino en unos momentos de terrible incertidumbre.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FEl%20camino%20hacia%20la%20no%20libertad%20%2839%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Sobre la tiranía</title>
     <id>urn:calibre:book:84</id>
-    <updated>2026-12-29T04:45:26Z</updated>
+    <updated>2026-12-29T14:04:03Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FSobre%20la%20tirania%20%2884%29%2Fcover.jpg" type="image/jpeg"/>
