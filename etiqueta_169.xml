@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:169</id>
   <title>Poesía</title>
-  <updated>2026-12-29T03:53:01Z</updated>
+  <updated>2026-12-29T04:16:57Z</updated>
   <link rel="self" href="etiqueta_169.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Los reyes</title>
     <id>urn:calibre:book:232</id>
-    <updated>2026-12-29T03:53:01Z</updated>
+    <updated>2026-12-29T04:16:57Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FLos%20reyes%20%28232%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Salvo el crepúsculo</title>
     <id>urn:calibre:book:235</id>
-    <updated>2026-12-29T03:53:01Z</updated>
+    <updated>2026-12-29T04:16:57Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FSalvo%20el%20crepusculo%20%28235%29%2Fcover.jpg" type="image/jpeg"/>
