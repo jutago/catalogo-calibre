@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:calibre:tag:58</id>
+  <title>eBiblio</title>
+  <updated>2026-12-29T02:05:03Z</updated>
+  <link rel="self" href="etiqueta_58.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>El Ministerio del Futuro</title>
+    <id>urn:calibre:book:100</id>
+    <updated>2026-12-29T02:05:03Z</updated>
+    <author><name>Kim Stanley Robinson</name></author>
+    <summary type="html">&lt;div&gt;
+&lt;p&gt;El Ministerio del Futuro es una obra maestra de la imaginación. Narra a través de testimonios ficticios cómo nos afectará a todos el cambio climático. Su visión no es la de un mundo desolado y apocalíptico, sino la de un futuro que ya se nos echa encima... y cuyos desafíos tal vez consigamos superar por los pelos. &lt;/p&gt;
+&lt;p&gt;Es una novela actual e impactante, descorazonadora y esperanzadora a partes iguales, y es uno de los libros más poderosos y originales que jamás se hayan escrito sobre el cambio climático. &lt;/p&gt;
+&lt;p&gt;Creado en el año 2025, el objetivo del nuevo organismo era sencillo: Defender a las futuras generaciones de la humanidad y proteger a todos los seres vivos, del presente y del futuro. Enseguida empezó a ser conocido como el Ministerio del Futuro, y esta es su historia. &lt;/p&gt;
+&lt;p&gt;Narrada enteramente a través de los testimonios de testigos directos ficticios, El Ministerio del Futuro es una obra maestra de la imaginación, el relato de cómo el cambio climático nos afectará a todos a lo largo de las próximas décadas.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FKim%20Stanley%20Robinson%2FEl%20Ministerio%20del%20Futuro%20%28100%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FKim%20Stanley%20Robinson%2FEl%20Ministerio%20del%20Futuro%20%28100%29%2Fcover.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/El%20Ministerio%20del%20Futuro%20-%20Kim%20Stanley%20Robinson.epub?path=%2FKim%20Stanley%20Robinson%2FEl%20Ministerio%20del%20Futuro%20%28100%29%2FEl%20Ministerio%20del%20Futuro%20-%20Kim%20Stanley%20Robinson.epub" type="application/epub+zip"/>
+  </entry>
+</feed>
