@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:tag:123</id>
   <title>Standard Ebooks</title>
-  <updated>2026-12-29T03:28:26Z</updated>
+  <updated>2026-12-29T03:31:20Z</updated>
   <link rel="self" href="etiqueta_123.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Geronimo’s Story of His Life</title>
     <id>urn:calibre:book:192</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Geronimo</name></author>
     <summary type="html">&lt;p&gt;In the mid 1800s, few names could strike as much fear into the hearts of the settlers of the Western U.S. than &lt;a href="https://standardebooks.org/ebooks/geronimo"&gt;Geronimo&lt;/a&gt;, the famous Apache leader. Born in what was then Mexico, but is now modern New Mexico, he was raised in the Apache tradition. When he was a young man, a group of Mexican soldiers raided his camp, killing his wife and children and instilling in him a lifelong hatred of Mexicans.&lt;/p&gt;
 			&lt;p&gt;Geronimo spent the next years of his life leading raids against his foes the Mexicans, and, once the U.S. annexed Mexican territory at the end of the Mexican-American War, against the new American settlers as well. Only after the U.S. government began forcing Native Americans onto reservations and deployed over 5,000 troops to combat Apache resistance did Geronimo finally surrender. He remained a U.S. prisoner of war for the rest of his life.&lt;/p&gt;
@@ -21,7 +21,7 @@
   <entry>
     <title>The Autobiography of Mark Twain</title>
     <id>urn:calibre:book:194</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Mark Twain</name></author>
     <summary type="html">A collection of reminiscences and reflections from the author’s experiences.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2Fcover.jpg" type="image/jpeg"/>
@@ -31,7 +31,7 @@
   <entry>
     <title>The History of the Decline and Fall of the Roman Empire</title>
     <id>urn:calibre:book:195</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Edward Gibbon</name></author>
     <summary type="html">&lt;p&gt;&lt;i&gt;The History of the Decline and Fall of the Roman Empire&lt;/i&gt; tells the story of the Roman Empire from the time of Trajan in the third century to the fall of Constantinople in the sixteenth. Along the way &lt;a href="https://standardebooks.org/ebooks/edward-gibbon"&gt;Gibbon&lt;/a&gt; describes not only the internal issues that arise within the empire, but also the various outside forces that contribute to its fall: the Goths, Huns, Persians, Muslims, and many others. He also has two highly controversial (at the time, and still today for some) chapters on his view of the role of Christianity in the empire’s unraveling, which caused a firestorm when the first volume of the history was published.&lt;/p&gt;
 			&lt;p&gt;As a history, it is perhaps without peer. Gibbon committed to studying, and quoting, first-hand sources whenever possible, and had an unerring eye for the difference between facts, opinions, and nonsense. He quoted from 1,850 unique sources written in eleven languages, and was scrupulous about referencing those sources: his text of over a million words contains almost 8,000 endnotes of another 400,000 words. Although history might be static, the study of it is not, resulting in his later nineteenth century editors adding another twenty percent to those notes with updates, corrections, and additional information that had come to light since the original publication.&lt;/p&gt;

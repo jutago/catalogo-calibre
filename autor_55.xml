@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:55</id>
-  <title>Cajigal Vera, Miguel Ángel</title>
-  <updated>2026-12-29T03:28:26Z</updated>
+  <title>Miguel Ángel Cajigal Vera (El Barroquista)</title>
+  <updated>2026-12-29T03:31:20Z</updated>
   <link rel="self" href="autor_55.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Otra historia de la arquitectura</title>
     <id>urn:calibre:book:63</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Miguel Ángel Cajigal Vera (El Barroquista)</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMiguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq%2FOtra%20historia%20de%20la%20arquitectura%20%2863%29%2Fcover.jpg" type="image/jpeg"/>

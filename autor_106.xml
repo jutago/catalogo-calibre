@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:106</id>
-  <title>Chaves Nogales, Manuel</title>
-  <updated>2026-12-29T03:28:26Z</updated>
+  <title>Manuel Chaves Nogales</title>
+  <updated>2026-12-29T03:31:20Z</updated>
   <link rel="self" href="autor_106.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>A sangre y fuego</title>
     <id>urn:calibre:book:51</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113292</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FA%20sangre%20y%20fuego%20%2851%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Juan Belmonte, matador de toros</title>
     <id>urn:calibre:book:92</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113029</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FJuan%20Belmonte%2C%20matador%20de%20toros%20%2892%29%2Fcover.jpg" type="image/jpeg"/>
@@ -28,7 +28,7 @@
   <entry>
     <title>El maestro Juan Martínez que estaba allí</title>
     <id>urn:calibre:book:85</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113156</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FEl%20maestro%20Juan%20Martinez%20que%20estaba%20%2885%29%2Fcover.jpg" type="image/jpeg"/>
@@ -38,7 +38,7 @@
   <entry>
     <title>Tres periodistas en la revolución de Asturias</title>
     <id>urn:calibre:book:82</id>
-    <updated>2026-12-29T03:28:26Z</updated>
+    <updated>2026-12-29T03:31:20Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FTres%20periodistas%20en%20la%20revolucion%20de%20%2882%29%2Fcover.jpg" type="image/jpeg"/>
