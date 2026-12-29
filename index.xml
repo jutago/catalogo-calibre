@@ -2,25 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:root</id>
   <title>Biblioteca Calibre</title>
-  <updated>2026-12-29T03:51:04Z</updated>
+  <updated>2026-12-29T03:53:01Z</updated>
   <link rel="self" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Todos los libros (117)</title>
     <id>urn:calibre:nav:all</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <link rel="subsection" href="todos.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Por autores (69)</title>
     <id>urn:calibre:nav:authors</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <link rel="subsection" href="autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   </entry>
   <entry>
     <title>Por etiquetas (56)</title>
     <id>urn:calibre:nav:tags</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <link rel="subsection" href="etiquetas.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   </entry>
 </feed>

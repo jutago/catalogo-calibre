@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:99</id>
   <title>Geronimo</title>
-  <updated>2026-12-29T03:51:04Z</updated>
+  <updated>2026-12-29T03:53:01Z</updated>
   <link rel="self" href="autor_99.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Geronimo’s Story of His Life</title>
     <id>urn:calibre:book:192</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Geronimo</name></author>
     <summary type="html">&lt;p&gt;In the mid 1800s, few names could strike as much fear into the hearts of the settlers of the Western U.S. than &lt;a href="https://standardebooks.org/ebooks/geronimo"&gt;Geronimo&lt;/a&gt;, the famous Apache leader. Born in what was then Mexico, but is now modern New Mexico, he was raised in the Apache tradition. When he was a young man, a group of Mexican soldiers raided his camp, killing his wife and children and instilling in him a lifelong hatred of Mexicans.&lt;/p&gt;
 			&lt;p&gt;Geronimo spent the next years of his life leading raids against his foes the Mexicans, and, once the U.S. annexed Mexican territory at the end of the Mexican-American War, against the new American settlers as well. Only after the U.S. government began forcing Native Americans onto reservations and deployed over 5,000 troops to combat Apache resistance did Geronimo finally surrender. He remained a U.S. prisoner of war for the rest of his life.&lt;/p&gt;

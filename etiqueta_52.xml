@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:52</id>
   <title>Ficción</title>
-  <updated>2026-12-29T03:51:04Z</updated>
+  <updated>2026-12-29T03:53:01Z</updated>
   <link rel="self" href="etiqueta_52.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Tokyo Vice</title>
     <id>urn:calibre:book:40</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Jake Adelstein</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJake%20Adelstein%2FTokyo%20Vice%20%2840%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Short Science Fiction</title>
     <id>urn:calibre:book:151</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Isaac Asimov</name></author>
     <summary type="html">&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/isaac-asimov"&gt;Isaac Asimov’s&lt;/a&gt; reputation precedes him; his prolific output of science fiction novels and short stories between the 1940s and the 1990s, along with his many Hugo and Nebula awards, cemented his reputation as the premier science fiction author of his time. His writing, at least in the first half of his career, focused on “hard” science fiction: stories that were broadly founded in realistic science. Indeed, as well as writing fiction, he was a professor of biochemistry, and wrote a wide variety of popular science essays and books.&lt;/p&gt;
 			&lt;p&gt;This collection brings together the few Asimov science fiction short stories that are currently known to have passed into the U.S. public domain, arranged in order of publication. It includes one focused on robots and the positronic brain, a subject that he would return to many times over his career.&lt;/p&gt;</summary>
@@ -29,7 +29,7 @@
   <entry>
     <title>Baumgartner</title>
     <id>urn:calibre:book:30</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Paul Auster</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPaul%20Auster%2FBaumgartner%20%2830%29%2Fcover.jpg" type="image/jpeg"/>
@@ -39,7 +39,7 @@
   <entry>
     <title>2666</title>
     <id>urn:calibre:book:183</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Roberto Bolaño</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRoberto%20Bolano%2F2666%20%28183%29%2Fcover.jpg" type="image/jpeg"/>
@@ -49,7 +49,7 @@
   <entry>
     <title>El Día del Watusi</title>
     <id>urn:calibre:book:35</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Publicada por primera vez en tres volúmenes entre 2002 y 2003, &lt;em&gt;El día del Watus&lt;/em&gt; supuso la consagración de Francisco Casavella como uno de los talentos mayores de nuestras letras. Novela inagotable sobre «los cómos, los porqués, los para qués y los y qués» de la transición española, en palabras del autor, su relectura da por buena la imagen casavelliana del novelista como el guía mestizo de los westerns, aquel que se avanza a la tropa, se expresa en un lenguaje extraño y nos avisa de que las cosas no son lo que parecen. Recapitulemos. Barcelona, enero de 1995: a Fernando Atienza, un arribista más bien cómico y en las últimas, le encargan un Informe Confidencial acerca de uno de esos personajes oscuros que frecuentan indistintamente las páginas de tribunales y los ecos de sociedad de los periódicos. En un contexto de disolución de la democracia a golpe de escándalos políticos y financieros y de pequeñas y grandes claudicaciones, Atienza se dispone a repasar la historia de su ciudad y de su país. Pero también la de su vida. Todo empezó el 15 de agosto de 1971, el día en que con su amigo Pepito el Yeyé corrió detrás del Watusi por toda Barcelona para avisarle de que lo buscaban por la violación y el asesinato de la hija del cabecilla del barrio. rancisco Casavella murió repentinamente a los cuarenta y cinco años, en diciembre de 2008, mientras escribía una nueva novela que recuperaba el personaje de Fernando Atienza. Tampoco él había podido abandonar el mundo del Watusi. Y, como el propio Watusi, la gran novela de Francisco Casavella se ha convertido en un auténtico mito. La recuperamos en un volumen, con las últimas correcciones que incorporó el autor y con prólogos de Kiko Amat, Carlos Zanón y Miqui Otero.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -60,7 +60,7 @@
   <entry>
     <title>Un enano español se suicida en Las Vegas</title>
     <id>urn:calibre:book:45</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Redonda y excitante, cinematográfica y sorpresiva: la novela que confirmó el talento de Francisco Casavella. Para Ignacio Losada, los sucesivos y descacharrantes reencuentros con Carlos, su hermano mayor, un jugador yeyé en las últimas, supondrán bastante más que el ejercicio de la piedad con alguien acosado, simultáneamente, por la sed metafísica y un ejército de matones; una transferencia de gestos y culpas le enfrentará a la fragilidad de sus entusiasmos y al presagio constante de la tragedia, para depositarle bruscamente en los demasiado ciertos páramos de la edad adulta. Entre trepidantes aventuras en el bajo mundo barcelonés, reservados dudosos y tugurios, ardides, fugas y envites, bajo la invocación de Chester Winchester, el enano español que se suicidó en Las Vegas tras el logro de un imposible en la mítica del jugador, los dos hermanos rendirán tributo al azar y al cálculo, que han hecho de ellos lo que son y lo que serán en una ciudad en la que, en palabras de Alfonso Costafreda, «todo temor mío encuentra aquí su nombre».Una espléndida e inquietante novela con la que Francisco Casavella confirmaba plenamente las esperanzas suscitadas por El triunfo, su celebrada ópera prima; una pieza tan excitante como equilibrada, llena de giros sorprendentes y mecanismos cinematográficos, erigida sobre un subtexto de mentiras, imposturas, ficciones, falacias. Con encendida viveza y estimulante variedad de registros, he aquí una de las obras más redondas de un autor que dejaba con ella de ser promesa para convertirse en realidad palpable, que el paso de los años no ha hecho más que ratificar.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -71,7 +71,7 @@
   <entry>
     <title>El secreto de las fiestas</title>
     <id>urn:calibre:book:144</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Francisco Casavella</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFrancisco%20Casavella%2FEl%20secreto%20de%20las%20fiestas%20%28144%29%2Fcover.jpg" type="image/jpeg"/>
@@ -81,7 +81,7 @@
   <entry>
     <title>Don Quijote de la Mancha</title>
     <id>urn:calibre:book:61</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Miguel de Cervantes</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMiguel%20de%20Cervantes%2FDon%20Quijote%20de%20la%20Mancha%20%2861%29%2Fcover.jpg" type="image/jpeg"/>
@@ -91,7 +91,7 @@
   <entry>
     <title>El lápiz</title>
     <id>urn:calibre:book:91</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Raymond Chandler</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRaymond%20Chandler%2FEl%20lapiz%20%2891%29%2Fcover.jpg" type="image/jpeg"/>
@@ -101,7 +101,7 @@
   <entry>
     <title>Las amistades peligrosas</title>
     <id>urn:calibre:book:180</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Pierre Choderlos de Laclos</name></author>
     <summary type="html">LIBR9983108</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPierre%20Choderlos%20de%20Laclos%2FLas%20amistades%20peligrosas%20%28180%29%2Fcover.jpg" type="image/jpeg"/>
@@ -111,7 +111,7 @@
   <entry>
     <title>El corazón de las tinieblas</title>
     <id>urn:calibre:book:49</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Joseph Conrad</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoseph%20Conrad%2FEl%20corazon%20de%20las%20tinieblas%20%2849%29%2Fcover.jpg" type="image/jpeg"/>
@@ -121,7 +121,7 @@
   <entry>
     <title>Alguien que anda por ahí</title>
     <id>urn:calibre:book:233</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FAlguien%20que%20anda%20por%20ahi%20%28233%29%2Fcover.jpg" type="image/jpeg"/>
@@ -131,7 +131,7 @@
   <entry>
     <title>Cuentos completos I</title>
     <id>urn:calibre:book:230</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <calibre:series>Cuentos completos</calibre:series>
     <calibre:series_index>1</calibre:series_index>
@@ -143,7 +143,7 @@
   <entry>
     <title>Cuentos completos II</title>
     <id>urn:calibre:book:234</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <calibre:series>Cuentos completos</calibre:series>
     <calibre:series_index>2</calibre:series_index>
@@ -155,7 +155,7 @@
   <entry>
     <title>Historias de cronopios y de famas</title>
     <id>urn:calibre:book:231</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FHistorias%20de%20cronopios%20y%20de%20famas%20%28231%29%2Fcover.jpg" type="image/jpeg"/>
@@ -165,7 +165,7 @@
   <entry>
     <title>Queremos tanto a Glenda</title>
     <id>urn:calibre:book:94</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FQueremos%20tanto%20a%20Glenda%20%2894%29%2Fcover.jpg" type="image/jpeg"/>
@@ -175,7 +175,7 @@
   <entry>
     <title>Rayuela</title>
     <id>urn:calibre:book:191</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FRayuela%20%28191%29%2Fcover.jpg" type="image/jpeg"/>
@@ -185,7 +185,7 @@
   <entry>
     <title>Los reyes</title>
     <id>urn:calibre:book:232</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FLos%20reyes%20%28232%29%2Fcover.jpg" type="image/jpeg"/>
@@ -195,7 +195,7 @@
   <entry>
     <title>Salvo el crepúsculo</title>
     <id>urn:calibre:book:235</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FSalvo%20el%20crepusculo%20%28235%29%2Fcover.jpg" type="image/jpeg"/>
@@ -205,7 +205,7 @@
   <entry>
     <title>Vernon Subutex 1</title>
     <id>urn:calibre:book:27</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Virginie Despentes</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FVirginie%20Despentes%2FVernon%20Subutex%201%20%2827%29%2Fcover.jpg" type="image/jpeg"/>
@@ -215,7 +215,7 @@
   <entry>
     <title>Física de la tristeza</title>
     <id>urn:calibre:book:89</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Gueorgui Gospodínov</name></author>
     <summary type="html">Novela</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGueorgui%20Gospodinov%2FFisica%20de%20la%20tristeza%20%2889%29%2Fcover.jpg" type="image/jpeg"/>
@@ -225,7 +225,7 @@
   <entry>
     <title>Aniquilación</title>
     <id>urn:calibre:book:38</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMichel%20Houellebecq%2FAniquilacion%20%2838%29%2Fcover.jpg" type="image/jpeg"/>
@@ -235,7 +235,7 @@
   <entry>
     <title>Serotonina</title>
     <id>urn:calibre:book:56</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Houellebecq: los antidepresivos, el sexo, la inutilidad de la cultura y la decadencia de la Europa del siglo XXI. Florent-Claude Labrouste tiene cuarenta y seis años, detesta su nombre y se medica con Captorix, un antidepresivo que libera serotonina y que tiene tres efectos adversos: náuseas, desaparición de la libido e impotencia. &lt;/p&gt;
@@ -248,7 +248,7 @@
   <entry>
     <title>A contrapelo</title>
     <id>urn:calibre:book:90</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Joris-Karl Huysmans</name></author>
     <summary type="html">Huysmans (1848-1907) fue primero seguidor de Zola, para luego entrar en la corriente espiritual, decandente y refinada, en la que brillo tambien Villiers de L'isle-Adam, su gran amigo. A contrapelo es la gran novela de la ruptura con un Naturalismo ya exhausto. Es la novela de la nueva sensibilidad estetica, inconformista, encarnada en su protagonista, el exquisito y rebelde duque Jean Floressas des Esseintes.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJoris-Karl%20Huysmans%2FA%20contrapelo%20%2890%29%2Fcover.jpg" type="image/jpeg"/>
@@ -258,7 +258,7 @@
   <entry>
     <title>El problema de los tres cuerpos</title>
     <id>urn:calibre:book:20</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <calibre:series>Trilogía de los Tres Cuerpos</calibre:series>
     <calibre:series_index>1</calibre:series_index>
@@ -271,7 +271,7 @@
   <entry>
     <title>El bosque oscuro</title>
     <id>urn:calibre:book:48</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <calibre:series>Trilogía de los Tres Cuerpos</calibre:series>
     <calibre:series_index>2</calibre:series_index>
@@ -283,7 +283,7 @@
   <entry>
     <title>El fin de la muerte</title>
     <id>urn:calibre:book:64</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Cixin Liu</name></author>
     <calibre:series>Trilogía de los Tres Cuerpos</calibre:series>
     <calibre:series_index>3</calibre:series_index>
@@ -295,7 +295,7 @@
   <entry>
     <title>Meridiano de sangre</title>
     <id>urn:calibre:book:37</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCormac%20McCarthy%2FMeridiano%20de%20sangre%20%2837%29%2Fcover.jpg" type="image/jpeg"/>
@@ -305,7 +305,7 @@
   <entry>
     <title>Todos los hermosos caballos</title>
     <id>urn:calibre:book:83</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Cormac McCarthy</name></author>
     <calibre:series>Trilogía de la frontera</calibre:series>
     <calibre:series_index>1</calibre:series_index>
@@ -317,7 +317,7 @@
   <entry>
     <title>El año del diluvio</title>
     <id>urn:calibre:book:169</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ano%20del%20diluvio%20%28169%29%2Fcover.jpg" type="image/jpeg"/>
@@ -327,7 +327,7 @@
   <entry>
     <title>El asombroso viaje de Pomponio Flato</title>
     <id>urn:calibre:book:164</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">En el siglo I de nuestra era, Pomponio Flato viaja por los confines del Imperio romano en busca de unas aguas de efectos portentosos. El azar y la precariedad de su fortuna lo llevan a Nazaret, donde va a ser ejecutado el carpintero del pueblo, convicto del brutal asesinato de un rico ciudadano. Muy a su pesar, Pomponio se ve inmerso en la solución del crimen, contratado por el más extraordinario de los clientes: el hijo del carpintero, un niño candoroso y singular, convencido de la inocencia de su padre, hombre en apariencia pacífico y taciturno, que oculta, sin embargo, un gran secreto. 
 Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas ellas, aquí se ajustan las cuentas a muchas novelas de consumo, y se construye una nueva modalidad del género más característico de Eduardo Mendoza: la trama detectivesca original e irónica, que desemboca en una sátira literaria y en una desternillante creación novelesca.</summary>
@@ -338,7 +338,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Las barbas del profeta</title>
     <id>urn:calibre:book:157</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLas%20barbas%20del%20profeta%20%28157%29%2Fcover.jpg" type="image/jpeg"/>
@@ -348,7 +348,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La ciudad de los prodigios</title>
     <id>urn:calibre:book:155</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20ciudad%20de%20los%20prodigios%20%28155%29%2Fcover.jpg" type="image/jpeg"/>
@@ -358,7 +358,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El misterio de la cripta embrujada</title>
     <id>urn:calibre:book:159</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>El detective loco</calibre:series>
     <calibre:series_index>1</calibre:series_index>
@@ -370,7 +370,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El laberinto de las aceitunas</title>
     <id>urn:calibre:book:156</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>El detective loco</calibre:series>
     <calibre:series_index>2</calibre:series_index>
@@ -382,7 +382,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La aventura del tocador de señoras</title>
     <id>urn:calibre:book:154</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>El detective loco</calibre:series>
     <calibre:series_index>3</calibre:series_index>
@@ -394,7 +394,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El enredo de la bolsa y la vida</title>
     <id>urn:calibre:book:160</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>El detective loco</calibre:series>
     <calibre:series_index>4</calibre:series_index>
@@ -406,7 +406,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El secreto de la modelo extraviada</title>
     <id>urn:calibre:book:167</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>El detective loco</calibre:series>
     <calibre:series_index>5</calibre:series_index>
@@ -418,7 +418,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La intriga del funeral inconveniente</title>
     <id>urn:calibre:book:187</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">LIBR13969352</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20intriga%20del%20funeral%20inconvenient%20%28187%29%2Fcover.jpg" type="image/jpeg"/>
@@ -428,7 +428,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Riña de gatos. Madrid 1936</title>
     <id>urn:calibre:book:158</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FRina%20de%20gatos.%20Madrid%201936%20%28158%29%2Fcover.jpg" type="image/jpeg"/>
@@ -438,7 +438,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Sin noticias de Gurb</title>
     <id>urn:calibre:book:65</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Sin noticias de Gurb es sin duda el libro más excéntrico de cuantos he escrito. No hay en él una sola sombra de melancolía. Es una mirada sobre el mundo asombrada, un punto desamparada, pero sin asomo de tragedia ni de censura.» Eduardo Mendoza Perdido en la Barcelona preolímpica, el extraterrestre Gurb pone al servicio de su supervivencia la extraña cualidad de adoptar el aspecto que le plazca. Se pierde con la apariencia de Marta Sánchez, mientras su compañero alienígena inicia la búsqueda en la jungla urbana. Por su diario personal vamos conociendo las increíbles peripecias de un extraterrestre en Barcelona. En este relato de carácter paródico y satírico la invención de Eduardo Mendoza convierte la Barcelona cotidiana y absurda en el escenario de una carnavalada. Tras las máscaras pintarrajedas y grotescas se revela el verdadero rostro del hombre urbano actual y, tras el estilo literario, la acerada conciencia artística del escritor.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -449,7 +449,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Tres enigmas para la Organización</title>
     <id>urn:calibre:book:168</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FTres%20enigmas%20para%20la%20Organizacion%20%28168%29%2Fcover.jpg" type="image/jpeg"/>
@@ -459,7 +459,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El rey recibe</title>
     <id>urn:calibre:book:161</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>Las tres leyes del movimiento</calibre:series>
     <calibre:series_index>1</calibre:series_index>
@@ -471,7 +471,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El negociado del yin y el yang</title>
     <id>urn:calibre:book:146</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>Las tres leyes del movimiento</calibre:series>
     <calibre:series_index>2</calibre:series_index>
@@ -483,7 +483,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Transbordo en Moscú</title>
     <id>urn:calibre:book:166</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <calibre:series>Las tres leyes del movimiento</calibre:series>
     <calibre:series_index>3</calibre:series_index>
@@ -495,7 +495,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El último trayecto de Horacio Dos</title>
     <id>urn:calibre:book:165</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html">Al comandante Horacio Dos le ha sido asignada una incierta misión en atención a su incompetencia y desfachatez. Como jefe de una estrafalaria expedición, surcará el espacio en condiciones extremadamente precarias junto a los peculiares pasajeros de su nave: los Delincuentes, las Mujeres Descarriadas y los Ancianos Improvidentes. Durante este viaje, que les deparará incontables aventuras, habrá paternidades y filiaciones secretas, espectáculos cortesanos que ocultan una realidad cutre y desportillada, luchas por sobrevivir de pillos y buscavidas, y mucho susto y sorpresa. En definitiva, una fabulación que participa de la ironía, de la parodia, el folletín y la picaresca y que, en un recorrido sideral, nos lleva a descubrir nuestra propia condición tras una galería de máscaras.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FEl%20ultimo%20trayecto%20de%20Horacio%20Dos%20%28165%29%2Fcover.jpg" type="image/jpeg"/>
@@ -505,7 +505,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La verdad sobre el caso Savolta</title>
     <id>urn:calibre:book:153</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Eduardo Mendoza</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEduardo%20Mendoza%2FLa%20verdad%20sobre%20el%20caso%20Savolta%20%28153%29%2Fcover.jpg" type="image/jpeg"/>
@@ -515,7 +515,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Fortunata y Jacinta</title>
     <id>urn:calibre:book:26</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Benito Pérez Galdós</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FBenito%20Perez%20Galdos%2FFortunata%20y%20Jacinta%20%2826%29%2Fcover.jpg" type="image/jpeg"/>
@@ -525,7 +525,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>El Ministerio del Futuro</title>
     <id>urn:calibre:book:100</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Kim Stanley Robinson</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;El Ministerio del Futuro es una obra maestra de la imaginación. Narra a través de testimonios ficticios cómo nos afectará a todos el cambio climático. Su visión no es la de un mundo desolado y apocalíptico, sino la de un futuro que ya se nos echa encima... y cuyos desafíos tal vez consigamos superar por los pelos. &lt;/p&gt;
@@ -539,7 +539,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La cartuja de Parma</title>
     <id>urn:calibre:book:171</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FLa%20cartuja%20de%20Parma%20%28171%29%2Fcover.jpg" type="image/jpeg"/>
@@ -549,7 +549,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Rojo y Negro</title>
     <id>urn:calibre:book:172</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FRojo%20y%20Negro%20%28172%29%2Fcover.jpg" type="image/jpeg"/>
@@ -559,7 +559,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La Biblia de neón</title>
     <id>urn:calibre:book:162</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>John Kennedy Toole</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJohn%20Kennedy%20Toole%2FLa%20Biblia%20de%20neon%20%28162%29%2Fcover.jpg" type="image/jpeg"/>
@@ -569,7 +569,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>La conjura de los necios</title>
     <id>urn:calibre:book:50</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>John Kennedy Toole</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En este libro todo es extraordinario, empezando por su historia. Escrito a principios de los años 60, el autor no pudo conseguir que se editara; creyéndose un escritor frustrado se suicidó en 1969, a los 32 años. Su madre siguió intentando infatigablemente su publicación, lo que no consiguió hasta 1980 (cuando ella tenía 79 años), gracias al apoyo del gran novelista Walker Percy, y tan sólo en una editorial universitaria de Louisiana, cosa en principio muy poco prometedora para una consagración literaria. Y, sin embargo, el libro alcanzó en pocos meses un éxito inmenso, coronado en 1981 con el premio Pulitzer y con la crítica más entusiasta y unánime aparecida en muchos años. Su autor ha sido comparado a Cervantes, Fielding, Swift, Rabelais, Dickens... Resulta imposible resumir la trama picaresca y siempre sorprendente de esta obra, ambientada en Nueva Orleans y sus bajos fondos. Su figura central es uno de los personajes más memorables de la literatura norteamericana: Ignatius Reilly ?una mezcla de Oliver Hardy delirante, Don Quijote adiposo y Tomás de Aquino perverso, reunidos en una persona?, que vive a los 30 años con su estrafalaria madre, ocupado en escribir una extensa y demoledora denuncia contra nuestro siglo, tan carente de «teología y geometría» como de «decencia y buen gusto»; un alegato desquiciado contra una sociedad desquiciada. Por una inesperada necesidad de dinero, se ve «catapultado en la fiebre de la existencia contemporánea», embarcándose en empleos y empresas de lo más disparatado. Los personajes secundarios son tan exóticos (y neuróticos) como los de una película de los Marx Brothers: Darlene la stripteaseuse de la cacatúa; Burma Jones, el quisquilloso portero negro del cabaret Noche de Alegría, regentado por la rapaz Lana Lee, quien completa sus ingresos como modelo de fotos porno; el patrullero Mancuso, el policía más incompetente de la ciudad; Myrna Minkoff, la estudiante contestataria, amiga de Ignatius; Dorian Greene, un líder de la comunidad gay; la desternillante octogenaria Miss Trixie, siempre enfurecida porque no le dan la jubilación... y tantos otros personajes inolvidables.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -580,7 +580,7 @@ Cruce de novela histórica, novela policíaca, hagiografía y parodia de todas e
   <entry>
     <title>Terra Nova. Antología de ciencia ficción contemporánea</title>
     <id>urn:calibre:book:193</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Mariano Villarreal &amp; Luis Pestarini</name></author>
     <summary type="html">Ocho autores internacionales demuestran que la ciencia ficción no ha perdido su garra ni su capacidad especulativa</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMariano%20Villarreal%2FTerra%20Nova.%20Antologia%20de%20ciencia%20fi%20%28193%29%2Fcover.jpg" type="image/jpeg"/>

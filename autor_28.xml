@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:28</id>
   <title>Stendhal</title>
-  <updated>2026-12-29T03:51:04Z</updated>
+  <updated>2026-12-29T03:53:01Z</updated>
   <link rel="self" href="autor_28.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>La cartuja de Parma</title>
     <id>urn:calibre:book:171</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FLa%20cartuja%20de%20Parma%20%28171%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Paseos por Roma</title>
     <id>urn:calibre:book:34</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Aunque Henri Beyle, Stendhal (1783-1842), debe sobre todo su celebridad como escritor a novelas de la talla de "La Cartuja de Parma" o "Rojo y negro", dedicó también buena parte de su tiempo a la reflexión escrita sobre el amor, el arte, la belleza y la vida social y política. En estos "Paseos por Roma", escritos entre 1828 y 1829 y redactados como diario ficticio con toda la libertad que la idea de paseo implica, el lector de hoy encontrará plasmada con fuerza y amor la belleza y la vida de la Roma de entonces, lugar que hoy como ayer impacta aún al visitante con la misma intensidad. La presente selección ha prestado atención ante todo a la relación estética y sentimental de Stendhal con "la ciudad eterna", para cuya visita -tanto física, como en la anticipación o en el recuerdo- resulta un compañero excepcional.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -29,7 +29,7 @@
   <entry>
     <title>Rojo y Negro</title>
     <id>urn:calibre:book:172</id>
-    <updated>2026-12-29T03:51:04Z</updated>
+    <updated>2026-12-29T03:53:01Z</updated>
     <author><name>Stendhal</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FStendhal%2FRojo%20y%20Negro%20%28172%29%2Fcover.jpg" type="image/jpeg"/>
