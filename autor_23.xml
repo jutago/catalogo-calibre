@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:23</id>
   <title>Roger Senserrich</title>
-  <updated>2026-12-29T02:12:24Z</updated>
+  <updated>2026-12-29T02:49:00Z</updated>
   <link rel="self" href="autor_23.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Por qué se rompió Estados Unidos</title>
     <id>urn:calibre:book:29</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Roger Senserrich</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRoger%20Senserrich%2FPor%20que%20se%20rompio%20Estados%20Unidos%20%2829%29%2Fcover.jpg" type="image/jpeg"/>

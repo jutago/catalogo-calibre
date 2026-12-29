@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:tag:32</id>
   <title>No ficción</title>
-  <updated>2026-12-29T02:12:24Z</updated>
+  <updated>2026-12-29T02:49:00Z</updated>
   <link rel="self" href="etiqueta_32.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>A sangre y fuego</title>
     <id>urn:calibre:book:51</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113292</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FA%20sangre%20y%20fuego%20%2851%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Alvar Aalto: A Critical Study</title>
     <id>urn:calibre:book:109</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Malcolm Quantrill</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMalcolm%20Quantrill%2FAlvar%20Aalto_%20A%20Critical%20Study%20%28109%29%2Fcover.jpg" type="image/jpeg"/>
@@ -28,7 +28,7 @@
   <entry>
     <title>And A Voice to Sing With</title>
     <id>urn:calibre:book:47</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Joan Baez</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;&lt;strong&gt;• The perfect time for a reissue: In October 2009, PBS will air a ninety-minute primetime special on Joan Baez as part of the Emmy Award-winning American Masters series.&lt;/strong&gt; Told often from Baez’s perspective, but supported by a rich performance and historical archive, the documentary centers on her career as a musician, power as an artist, those who influenced her, and those she championed. She will also be on a 27-city U.S. tour starting July 2009..&lt;/p&gt;
@@ -40,7 +40,7 @@
   <entry>
     <title>Aquí no hemos venido a estudiar</title>
     <id>urn:calibre:book:184</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Enric Juliana</name></author>
     <summary type="html">&lt;p&gt;Una controversia histórica y una discusión política: la vía de la acción y la confrontación contra la lucha como carrera de fondo. Prisión de Burgos, diciembre de 1962. Seis presidiarios —uniforme de color marrón, cara helada— discuten sentados entre dos literas de una de las celdas del penal más frío de España. Es una reunión del comité del Partido Comunista de España en la prisión. El régimen aparentemente se tambalea y uno de los presos, el vasco Ramón Ormazábal, predica a sus compañeros: «¡Aquí no hemos venido a estudiar!». Manuel Moreno Mauricio, antiguo guerrillero, recluido desde 1947, y secretario de organización, no está de acuerdo. Aquí hemos venido a estudiar. Ambos intuyen que algo está cambiando, pero llegan a conclusiones distintas. Ormazábal cree que hay que acelerar la lucha, liderar una oleada de protestas desde el interior del penal, convocar huelgas de hambre y desafiar cada día a la autoridad. Moreno cree que los presos tienen que prepararse intelectualmente para la libertad y defiende una resistencia a largo plazo. ¿Se tambaleaba de verdad el franquismo o era solo una quimera? ¿Estudiar o pasar a la acción? ¿Ir paso a paso o acelerar? Dilemas de ayer, de hoy y de siempre. A partir de la historia de los protagonistas de aquella discusión, este libro pone el foco en aspectos claves del franquismo y de sus principales opositores, no muy analizados en la actualidad: el papel trascendental de un economista republicano y catalán en la estabilización de la economía española, la apuesta de Churchill por la continuidad de la dictadura de Franco, la supervivencia del franquismo gracias a la protección norteamericana, las durísimas contiendas en el núcleo del Partido Comunista, la apuesta del Kremlin por la restauración de la monarquía o las palabras de Mao Zedong a favor del ingreso de España en el Mercado Común.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FAqui%20no%20hemos%20venido%20a%20estudiar%20%28184%29%2Fcover.jpg" type="image/jpeg"/>
@@ -50,7 +50,7 @@
   <entry>
     <title>Bichos y demás parientes</title>
     <id>urn:calibre:book:88</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FBichos%20y%20demas%20parientes%20%2888%29%2Fcover.jpg" type="image/jpeg"/>
@@ -60,7 +60,7 @@
   <entry>
     <title>Caníbales y reyes</title>
     <id>urn:calibre:book:177</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">¿Por qué tantas culturas han permitido el asesinato… de las niñas recién nacidas? ¿Por qué los hombres se creen superiores a las mujeres? Marvin Harris responde a estas y muchas otras preguntas demostrando que caníbales y reyes, esclavos y ciudadanos, madres e hijas, padres e hijos —las culturas a que todos ellos pertenecen— han de asumir en cada caso sus pautas culturales dentro de un proceso global de adaptación de las sociedades a su entorno. Caníbales y reyes, brillante y profundo estudio antropológico, explica cómo pueden interpretarse las infinitas variaciones de conducta cultural adaptadas a condiciones ecológicas específicas.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FCanibales%20y%20reyes%20%28177%29%2Fcover.jpg" type="image/jpeg"/>
@@ -70,7 +70,7 @@
   <entry>
     <title>Eichmann en Jerusalén</title>
     <id>urn:calibre:book:80</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FHannah%20Arendt%2FEichmann%20en%20Jerusalen%20%2880%29%2Fcover.jpg" type="image/jpeg"/>
@@ -80,7 +80,7 @@
   <entry>
     <title>El camino hacia la no libertad</title>
     <id>urn:calibre:book:39</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html">Con el final de la Guerra Fría, pareció definitiva la victoria de la democracia liberal. Los observadores proclamaron el fin de la historia y mostraron su confianza en un futuro pacífico y globalizado. Pero esa fe no estaba justificada. El autoritarismo volvió a Rusia, a medida que Putin halló una serie de ideas fascistas que podía utilizar para justificar el gobierno de los ricos. Desde 2010, la corriente se ha extendido de este a oeste, con la ayuda de las guerras emprendidas por Rusia: la guerra física en Ucrania y la guerra cibernética en Europa y Estados Unidos. Rusia encontró aliados entre los nacionalistas, oligarcas y radicales de todo el mundo, y su empeño en disolver las instituciones, los estados y los valores occidentales tuvo eco en el propio Occidente. El ascenso del populismo, el voto británico contra la UE y la elección de Donald Trump eran objetivos rusos, pero el hecho de que los lograra pone al descubierto la vulnerabilidad de las sociedades occidentales. En este contundente e implacable trabajo de historia contemporánea, basado en vastas investigaciones y en testimonios personales, Snyder va más allá de los titulares para revelar la verdadera naturaleza de las amenazas que se ciernen sobre la democracia y la legalidad. Comprender ese peligro es ver, y tal vez renovar, las virtudes políticas fundamentales heredadas de la tradición y necesarias para el futuro. Al mostrarnos las duras alternativas a las que nos enfrentamos –entre igualdad y oligarquía, individualidad y totalidad, verdad y mentira–, Snyder nos permite volver a comprender las bases en las que se apoya nuestra forma de vida y nos enseña el camino en unos momentos de terrible incertidumbre.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FEl%20camino%20hacia%20la%20no%20libertad%20%2839%29%2Fcover.jpg" type="image/jpeg"/>
@@ -90,7 +90,7 @@
   <entry>
     <title>El jardín de los dioses</title>
     <id>urn:calibre:book:81</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FEl%20jardin%20de%20los%20dioses%20%2881%29%2Fcover.jpg" type="image/jpeg"/>
@@ -100,7 +100,7 @@
   <entry>
     <title>El laberinto español</title>
     <id>urn:calibre:book:19</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Gerald Brenan</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En este ensayo, Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española. El autor era un inglés enamorado de España, y en 1936 hacía cerca de veinte años que residía en nuestro país, en contacto cotidiano con sus gentes y dedicado al estudio de sus problemas. Durante cierto tiempo, antes de exiliarse, compartió con el pueblo su tragedia. En los años siguientes completó sus conocimientos en la biblioteca del Museo Británico, y el resultado de esta doble experiencia fue esta obra. El laberinto español desmenuza los problemas de la España anterior a 1936, prestando una especial atención a los años de la Segunda República. Análisis histórico, económico, político y social, esta obra es considerada en el mundo de habla inglesa como la mejor introducción para el profano que desee iniciar una especialización en temas hispánicos o simplemente informarse acerca de ellos. Para los más entendidos ofrece una síntesis admirable de la España del siglo xx.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -111,7 +111,7 @@
   <entry>
     <title>El maestro Juan Martínez que estaba allí</title>
     <id>urn:calibre:book:85</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113156</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FEl%20maestro%20Juan%20Martinez%20que%20estaba%20%2885%29%2Fcover.jpg" type="image/jpeg"/>
@@ -121,7 +121,7 @@
   <entry>
     <title>El tiempo amarillo</title>
     <id>urn:calibre:book:43</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Fernando Fernán Gómez</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFernando%20Fernan%20Gomez%2FEl%20tiempo%20amarillo%20%2843%29%2Fcover.jpg" type="image/jpeg"/>
@@ -131,7 +131,7 @@
   <entry>
     <title>El viento idiota</title>
     <id>urn:calibre:book:33</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Peter Kaldheim</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPeter%20Kaldheim%2FEl%20viento%20idiota%20%2833%29%2Fcover.jpg" type="image/jpeg"/>
@@ -141,7 +141,7 @@
   <entry>
     <title>Fariña</title>
     <id>urn:calibre:book:148</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Nacho Carretero</name></author>
     <summary type="html">&lt;div&gt;&lt;meta name="Title" content=""&gt;&lt;meta name="Keywords" content=""&gt;&lt;meta name="ProgId" content="Word.Document"&gt;&lt;meta name="Generator" content="Microsoft Word 14"&gt;&lt;meta name="Originator" content="Microsoft Word 14"&gt;&lt;link rel="File-List" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_filelist.xml"&gt;&lt;link rel="themeData" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_themedata.xml"&gt;&lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;&lt;meta name="Title" content=""&gt;&lt;meta name="Keywords" content=""&gt;&lt;meta name="ProgId" content="Word.Document"&gt;&lt;meta name="Generator" content="Microsoft Word 14"&gt;&lt;meta name="Originator" content="Microsoft Word 14"&gt;&lt;link rel="File-List" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_filelist.xml"&gt;&lt;link rel="themeData" href="file://localhost/Users/mariapardo/Library/Caches/TemporaryItems/msoclip/0/clip_themedata.xml"&gt;&lt;style&gt; &lt;/style&gt;&lt;/p&gt;&lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Coca, farlopa, perico, merca, &lt;em&gt;Fariña.&lt;/em&gt;&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Nunca Galicia comercializó un producto con tanto éxito. Aunque ahora parezca una pesadilla lejana, en los años 90 el 80 por ciento de la cocaína desembarcaba en Europa por las costas gallegas.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;Aparte de su privilegiada posición geográfica, Galicia disponía de todos los ingredientes necesarios para convertirse en una «nueva Sicilia»: atraso económico, una centenaria tradición de contrabando por tierra, mar y ría, y un clima de admiración y tolerancia hacia una cultura delictiva heredada de la época de los «inofensivos» y «benefactores» capos del tabaco. Los clanes, poderosos y herméticos, crecieron en un clima de impunidad afianzada gracias a la desidia (cuando no complicidad) de la clase política y de las fuerzas de seguridad.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;A través de testimonios directos de capos, pilotos de planeadoras, arrepentidos, jueces, policías, periodistas y madres de toxicómanos, Nacho Carretero retrata con minuciosidad un paisaje criminal con frecuencia infravalorado. En el imaginario popular, ese costumbrismo &lt;em&gt;kitsch&lt;/em&gt; de capos con zuecos y relojes de oro ha oscurecido el potencial destructivo de un fenómeno que arrasó el tejido social, económico y político de Galicia.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;&lt;em&gt;Fariña&lt;/em&gt; incluye, además, un repaso inédito por los clanes que siguen operando hoy en día. Porque en contra de la creencia mediática y popular —tal y como demuestra este libro—, el narcotráfico sigue vivo en Galicia.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;p style="margin-top:.1pt;margin-right:0cm;margin-bottom:.1pt;margin-left:0cm"&gt;No se debe olvidar lo que todavía no ha terminado.&lt;p&gt;&lt;/p&gt;&lt;/p&gt; &lt;/div&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FNacho%20Carretero%2FFarina%20%28148%29%2Fcover.jpg" type="image/jpeg"/>
@@ -151,7 +151,7 @@
   <entry>
     <title>Franquismo S.A.</title>
     <id>urn:calibre:book:142</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Antonio Maestre</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FAntonio%20Maestre%2FFranquismo%20S.A_%20%28142%29%2Fcover.jpg" type="image/jpeg"/>
@@ -161,7 +161,7 @@
   <entry>
     <title>Geronimo’s Story of His Life</title>
     <id>urn:calibre:book:192</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Geronimo</name></author>
     <summary type="html">&lt;p&gt;In the mid 1800s, few names could strike as much fear into the hearts of the settlers of the Western U.S. than &lt;a href="https://standardebooks.org/ebooks/geronimo"&gt;Geronimo&lt;/a&gt;, the famous Apache leader. Born in what was then Mexico, but is now modern New Mexico, he was raised in the Apache tradition. When he was a young man, a group of Mexican soldiers raided his camp, killing his wife and children and instilling in him a lifelong hatred of Mexicans.&lt;/p&gt;
 			&lt;p&gt;Geronimo spent the next years of his life leading raids against his foes the Mexicans, and, once the U.S. annexed Mexican territory at the end of the Mexican-American War, against the new American settlers as well. Only after the U.S. government began forcing Native Americans onto reservations and deployed over 5,000 troops to combat Apache resistance did Geronimo finally surrender. He remained a U.S. prisoner of war for the rest of his life.&lt;/p&gt;
@@ -174,7 +174,7 @@
   <entry>
     <title>Historia crítica de la arquitectura moderna</title>
     <id>urn:calibre:book:62</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Kenneth Frampton</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FKenneth%20Frampton%2FHistoria%20critica%20de%20la%20arquitectura%20%2862%29%2Fcover.jpg" type="image/jpeg"/>
@@ -184,7 +184,7 @@
   <entry>
     <title>Historia social de la literatura y del arte</title>
     <id>urn:calibre:book:143</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Arnold Hauser</name></author>
     <summary type="html">Arnold Hauser se constituyó en un clásico desde que apareció en 1951 su «Historia Social de la literatura y el arte». Pocos libros han tenido, en efecto, tal éxito de crítica y público en los últimos años. La perspectiva sociológica que Hauser aplicó a la historia de la cultura es ya parte del sistema conceptual de todo hombre que merezca llamarse “culto”. “El arte y la literatura, a partir del paleolítico, hasta el cine moderno y el arte de Picasso y Dalí, es considerado como florecimiento siempre imprevisible, pero condicionado por el ambiente y por una complicada combinación de premisas económicas y sociales.” El arte y la literatura son un producto social y no pueden estudiarse sino en relación con los demás aspectos de la sociedad en que vive el artista: religión, economía, política…</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FArnold%20Hauser%2FHistoria%20social%20de%20la%20literatura%20y%20%28143%29%2Fcover.jpg" type="image/jpeg"/>
@@ -194,7 +194,7 @@
   <entry>
     <title>How the Other Half Lives: Studies Among the Tenements of New York</title>
     <id>urn:calibre:book:128</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Jacob Riis</name></author>
     <summary type="html">A social reformer documents the living conditions of the poor in the tenements of New York City.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJacob%20Riis%2FHow%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29%2Fcover.jpg" type="image/jpeg"/>
@@ -204,7 +204,7 @@
   <entry>
     <title>Japón inexplorado</title>
     <id>urn:calibre:book:60</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Isabella Bird</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Por primera vez en castellano el relato de un viaje asombroso realizado en solitario por una mujer que hizo época al retratar los misterios del inexplorado Japón del siglo XIX. Aislado, cerrado a los extranjeros, muy pocos occidentales se adentraban en el interior del país, e islas como la actual Hokkaidō, habitada por los ainus, guardaban secretos sin desvelar. Auténtica pionera, mujer valiente, de sólidas convicciones, y más que probada curiosidad, Bird atraviesa la espina dorsal del norte de Japón desvelando la ignota vida rural del interior y visitando remotas tribus aborígenes como los antiquísimos ainus, de cuya cultura poco o nada se tenía noticia en Europa. No será un viaje fácil, ni cómodo. A pie, a caballo, en barco, sampán o kuruma, allá donde va despierta curiosidad y su presencia convoca muchedumbres asombradas. Valiente y nada convencional, la vemos disfrutar a pesar de la comida, las pulgas, la dificultad de los caminos, o la ausencia de intimidad en las chadoyas, mientras que su afilada mirada nos desvela un Japón rebosante de prodigioso encanto. Traducido y editado con esmero por el profesor Carlos Rubio, su lectura revive hoy el hechizo de una cultura, lejana y distinta, que no deja de sorprendernos.&lt;/p&gt;&lt;/div&gt;&lt;hr class="annotations_divider"/&gt;
@@ -237,7 +237,7 @@
   <entry>
     <title>Juan Belmonte, matador de toros</title>
     <id>urn:calibre:book:92</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html">LIBR113029</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FJuan%20Belmonte%2C%20matador%20de%20toros%20%2892%29%2Fcover.jpg" type="image/jpeg"/>
@@ -247,7 +247,7 @@
   <entry>
     <title>Juan March</title>
     <id>urn:calibre:book:86</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Pere Ferrer</name></author>
     <summary type="html">LIBR9190481</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPere%20Ferrer%2FJuan%20March%20%2886%29%2Fcover.jpg" type="image/jpeg"/>
@@ -257,7 +257,7 @@
   <entry>
     <title>La España de las piscinas</title>
     <id>urn:calibre:book:122</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Jorge Dioni López</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJorge%20Dioni%20Lopez%2FLa%20Espana%20de%20las%20piscinas%20%28122%29%2Fcover.jpg" type="image/jpeg"/>
@@ -267,7 +267,7 @@
   <entry>
     <title>La revolución romana</title>
     <id>urn:calibre:book:78</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Ronald Syme</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRonald%20Syme%2FLa%20revolucion%20romana%20%2878%29%2Fcover.jpg" type="image/jpeg"/>
@@ -277,7 +277,7 @@
   <entry>
     <title>Los griegos antiguos</title>
     <id>urn:calibre:book:46</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Edith Hall</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEdith%20Hall%2FLos%20griegos%20antiguos%20%2846%29%2Fcover.jpg" type="image/jpeg"/>
@@ -287,7 +287,7 @@
   <entry>
     <title>Los irresponsables</title>
     <id>urn:calibre:book:137</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Sarah Wynn-Williams</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FSarah%20Wynn-Williams%2FLos%20irresponsables%20%28137%29%2Fcover.jpg" type="image/jpeg"/>
@@ -297,7 +297,7 @@
   <entry>
     <title>Los orígenes del totalitarismo</title>
     <id>urn:calibre:book:28</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En Los orígenes del totalitarismo Hannah Arendt desentraña las corrientes subterráneas en la historia europea que prepararon el advenimiento del fenómeno totalitario y caracteriza las instituciones, la ideología y la práctica de los regímenes estalinista y hitleriano. La primera parte -Antisemitismo- está dedicada al ascenso y expansión a lo largo del siglo XIX de una ideología que terminaría por convertirse en catalizador del movimiento nazi, mientras que la segunda -Imperialismo- analiza la génesis y los rasgos del imperialismo europeo desde finales del siglo XIX hasta la Gran Guerra de 1914, y la tercera -Totalitarismo- está dedicada al análisis de los totalitarismos nazi y soviético no como "una exacerbación de los regímenes dictatoriales anteriores", sino en términos de su "radical novedad histórica", tal y como explica Salvador Giner en su prólogo a la presente edición en un volumen de este clásico de la filosofía moral política. De Hannah Arendt (1906-1975) Alianza Editorial ha publicado también Sobre la revolución y Sobre la violencia.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -308,7 +308,7 @@
   <entry>
     <title>Manuel Chaves Nogales</title>
     <id>urn:calibre:book:93</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Francisco Cánovas Sánchez</name></author>
     <summary type="html">LIBR9977698</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FFrancisco%20Canovas%20Sanchez%2FManuel%20Chaves%20Nogales%20%2893%29%2Fcover.jpg" type="image/jpeg"/>
@@ -318,7 +318,7 @@
   <entry>
     <title>Mi familia y otros animales</title>
     <id>urn:calibre:book:87</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Gerald Durrell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGerald%20Durrell%2FMi%20familia%20y%20otros%20animales%20%2887%29%2Fcover.jpg" type="image/jpeg"/>
@@ -328,7 +328,7 @@
   <entry>
     <title>Mierdificación</title>
     <id>urn:calibre:book:125</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Cory Doctorow</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FCory%20Doctorow%2FMierdificacion%20%28125%29%2Fcover.jpg" type="image/jpeg"/>
@@ -338,7 +338,7 @@
   <entry>
     <title>No nos taparán</title>
     <id>urn:calibre:book:42</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Mimunt Hamido Yahia</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMimunt%20Hamido%20Yahia%2FNo%20nos%20taparan%20%2842%29%2Fcover.jpg" type="image/jpeg"/>
@@ -348,7 +348,7 @@
   <entry>
     <title>Otra historia de la arquitectura</title>
     <id>urn:calibre:book:63</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Miguel Ángel Cajigal Vera (El Barroquista)</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMiguel%20Angel%20Cajigal%20Vera%20%28El%20Barroq%2FOtra%20historia%20de%20la%20arquitectura%20%2863%29%2Fcover.jpg" type="image/jpeg"/>
@@ -358,7 +358,7 @@
   <entry>
     <title>Por qué se rompió Estados Unidos</title>
     <id>urn:calibre:book:29</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Roger Senserrich</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRoger%20Senserrich%2FPor%20que%20se%20rompio%20Estados%20Unidos%20%2829%29%2Fcover.jpg" type="image/jpeg"/>
@@ -368,7 +368,7 @@
   <entry>
     <title>Queríamos un Calatrava: Viajes arquitectónicos por la seducción y el repudio</title>
     <id>urn:calibre:book:57</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Llàtzer Moix</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Santiago Calatrava es el arquitecto de origen español con mayor notoriedad global. Sus llamativos edificios blancos, de inspiración orgánica y lenguaje inconfundible, se levantan en una veintena de países, dando forma a estaciones de tren, puentes, aeropuertos, auditorios, museos, rascacielos o estadios. En los años del cambio de siglo, cargos públicos y promotores privados tanto europeos como estadounidenses se disputaron sus servicios, convencidos de que garantizaban un plus de visibilidad y éxito, de que contribuirían decisivamente al progreso de su comunidad. Calatrava era entonces una figura admirada, deseada y consentida prácticamente sin reservas. Pero, poco a poco, la percepción del arquitecto, ingeniero y creador plástico nacido en Benimàmet y afincado en Zúrich fue transformándose hasta invertir su signo. En el último decenio, su presencia en los medios de comunicación ha estado dominada por informaciones relativas a sus excesos, y muy marcada por la crítica y el reproche. Queríamos un Calatrava se propone averiguar, detallar y exponer las causas de tal transformación. Con ese objetivo, Llàtzer Moix ha visitado algunas de las principales obras de dicho arquitecto, en Atenas, Malmö, Milwaukee, Nueva York, Venecia o Zúrich; también en diversas ciudades españolas, como Barcelona o Valencia. Y ha conversado con los clientes que las encargaron, con los colaboradores del arquitecto que desarrollaron los proyectos, con sus usuarios y con otros expertos. En esta pesquisa han aflorado algunas constantes: demoras, presupuestos multiplicados, renuncias sobre la marcha a rasgos definitorios de la obra, mantenimientos onerosos, incidencias varias y, a la postre, clientes inicialmente seducidos por el arquitecto que acabaron repudiándole e, incluso, dirimiendo sus diferencias con él en los juzgados. Calatrava es un profesional talentoso y singular, como acreditó en algunos de sus primeros trabajos y reconocen numerosos colegas. Pero su arquitectura presentada como un sueño ha revelado en no pocas ocasiones un envés de pesadilla.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -379,7 +379,7 @@
   <entry>
     <title>Recuerdos de la guerra de España</title>
     <id>urn:calibre:book:44</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>George Orwell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FGeorge%20Orwell%2FRecuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29%2Fcover.jpg" type="image/jpeg"/>
@@ -389,7 +389,7 @@
   <entry>
     <title>Rávena: Capital del imperio, crisol de Europa</title>
     <id>urn:calibre:book:23</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Judith Herrin</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Magnífico. Recupera la emoción de descubrir la historia de una ciudad donde la Roma oriental y la Europa latina se unieron durante muchos siglos de maneras que desafían nuestras nítidas divisiones entre lo antiguo y lo medieval; entre romanos, griegos y bárbaros; entre Oriente y Occidente». PETER BROWN, autor de El mundo de la Antigüedad tardía, en The New York Review of Books Un viaje a la ciudad que fue el motor cultural del Imperio bizantino, la joya oculta del Adriático. En el año 402 d. C., después de que las tribus invasoras traspasaran las fronteras alpinas y amenazaran el Imperio romano de Occidente, el joven emperador Honorio trasladó la capital, hasta entonces en Milán, a una ciudad pequeña pero de fácil defensa en el estuario del Po. Desde entonces, y hasta el año 751 d. C., Rávena fue el centro cultural y político del norte italiano y la región adriática. Entre sus muros se instalaron eruditos, abogados, doctores, artesanos, cosmólogos y religiosos que hicieron del lugar el eje principal entre Oriente y Occidente. Judith Herrin, una de las mayores expertas mundiales en estudios bizantinos, nos lleva en un viaje por la historia entre los siglos V y VIII, marcados por las invasiones godas y lombardas, el asentamiento del cristianismo y la aparición del islam, para explicarnos el declive del Imperio romano en pro del esplendor de Bizancio. A medida que rastrea las vidas de los gobernantes de Rávena, sus cronistas y sus habitantes, Herrin sacude un sinfín de ideas preconcebidas: la Antigüedad tardía no fue un periodo oscuro de tinieblas y pugnas, sino una de las épocas de mayor esplendor y creatividad de la Historia. Hoy los palacios de Rávena son solo ruinas, pero sus iglesias han permanecido en pie y en ellas resisten espectaculares mosaicos, legado vivo de una época pretérita que marcó a Europa para siempre. Ilustrado con espléndidas fotografías y basado en los últimos descubrimientos arqueológicos, Rávena devuelve a la vida los primeros años de la Edad Media a través de la deslumbrante historia de esta ciudad. Críticas: «Magistral. Un impresionante libro que arroja luz sobre una de las ciudades más importantes, interesantes y poco estudiadas de la historia de Europa. Una obra maestra». Peter Frankopan «Una obra maestra de una de las mayores expertas en el Imperio bizantino y el cristianismo temprano. Un relato apasionante y riguroso, lleno de maravillosos detalles. Imposible dejar de leerlo». David Freedberg «Un libro absolutamente hermoso, que reproduce de manera magnífica las iglesias y los mosaicos de Rávena. Reliquias de una era que parece remota, son la base sobre la que se erige la Europa moderna». Dominic Sandbrook, The Sunday Times «Todavía queda alguien que hace Historia como debe». Brian T. Allen, National Review «Una historia arrolladora y fascinante. Una narración accesible que devuelve a la vida a aquellos hombres y mujeres que configuraron la ciudad durante este periodo y que confeccionaron un cristianismo híbrido con elementos de las culturas latina, griega y goda». Anthony Kaldellis, The Wall Street Journal «Esta es una lectura fascinante, un libro fabuloso». Charlie Connolly, New European Books of the Year&lt;/p&gt;&lt;/div&gt;</summary>
@@ -400,7 +400,7 @@
   <entry>
     <title>Sobre la tiranía</title>
     <id>urn:calibre:book:84</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FTimothy%20Snyder%2FSobre%20la%20tirania%20%2884%29%2Fcover.jpg" type="image/jpeg"/>
@@ -410,7 +410,7 @@
   <entry>
     <title>SPQR: una historia de la antigua Roma</title>
     <id>urn:calibre:book:185</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Mary Beard</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMary%20Beard%2FSPQR_%20una%20historia%20de%20la%20antigua%20Ro%20%28185%29%2Fcover.jpg" type="image/jpeg"/>
@@ -420,7 +420,7 @@
   <entry>
     <title>Tecnofeudalismo</title>
     <id>urn:calibre:book:31</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Yanis Varoufakis</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FYanis%20Varoufakis%2FTecnofeudalismo%20%2831%29%2Fcover.jpg" type="image/jpeg"/>
@@ -430,7 +430,7 @@
   <entry>
     <title>Territorios improbables</title>
     <id>urn:calibre:book:70</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Pedro Torrijos</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FPedro%20Torrijos%2FTerritorios%20improbables%20%2870%29%2Fcover.jpg" type="image/jpeg"/>
@@ -440,7 +440,7 @@
   <entry>
     <title>The Autobiography of Mark Twain</title>
     <id>urn:calibre:book:194</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Mark Twain</name></author>
     <summary type="html">A collection of reminiscences and reflections from the author’s experiences.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMark%20Twain%2FThe%20Autobiography%20of%20Mark%20Twain%20%28194%29%2Fcover.jpg" type="image/jpeg"/>
@@ -450,7 +450,7 @@
   <entry>
     <title>The History of the Decline and Fall of the Roman Empire</title>
     <id>urn:calibre:book:195</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Edward Gibbon</name></author>
     <summary type="html">&lt;p&gt;&lt;i&gt;The History of the Decline and Fall of the Roman Empire&lt;/i&gt; tells the story of the Roman Empire from the time of Trajan in the third century to the fall of Constantinople in the sixteenth. Along the way &lt;a href="https://standardebooks.org/ebooks/edward-gibbon"&gt;Gibbon&lt;/a&gt; describes not only the internal issues that arise within the empire, but also the various outside forces that contribute to its fall: the Goths, Huns, Persians, Muslims, and many others. He also has two highly controversial (at the time, and still today for some) chapters on his view of the role of Christianity in the empire’s unraveling, which caused a firestorm when the first volume of the history was published.&lt;/p&gt;
 			&lt;p&gt;As a history, it is perhaps without peer. Gibbon committed to studying, and quoting, first-hand sources whenever possible, and had an unerring eye for the difference between facts, opinions, and nonsense. He quoted from 1,850 unique sources written in eleven languages, and was scrupulous about referencing those sources: his text of over a million words contains almost 8,000 endnotes of another 400,000 words. Although history might be static, the study of it is not, resulting in his later nineteenth century editors adding another twenty percent to those notes with updates, corrections, and additional information that had come to light since the original publication.&lt;/p&gt;
@@ -463,7 +463,7 @@
   <entry>
     <title>Tres periodistas en la revolución de Asturias</title>
     <id>urn:calibre:book:82</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Manuel Chaves Nogales</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FManuel%20Chaves%20Nogales%2FTres%20periodistas%20en%20la%20revolucion%20de%20%2882%29%2Fcover.jpg" type="image/jpeg"/>
@@ -473,7 +473,7 @@
   <entry>
     <title>Vacas, cerdos, guerras y brujas</title>
     <id>urn:calibre:book:178</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Marvin Harris</name></author>
     <summary type="html">En la línea habitual del antropólogo Marvin Harris, «Vacas, cerdos, guerras y brujas» es —siguiendo al escritor Sergio Parra— «un amenísimo estudio antropológico y científico que aspira a una mejor comprensión de las causas de los estilos de vida. Sobre todo de los estilos de vida aparentemente irracionales e inexplicables. Y Marvin Harris aborda esta misión con cautela y erudición, habitualmente derribando verdades que creíamos incontrovertibles, incluso desmitificando muchos estudios antropológicos de campo por su falta de objetividad científica». El autor analiza costumbres enigmáticas de pueblos sin escritura considerados primitivos, de sociedades en vías de desarrollo, de la lucha contra las brujas, o, incluso, de varias de las acciones y palabras de Jesús. Como defiende Harris en todo su pensamiento, detrás de todo está la dependencia total de cada ser humano respecto a su entorno concreto espacial y temporal, así como respecto a su herencia cultural y natural. Un ensayo antropológico que se lee sin poder dejar sus páginas, igual que el resto de las obras del autor.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMarvin%20Harris%2FVacas%2C%20cerdos%2C%20guerras%20y%20brujas%20%28178%29%2Fcover.jpg" type="image/jpeg"/>
@@ -483,7 +483,7 @@
   <entry>
     <title>Viaje a Rusia</title>
     <id>urn:calibre:book:25</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Josep Pla</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJosep%20Pla%2FViaje%20a%20Rusia%20%2825%29%2Fcover.jpg" type="image/jpeg"/>
@@ -493,7 +493,7 @@
   <entry>
     <title>Viaje a un Nuevo Mundo</title>
     <id>urn:calibre:book:103</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Esteban Hernández &amp; Enric Juliana</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FEnric%20Juliana%2FViaje%20a%20un%20Nuevo%20Mundo%20%28103%29%2Fcover.jpg" type="image/jpeg"/>
@@ -503,7 +503,7 @@
   <entry>
     <title>Viaje al Japon</title>
     <id>urn:calibre:book:55</id>
-    <updated>2026-12-29T02:12:24Z</updated>
+    <updated>2026-12-29T02:49:00Z</updated>
     <author><name>Rudyard Kypling</name></author>
     <summary type="html">El texto de Kipling sobre el Japón, una joya de la escritura turística, de una amenidad extraordinaria, mantiene una actualidad pasmosa gracias a la casualidad que hizo de Kipling uno de los poquísimos grandes escritores occidentales que pudieron contemplar y describir el Japón moderno en los momentos mismos de su gestación, en pleno período revolucionario Meiji. Con un ritmo magistralmente medido para cautivar al lector, mediante una combinación sostenida de efectos cómicos y de brillantes pinceladas descriptivas, Kipling contrasta el Japón tradicional, rebosante de refinada belleza, con las reformas modernizadoras de un país que, sin perder conciencia de su riqueza estética y su originalidad, adopta a marchas forzadas modelos occidentales. Con el ensayo introductorio y las notas, el novelista y ensayista Emili Olcina, autor también de la traducción, ensancha y enriquece el panorama del conjunto del libro situando el viaje de Kipling al Japón en sus varios contextos: histórico, político, biográfico y literario.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FRudyard%20Kypling%2FViaje%20al%20Japon%20%2855%29%2Fcover.jpg" type="image/jpeg"/>
