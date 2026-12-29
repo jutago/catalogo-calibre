@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:13</id>
   <title>Cixin Liu</title>
-  <updated>2026-12-29T03:38:32Z</updated>
+  <updated>2026-12-29T03:41:00Z</updated>
   <link rel="self" href="autor_13.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>El problema de los tres cuerpos</title>
     <id>urn:calibre:book:20</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Cixin Liu</name></author>
     <opds:series name="Trilogía de los Tres Cuerpos" position="1"/>
     <meta name="calibre:series" content="Trilogía de los Tres Cuerpos"/>
@@ -22,7 +22,7 @@
   <entry>
     <title>El bosque oscuro</title>
     <id>urn:calibre:book:48</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Cixin Liu</name></author>
     <opds:series name="Trilogía de los Tres Cuerpos" position="2"/>
     <meta name="calibre:series" content="Trilogía de los Tres Cuerpos"/>
@@ -35,7 +35,7 @@
   <entry>
     <title>El fin de la muerte</title>
     <id>urn:calibre:book:64</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Cixin Liu</name></author>
     <opds:series name="Trilogía de los Tres Cuerpos" position="3"/>
     <meta name="calibre:series" content="Trilogía de los Tres Cuerpos"/>

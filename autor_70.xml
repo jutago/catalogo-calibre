@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:70</id>
   <title>Julio Cortázar</title>
-  <updated>2026-12-29T03:38:32Z</updated>
+  <updated>2026-12-29T03:41:00Z</updated>
   <link rel="self" href="autor_70.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Alguien que anda por ahí</title>
     <id>urn:calibre:book:233</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FAlguien%20que%20anda%20por%20ahi%20%28233%29%2Fcover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Cuentos completos I</title>
     <id>urn:calibre:book:230</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <opds:series name="Cuentos completos" position="1"/>
     <meta name="calibre:series" content="Cuentos completos"/>
@@ -31,7 +31,7 @@
   <entry>
     <title>Cuentos completos II</title>
     <id>urn:calibre:book:234</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <opds:series name="Cuentos completos" position="2"/>
     <meta name="calibre:series" content="Cuentos completos"/>
@@ -44,7 +44,7 @@
   <entry>
     <title>Historias de cronopios y de famas</title>
     <id>urn:calibre:book:231</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FHistorias%20de%20cronopios%20y%20de%20famas%20%28231%29%2Fcover.jpg" type="image/jpeg"/>
@@ -54,7 +54,7 @@
   <entry>
     <title>Queremos tanto a Glenda</title>
     <id>urn:calibre:book:94</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FQueremos%20tanto%20a%20Glenda%20%2894%29%2Fcover.jpg" type="image/jpeg"/>
@@ -64,7 +64,7 @@
   <entry>
     <title>Rayuela</title>
     <id>urn:calibre:book:191</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FRayuela%20%28191%29%2Fcover.jpg" type="image/jpeg"/>
@@ -74,7 +74,7 @@
   <entry>
     <title>Los reyes</title>
     <id>urn:calibre:book:232</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FLos%20reyes%20%28232%29%2Fcover.jpg" type="image/jpeg"/>
@@ -84,7 +84,7 @@
   <entry>
     <title>Salvo el crepúsculo</title>
     <id>urn:calibre:book:235</id>
-    <updated>2026-12-29T03:38:32Z</updated>
+    <updated>2026-12-29T03:41:00Z</updated>
     <author><name>Julio Cortázar</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJulio%20Cortazar%2FSalvo%20el%20crepusculo%20%28235%29%2Fcover.jpg" type="image/jpeg"/>
