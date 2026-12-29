@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:97</id>
   <title>Historia</title>
-  <updated>2026-12-29T19:58:55Z</updated>
+  <updated>2026-12-29T20:00:49Z</updated>
   <link rel="self" href="etiqueta_97.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Eichmann en Jerusalén</title>
     <id>urn:calibre:book:80</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Hannah%20Arendt/Eichmann%20en%20Jerusalen%20%2880%29/cover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Los orígenes del totalitarismo</title>
     <id>urn:calibre:book:28</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Hannah Arendt</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En Los orígenes del totalitarismo Hannah Arendt desentraña las corrientes subterráneas en la historia europea que prepararon el advenimiento del fenómeno totalitario y caracteriza las instituciones, la ideología y la práctica de los regímenes estalinista y hitleriano. La primera parte -Antisemitismo- está dedicada al ascenso y expansión a lo largo del siglo XIX de una ideología que terminaría por convertirse en catalizador del movimiento nazi, mientras que la segunda -Imperialismo- analiza la génesis y los rasgos del imperialismo europeo desde finales del siglo XIX hasta la Gran Guerra de 1914, y la tercera -Totalitarismo- está dedicada al análisis de los totalitarismos nazi y soviético no como "una exacerbación de los regímenes dictatoriales anteriores", sino en términos de su "radical novedad histórica", tal y como explica Salvador Giner en su prólogo a la presente edición en un volumen de este clásico de la filosofía moral política. De Hannah Arendt (1906-1975) Alianza Editorial ha publicado también Sobre la revolución y Sobre la violencia.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -29,7 +29,7 @@
   <entry>
     <title>El laberinto español</title>
     <id>urn:calibre:book:19</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Gerald Brenan</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;En este ensayo, Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española Gerald Brenan analizó brillante y minuciosamente los antecedentes y problemas que determinaron la guerra civil española. El autor era un inglés enamorado de España, y en 1936 hacía cerca de veinte años que residía en nuestro país, en contacto cotidiano con sus gentes y dedicado al estudio de sus problemas. Durante cierto tiempo, antes de exiliarse, compartió con el pueblo su tragedia. En los años siguientes completó sus conocimientos en la biblioteca del Museo Británico, y el resultado de esta doble experiencia fue esta obra. El laberinto español desmenuza los problemas de la España anterior a 1936, prestando una especial atención a los años de la Segunda República. Análisis histórico, económico, político y social, esta obra es considerada en el mundo de habla inglesa como la mejor introducción para el profano que desee iniciar una especialización en temas hispánicos o simplemente informarse acerca de ellos. Para los más entendidos ofrece una síntesis admirable de la España del siglo xx.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -40,7 +40,7 @@
   <entry>
     <title>Historia crítica de la arquitectura moderna</title>
     <id>urn:calibre:book:62</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Kenneth Frampton</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Kenneth%20Frampton/Historia%20critica%20de%20la%20arquitectura%20%2862%29/cover.jpg" type="image/jpeg"/>
@@ -50,7 +50,7 @@
   <entry>
     <title>The History of the Decline and Fall of the Roman Empire</title>
     <id>urn:calibre:book:195</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Edward Gibbon</name></author>
     <summary type="html">&lt;p&gt;&lt;i&gt;The History of the Decline and Fall of the Roman Empire&lt;/i&gt; tells the story of the Roman Empire from the time of Trajan in the third century to the fall of Constantinople in the sixteenth. Along the way &lt;a href="https://standardebooks.org/ebooks/edward-gibbon"&gt;Gibbon&lt;/a&gt; describes not only the internal issues that arise within the empire, but also the various outside forces that contribute to its fall: the Goths, Huns, Persians, Muslims, and many others. He also has two highly controversial (at the time, and still today for some) chapters on his view of the role of Christianity in the empire’s unraveling, which caused a firestorm when the first volume of the history was published.&lt;/p&gt;
 			&lt;p&gt;As a history, it is perhaps without peer. Gibbon committed to studying, and quoting, first-hand sources whenever possible, and had an unerring eye for the difference between facts, opinions, and nonsense. He quoted from 1,850 unique sources written in eleven languages, and was scrupulous about referencing those sources: his text of over a million words contains almost 8,000 endnotes of another 400,000 words. Although history might be static, the study of it is not, resulting in his later nineteenth century editors adding another twenty percent to those notes with updates, corrections, and additional information that had come to light since the original publication.&lt;/p&gt;
@@ -63,7 +63,7 @@
   <entry>
     <title>Historia social de la literatura y del arte</title>
     <id>urn:calibre:book:143</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Arnold Hauser</name></author>
     <summary type="html">Arnold Hauser se constituyó en un clásico desde que apareció en 1951 su «Historia Social de la literatura y el arte». Pocos libros han tenido, en efecto, tal éxito de crítica y público en los últimos años. La perspectiva sociológica que Hauser aplicó a la historia de la cultura es ya parte del sistema conceptual de todo hombre que merezca llamarse “culto”. “El arte y la literatura, a partir del paleolítico, hasta el cine moderno y el arte de Picasso y Dalí, es considerado como florecimiento siempre imprevisible, pero condicionado por el ambiente y por una complicada combinación de premisas económicas y sociales.” El arte y la literatura son un producto social y no pueden estudiarse sino en relación con los demás aspectos de la sociedad en que vive el artista: religión, economía, política…</summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Arnold%20Hauser/Historia%20social%20de%20la%20literatura%20y%20%28143%29/cover.jpg" type="image/jpeg"/>
@@ -73,7 +73,7 @@
   <entry>
     <title>Rávena: Capital del imperio, crisol de Europa</title>
     <id>urn:calibre:book:23</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Judith Herrin</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;«Magnífico. Recupera la emoción de descubrir la historia de una ciudad donde la Roma oriental y la Europa latina se unieron durante muchos siglos de maneras que desafían nuestras nítidas divisiones entre lo antiguo y lo medieval; entre romanos, griegos y bárbaros; entre Oriente y Occidente». PETER BROWN, autor de El mundo de la Antigüedad tardía, en The New York Review of Books Un viaje a la ciudad que fue el motor cultural del Imperio bizantino, la joya oculta del Adriático. En el año 402 d. C., después de que las tribus invasoras traspasaran las fronteras alpinas y amenazaran el Imperio romano de Occidente, el joven emperador Honorio trasladó la capital, hasta entonces en Milán, a una ciudad pequeña pero de fácil defensa en el estuario del Po. Desde entonces, y hasta el año 751 d. C., Rávena fue el centro cultural y político del norte italiano y la región adriática. Entre sus muros se instalaron eruditos, abogados, doctores, artesanos, cosmólogos y religiosos que hicieron del lugar el eje principal entre Oriente y Occidente. Judith Herrin, una de las mayores expertas mundiales en estudios bizantinos, nos lleva en un viaje por la historia entre los siglos V y VIII, marcados por las invasiones godas y lombardas, el asentamiento del cristianismo y la aparición del islam, para explicarnos el declive del Imperio romano en pro del esplendor de Bizancio. A medida que rastrea las vidas de los gobernantes de Rávena, sus cronistas y sus habitantes, Herrin sacude un sinfín de ideas preconcebidas: la Antigüedad tardía no fue un periodo oscuro de tinieblas y pugnas, sino una de las épocas de mayor esplendor y creatividad de la Historia. Hoy los palacios de Rávena son solo ruinas, pero sus iglesias han permanecido en pie y en ellas resisten espectaculares mosaicos, legado vivo de una época pretérita que marcó a Europa para siempre. Ilustrado con espléndidas fotografías y basado en los últimos descubrimientos arqueológicos, Rávena devuelve a la vida los primeros años de la Edad Media a través de la deslumbrante historia de esta ciudad. Críticas: «Magistral. Un impresionante libro que arroja luz sobre una de las ciudades más importantes, interesantes y poco estudiadas de la historia de Europa. Una obra maestra». Peter Frankopan «Una obra maestra de una de las mayores expertas en el Imperio bizantino y el cristianismo temprano. Un relato apasionante y riguroso, lleno de maravillosos detalles. Imposible dejar de leerlo». David Freedberg «Un libro absolutamente hermoso, que reproduce de manera magnífica las iglesias y los mosaicos de Rávena. Reliquias de una era que parece remota, son la base sobre la que se erige la Europa moderna». Dominic Sandbrook, The Sunday Times «Todavía queda alguien que hace Historia como debe». Brian T. Allen, National Review «Una historia arrolladora y fascinante. Una narración accesible que devuelve a la vida a aquellos hombres y mujeres que configuraron la ciudad durante este periodo y que confeccionaron un cristianismo híbrido con elementos de las culturas latina, griega y goda». Anthony Kaldellis, The Wall Street Journal «Esta es una lectura fascinante, un libro fabuloso». Charlie Connolly, New European Books of the Year&lt;/p&gt;&lt;/div&gt;</summary>
@@ -84,7 +84,7 @@
   <entry>
     <title>Aquí no hemos venido a estudiar</title>
     <id>urn:calibre:book:184</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Enric Juliana</name></author>
     <summary type="html">&lt;p&gt;Una controversia histórica y una discusión política: la vía de la acción y la confrontación contra la lucha como carrera de fondo. Prisión de Burgos, diciembre de 1962. Seis presidiarios —uniforme de color marrón, cara helada— discuten sentados entre dos literas de una de las celdas del penal más frío de España. Es una reunión del comité del Partido Comunista de España en la prisión. El régimen aparentemente se tambalea y uno de los presos, el vasco Ramón Ormazábal, predica a sus compañeros: «¡Aquí no hemos venido a estudiar!». Manuel Moreno Mauricio, antiguo guerrillero, recluido desde 1947, y secretario de organización, no está de acuerdo. Aquí hemos venido a estudiar. Ambos intuyen que algo está cambiando, pero llegan a conclusiones distintas. Ormazábal cree que hay que acelerar la lucha, liderar una oleada de protestas desde el interior del penal, convocar huelgas de hambre y desafiar cada día a la autoridad. Moreno cree que los presos tienen que prepararse intelectualmente para la libertad y defiende una resistencia a largo plazo. ¿Se tambaleaba de verdad el franquismo o era solo una quimera? ¿Estudiar o pasar a la acción? ¿Ir paso a paso o acelerar? Dilemas de ayer, de hoy y de siempre. A partir de la historia de los protagonistas de aquella discusión, este libro pone el foco en aspectos claves del franquismo y de sus principales opositores, no muy analizados en la actualidad: el papel trascendental de un economista republicano y catalán en la estabilización de la economía española, la apuesta de Churchill por la continuidad de la dictadura de Franco, la supervivencia del franquismo gracias a la protección norteamericana, las durísimas contiendas en el núcleo del Partido Comunista, la apuesta del Kremlin por la restauración de la monarquía o las palabras de Mao Zedong a favor del ingreso de España en el Mercado Común.&lt;/p&gt;</summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Enric%20Juliana/Aqui%20no%20hemos%20venido%20a%20estudiar%20%28184%29/cover.jpg" type="image/jpeg"/>
@@ -94,7 +94,7 @@
   <entry>
     <title>Por qué se rompió Estados Unidos</title>
     <id>urn:calibre:book:29</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Roger Senserrich</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Roger%20Senserrich/Por%20que%20se%20rompio%20Estados%20Unidos%20%2829%29/cover.jpg" type="image/jpeg"/>
@@ -104,7 +104,7 @@
   <entry>
     <title>El camino hacia la no libertad</title>
     <id>urn:calibre:book:39</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html">Con el final de la Guerra Fría, pareció definitiva la victoria de la democracia liberal. Los observadores proclamaron el fin de la historia y mostraron su confianza en un futuro pacífico y globalizado. Pero esa fe no estaba justificada. El autoritarismo volvió a Rusia, a medida que Putin halló una serie de ideas fascistas que podía utilizar para justificar el gobierno de los ricos. Desde 2010, la corriente se ha extendido de este a oeste, con la ayuda de las guerras emprendidas por Rusia: la guerra física en Ucrania y la guerra cibernética en Europa y Estados Unidos. Rusia encontró aliados entre los nacionalistas, oligarcas y radicales de todo el mundo, y su empeño en disolver las instituciones, los estados y los valores occidentales tuvo eco en el propio Occidente. El ascenso del populismo, el voto británico contra la UE y la elección de Donald Trump eran objetivos rusos, pero el hecho de que los lograra pone al descubierto la vulnerabilidad de las sociedades occidentales. En este contundente e implacable trabajo de historia contemporánea, basado en vastas investigaciones y en testimonios personales, Snyder va más allá de los titulares para revelar la verdadera naturaleza de las amenazas que se ciernen sobre la democracia y la legalidad. Comprender ese peligro es ver, y tal vez renovar, las virtudes políticas fundamentales heredadas de la tradición y necesarias para el futuro. Al mostrarnos las duras alternativas a las que nos enfrentamos –entre igualdad y oligarquía, individualidad y totalidad, verdad y mentira–, Snyder nos permite volver a comprender las bases en las que se apoya nuestra forma de vida y nos enseña el camino en unos momentos de terrible incertidumbre.</summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Timothy%20Snyder/El%20camino%20hacia%20la%20no%20libertad%20%2839%29/cover.jpg" type="image/jpeg"/>
@@ -114,7 +114,7 @@
   <entry>
     <title>Sobre la tiranía</title>
     <id>urn:calibre:book:84</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Timothy Snyder</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Timothy%20Snyder/Sobre%20la%20tirania%20%2884%29/cover.jpg" type="image/jpeg"/>

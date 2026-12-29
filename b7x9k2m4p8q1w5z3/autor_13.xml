@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:13</id>
   <title>Cixin Liu</title>
-  <updated>2026-12-29T19:58:55Z</updated>
+  <updated>2026-12-29T20:00:49Z</updated>
   <link rel="self" href="autor_13.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>El problema de los tres cuerpos</title>
     <id>urn:calibre:book:20</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Cixin Liu</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de los Tres Cuerpos</meta>
     <meta property="group-position" refines="#series">1</meta>
@@ -21,7 +21,7 @@
   <entry>
     <title>El bosque oscuro</title>
     <id>urn:calibre:book:48</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Cixin Liu</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de los Tres Cuerpos</meta>
     <meta property="group-position" refines="#series">2</meta>
@@ -33,7 +33,7 @@
   <entry>
     <title>El fin de la muerte</title>
     <id>urn:calibre:book:64</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Cixin Liu</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de los Tres Cuerpos</meta>
     <meta property="group-position" refines="#series">3</meta>

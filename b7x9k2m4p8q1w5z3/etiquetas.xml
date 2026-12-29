@@ -2,343 +2,343 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tags</id>
   <title>Por etiquetas</title>
-  <updated>2026-12-29T19:58:55Z</updated>
+  <updated>2026-12-29T20:00:49Z</updated>
   <link rel="self" href="etiquetas.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Actualidad (2)</title>
     <id>urn:calibre:nav:tag:61</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_61.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Antología (1)</title>
     <id>urn:calibre:nav:tag:72</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_72.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Antropología (2)</title>
     <id>urn:calibre:nav:tag:139</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_139.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Arquitectura (4)</title>
     <id>urn:calibre:nav:tag:63</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_63.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Arte (1)</title>
     <id>urn:calibre:nav:tag:105</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_105.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Biografías y memorias (12)</title>
     <id>urn:calibre:nav:tag:128</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_128.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Ciencia ficción (7)</title>
     <id>urn:calibre:nav:tag:59</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_59.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Ciencias sociales (2)</title>
     <id>urn:calibre:nav:tag:138</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_138.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Contemporánea (1)</title>
     <id>urn:calibre:nav:tag:56</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_56.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Divulgación (2)</title>
     <id>urn:calibre:nav:tag:137</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_137.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>eBiblio (1)</title>
     <id>urn:calibre:nav:tag:58</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_58.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Escandinavia (2)</title>
     <id>urn:calibre:nav:tag:141</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_141.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>España (3)</title>
     <id>urn:calibre:nav:tag:127</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_127.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>España. Baleares (1)</title>
     <id>urn:calibre:nav:tag:160</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_160.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Feminismo (1)</title>
     <id>urn:calibre:nav:tag:154</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_154.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Ficción (54)</title>
     <id>urn:calibre:nav:tag:52</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_52.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Filosofía (3)</title>
     <id>urn:calibre:nav:tag:149</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_149.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Finlandia (2)</title>
     <id>urn:calibre:nav:tag:64</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_64.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Google (1)</title>
     <id>urn:calibre:nav:tag:47</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_47.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Google Play Books (1)</title>
     <id>urn:calibre:nav:tag:146</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_146.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Gran Bretaña (1)</title>
     <id>urn:calibre:nav:tag:166</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_166.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Grecia (1)</title>
     <id>urn:calibre:nav:tag:152</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_152.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Guías (13)</title>
     <id>urn:calibre:nav:tag:62</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_62.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Historia (11)</title>
     <id>urn:calibre:nav:tag:97</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_97.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Imperio Romano (2)</title>
     <id>urn:calibre:nav:tag:150</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_150.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Inglaterra (1)</title>
     <id>urn:calibre:nav:tag:167</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_167.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Irlanda (2)</title>
     <id>urn:calibre:nav:tag:145</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_145.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Italia (5)</title>
     <id>urn:calibre:nav:tag:143</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_143.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Japón (2)</title>
     <id>urn:calibre:nav:tag:30</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_30.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Kobo (22)</title>
     <id>urn:calibre:nav:tag:46</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_46.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Kobo Plus (3)</title>
     <id>urn:calibre:nav:tag:71</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_71.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Literatura estadounidense (1)</title>
     <id>urn:calibre:nav:tag:57</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_57.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Literatura francesa (1)</title>
     <id>urn:calibre:nav:tag:54</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_54.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Literatura inglesa (1)</title>
     <id>urn:calibre:nav:tag:34</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_34.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Londres (1)</title>
     <id>urn:calibre:nav:tag:168</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_168.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Menorca (1)</title>
     <id>urn:calibre:nav:tag:161</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_161.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Metaliteratura (1)</title>
     <id>urn:calibre:nav:tag:155</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_155.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>No ficción (47)</title>
     <id>urn:calibre:nav:tag:32</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_32.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>No ficción Historia (1)</title>
     <id>urn:calibre:nav:tag:151</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_151.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Noruega (2)</title>
     <id>urn:calibre:nav:tag:140</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_140.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Novela (2)</title>
     <id>urn:calibre:nav:tag:53</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_53.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Novela Negra (1)</title>
     <id>urn:calibre:nav:tag:55</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_55.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>País Vasco (1)</title>
     <id>urn:calibre:nav:tag:162</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_162.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Países Nórdicos (3)</title>
     <id>urn:calibre:nav:tag:142</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_142.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Periodismo (1)</title>
     <id>urn:calibre:nav:tag:156</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_156.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Poesía (2)</title>
     <id>urn:calibre:nav:tag:169</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_169.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Política (4)</title>
     <id>urn:calibre:nav:tag:60</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_60.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Reino Unido (1)</title>
     <id>urn:calibre:nav:tag:165</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_165.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Roma (2)</title>
     <id>urn:calibre:nav:tag:144</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_144.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>s. XIX (3)</title>
     <id>urn:calibre:nav:tag:33</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_33.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Sociología (1)</title>
     <id>urn:calibre:nav:tag:158</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_158.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Standard Ebooks (3)</title>
     <id>urn:calibre:nav:tag:123</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_123.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Urbanismo (2)</title>
     <id>urn:calibre:nav:tag:157</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_157.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Venecia (2)</title>
     <id>urn:calibre:nav:tag:148</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_148.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Véneto (1)</title>
     <id>urn:calibre:nav:tag:147</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_147.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Viajes (5)</title>
     <id>urn:calibre:nav:tag:31</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <link rel="subsection" href="etiqueta_31.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
 </feed>

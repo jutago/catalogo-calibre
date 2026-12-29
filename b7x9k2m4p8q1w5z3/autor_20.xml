@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:20</id>
   <title>Benito Pérez Galdós</title>
-  <updated>2026-12-29T19:58:55Z</updated>
+  <updated>2026-12-29T20:00:49Z</updated>
   <link rel="self" href="autor_20.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Fortunata y Jacinta</title>
     <id>urn:calibre:book:26</id>
-    <updated>2026-12-29T19:58:55Z</updated>
+    <updated>2026-12-29T20:00:49Z</updated>
     <author><name>Benito Pérez Galdós</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Benito%20Perez%20Galdos/Fortunata%20y%20Jacinta%20%2826%29/cover.jpg" type="image/jpeg"/>
