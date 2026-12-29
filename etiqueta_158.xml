@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:tag:158</id>
   <title>Sociología</title>
-  <updated>2026-12-29T02:05:03Z</updated>
+  <updated>2026-12-29T02:06:24Z</updated>
   <link rel="self" href="etiqueta_158.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>How the Other Half Lives: Studies Among the Tenements of New York</title>
     <id>urn:calibre:book:128</id>
-    <updated>2026-12-29T02:05:03Z</updated>
+    <updated>2026-12-29T02:06:24Z</updated>
     <author><name>Jacob Riis</name></author>
     <summary type="html">A social reformer documents the living conditions of the poor in the tenements of New York City.</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FJacob%20Riis%2FHow%20the%20Other%20Half%20Lives_%20Studies%20A%20%28128%29%2Fcover.jpg" type="image/jpeg"/>

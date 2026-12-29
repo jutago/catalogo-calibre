@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:tag:161</id>
   <title>Menorca</title>
-  <updated>2026-12-29T02:05:03Z</updated>
+  <updated>2026-12-29T02:06:24Z</updated>
   <link rel="self" href="etiqueta_161.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Guía Viva Menorca</title>
     <id>urn:calibre:book:223</id>
-    <updated>2026-12-29T02:05:03Z</updated>
+    <updated>2026-12-29T02:06:24Z</updated>
     <author><name>Anaya Touring</name></author>
     <summary type="html">Esta guía ofrece toda la información útil y actualizada necesaria para conocer los encantos de la isla de Menorca.
 Al principio de la guía hay un mapa de carreteras escala 1:300.000 con todas las localidades y lugares que aparecen en ella.

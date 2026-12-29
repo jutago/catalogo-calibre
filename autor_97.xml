@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:97</id>
   <title>Arnold Hauser</title>
-  <updated>2026-12-29T02:05:03Z</updated>
+  <updated>2026-12-29T02:06:24Z</updated>
   <link rel="self" href="autor_97.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Historia social de la literatura y del arte</title>
     <id>urn:calibre:book:143</id>
-    <updated>2026-12-29T02:05:03Z</updated>
+    <updated>2026-12-29T02:06:24Z</updated>
     <author><name>Arnold Hauser</name></author>
     <summary type="html">Arnold Hauser se constituyó en un clásico desde que apareció en 1951 su «Historia Social de la literatura y el arte». Pocos libros han tenido, en efecto, tal éxito de crítica y público en los últimos años. La perspectiva sociológica que Hauser aplicó a la historia de la cultura es ya parte del sistema conceptual de todo hombre que merezca llamarse “culto”. “El arte y la literatura, a partir del paleolítico, hasta el cine moderno y el arte de Picasso y Dalí, es considerado como florecimiento siempre imprevisible, pero condicionado por el ambiente y por una complicada combinación de premisas económicas y sociales.” El arte y la literatura son un producto social y no pueden estudiarse sino en relación con los demás aspectos de la sociedad en que vive el artista: religión, economía, política…</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FArnold%20Hauser%2FHistoria%20social%20de%20la%20literatura%20y%20%28143%29%2Fcover.jpg" type="image/jpeg"/>

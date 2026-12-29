@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:calibre:author:88</id>
   <title>Mariano Villarreal</title>
-  <updated>2026-12-29T02:05:03Z</updated>
+  <updated>2026-12-29T02:06:24Z</updated>
   <link rel="self" href="autor_88.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Terra Nova. Antología de ciencia ficción contemporánea</title>
     <id>urn:calibre:book:193</id>
-    <updated>2026-12-29T02:05:03Z</updated>
+    <updated>2026-12-29T02:06:24Z</updated>
     <author><name>Mariano Villarreal &amp; Luis Pestarini</name></author>
     <summary type="html">Ocho autores internacionales demuestran que la ciencia ficción no ha perdido su garra ni su capacidad especulativa</summary>
     <link rel="http://opds-spec.org/image" href="https://app.koofr.net/content/links/c76f99b6-337a-4e21-8c2d-5e14df84713f/files/get/cover.jpg?path=%2FMariano%20Villarreal%2FTerra%20Nova.%20Antologia%20de%20ciencia%20fi%20%28193%29%2Fcover.jpg" type="image/jpeg"/>
