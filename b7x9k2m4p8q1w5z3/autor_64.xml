@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:64</id>
   <title>Gerald Durrell</title>
-  <updated>2026-12-29T20:00:49Z</updated>
+  <updated>2026-12-30T23:10:41Z</updated>
   <link rel="self" href="autor_64.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Mi familia y otros animales</title>
     <id>urn:calibre:book:87</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">1</meta>
@@ -20,7 +20,7 @@
   <entry>
     <title>Bichos y demás parientes</title>
     <id>urn:calibre:book:88</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">2</meta>
@@ -32,7 +32,7 @@
   <entry>
     <title>El jardín de los dioses</title>
     <id>urn:calibre:book:81</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Gerald Durrell</name></author>
     <meta property="belongs-to-collection" id="series">Trilogía de Corfú</meta>
     <meta property="group-position" refines="#series">3</meta>

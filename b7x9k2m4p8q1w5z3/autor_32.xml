@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:32</id>
   <title>Michel Houellebecq</title>
-  <updated>2026-12-29T20:00:49Z</updated>
+  <updated>2026-12-30T23:10:41Z</updated>
   <link rel="self" href="autor_32.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Aniquilación</title>
     <id>urn:calibre:book:38</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Michel%20Houellebecq/Aniquilacion%20%2838%29/cover.jpg" type="image/jpeg"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>Serotonina</title>
     <id>urn:calibre:book:56</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Michel Houellebecq</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;Houellebecq: los antidepresivos, el sexo, la inutilidad de la cultura y la decadencia de la Europa del siglo XXI. Florent-Claude Labrouste tiene cuarenta y seis años, detesta su nombre y se medica con Captorix, un antidepresivo que libera serotonina y que tiene tres efectos adversos: náuseas, desaparición de la libido e impotencia. &lt;/p&gt;

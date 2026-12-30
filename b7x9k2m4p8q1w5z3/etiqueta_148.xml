@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:tag:148</id>
   <title>Venecia</title>
-  <updated>2026-12-29T20:00:49Z</updated>
+  <updated>2026-12-30T23:10:41Z</updated>
   <link rel="self" href="etiqueta_148.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>The Veneto with Venice</title>
     <id>urn:calibre:book:32</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Blue Guides</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;This easy-to-carry guide includes all the main cities of this exceptionally rich region of Italy: Venice, Padua, Verona and Vicenza. Also included are the shores of Lake Garda, the peaks of the Dolomites and the wetlands of the Po Delta. Author Alta Macadam explores the history, art, architecture and landscape of this beautiful area, iincluding carefully researched recommendations of hotels and restaurants.&lt;/p&gt;&lt;/div&gt;</summary>
@@ -19,7 +19,7 @@
   <entry>
     <title>Venecia de cerca</title>
     <id>urn:calibre:book:98</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Lonely Planet</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Lonely%20Planet/Venecia%20de%20cerca%20%2898%29/cover.jpg" type="image/jpeg"/>

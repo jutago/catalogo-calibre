@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:37</id>
   <title>Fernando Fernán Gómez</title>
-  <updated>2026-12-29T20:00:49Z</updated>
+  <updated>2026-12-30T23:10:41Z</updated>
   <link rel="self" href="autor_37.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>El tiempo amarillo</title>
     <id>urn:calibre:book:43</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <author><name>Fernando Fernán Gómez</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Fernando%20Fernan%20Gomez/El%20tiempo%20amarillo%20%2843%29/cover.jpg" type="image/jpeg"/>

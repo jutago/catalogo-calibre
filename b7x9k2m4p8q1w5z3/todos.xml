@@ -2,25 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:all</id>
   <title>Todos los libros</title>
-  <updated>2026-12-29T20:00:49Z</updated>
+  <updated>2026-12-30T23:10:41Z</updated>
   <link rel="self" href="todos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Todos los idiomas (117)</title>
     <id>urn:calibre:nav:all:list</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <link rel="subsection" href="todos_all.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Español (103)</title>
     <id>urn:calibre:nav:lang:spa</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <link rel="subsection" href="idioma_spa.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
   <entry>
     <title>Inglés (12)</title>
     <id>urn:calibre:nav:lang:eng</id>
-    <updated>2026-12-29T20:00:49Z</updated>
+    <updated>2026-12-30T23:10:41Z</updated>
     <link rel="subsection" href="idioma_eng.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   </entry>
 </feed>
