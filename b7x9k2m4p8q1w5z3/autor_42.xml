@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:42</id>
   <title>Joan Baez</title>
-  <updated>2026-12-30T23:10:41Z</updated>
+  <updated>2026-12-31T01:36:22Z</updated>
   <link rel="self" href="autor_42.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>And A Voice to Sing With</title>
     <id>urn:calibre:book:47</id>
-    <updated>2026-12-30T23:10:41Z</updated>
+    <updated>2026-12-31T01:36:22Z</updated>
     <author><name>Joan Baez</name></author>
     <summary type="html">&lt;div&gt;
 &lt;p&gt;&lt;strong&gt;• The perfect time for a reissue: In October 2009, PBS will air a ninety-minute primetime special on Joan Baez as part of the Emmy Award-winning American Masters series.&lt;/strong&gt; Told often from Baez’s perspective, but supported by a rich performance and historical archive, the documentary centers on her career as a musician, power as an artist, those who influenced her, and those she championed. She will also be on a 27-city U.S. tour starting July 2009..&lt;/p&gt;

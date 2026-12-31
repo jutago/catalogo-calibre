@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:83</id>
   <title>Antonio Maestre</title>
-  <updated>2026-12-30T23:10:41Z</updated>
+  <updated>2026-12-31T01:36:22Z</updated>
   <link rel="self" href="autor_83.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Franquismo S.A.</title>
     <id>urn:calibre:book:142</id>
-    <updated>2026-12-30T23:10:41Z</updated>
+    <updated>2026-12-31T01:36:22Z</updated>
     <author><name>Antonio Maestre</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Antonio%20Maestre/Franquismo%20S.A_%20%28142%29/cover.jpg" type="image/jpeg"/>

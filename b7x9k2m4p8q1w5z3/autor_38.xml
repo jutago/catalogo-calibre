@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:38</id>
   <title>George Orwell</title>
-  <updated>2026-12-30T23:10:41Z</updated>
+  <updated>2026-12-31T01:36:22Z</updated>
   <link rel="self" href="autor_38.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Recuerdos de la guerra de España</title>
     <id>urn:calibre:book:44</id>
-    <updated>2026-12-30T23:10:41Z</updated>
+    <updated>2026-12-31T01:36:22Z</updated>
     <author><name>George Orwell</name></author>
     <summary type="html"></summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/George%20Orwell/Recuerdos%20de%20la%20guerra%20de%20Espana%20%2844%29/cover.jpg" type="image/jpeg"/>

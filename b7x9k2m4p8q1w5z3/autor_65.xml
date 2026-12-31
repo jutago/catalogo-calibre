@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:65</id>
   <title>Pere Ferrer</title>
-  <updated>2026-12-30T23:10:41Z</updated>
+  <updated>2026-12-31T01:36:22Z</updated>
   <link rel="self" href="autor_65.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Juan March</title>
     <id>urn:calibre:book:86</id>
-    <updated>2026-12-30T23:10:41Z</updated>
+    <updated>2026-12-31T01:36:22Z</updated>
     <author><name>Pere Ferrer</name></author>
     <summary type="html">LIBR9190481</summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Pere%20Ferrer/Juan%20March%20%2886%29/cover.jpg" type="image/jpeg"/>

@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
   <id>urn:calibre:author:95</id>
   <title>Ruy González de Clavijo</title>
-  <updated>2026-12-30T23:10:41Z</updated>
+  <updated>2026-12-31T01:36:22Z</updated>
   <link rel="self" href="autor_95.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
     <title>Embajada a Tamorlán</title>
     <id>urn:calibre:book:139</id>
-    <updated>2026-12-30T23:10:41Z</updated>
+    <updated>2026-12-31T01:36:22Z</updated>
     <author><name>Ruy González de Clavijo</name></author>
     <summary type="html">Te encuentras frente al primer libro de viajes de la literatura castellana. Escrito en 1406 por Ruy González de Clavijo, describe el viaje (1403-1406) que por encargo del Rey Enrique III de Castilla realizó el autor a la mítica Samarcanda de Tamerlán, en la actual Uzbekistán. Es una de las joyas de la literatura medieval castellana, en el que destacan especialmente la minuciosidad de las noticias y sus descripciones. Es en muchos aspectos esta obra comparable al célebre Libro de las Maravillas, que el italiano Marco Polo escribió casi un siglo antes. La presente edición es la traducción al castellano moderno de Ramón Alba.</summary>
     <link rel="http://opds-spec.org/image" href="https://filedn.eu/lIDbnjMskDy0XY2iPVquWbF/Libros%20de%20Calibre/Ruy%20Gonzalez%20de%20Clavijo/Embajada%20a%20Tamorlan%20%28139%29/cover.jpg" type="image/jpeg"/>
